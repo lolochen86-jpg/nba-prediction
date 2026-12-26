@@ -283,6 +283,11 @@ def espn_gamelog(athlete_id: str, season: int | None = None) -> list:
         data = fetch_json(f"{ESPN_WEB}/athletes/{athlete_id}/gamelog?season={season}", ttl=3600)
     except Exception:  # noqa: BLE001
         return []
+    return _regular_season_rows(data, season)
+
+
+def _regular_season_rows(data: dict, season: int) -> list:
+    """解析指定球季的 NBA 例行賽；不把熱身賽或其他球季當成出賽。"""
     names = data.get("names") or []
     events = data.get("events") or {}
     rows = []
@@ -318,6 +323,57 @@ def espn_gamelog(athlete_id: str, season: int | None = None) -> list:
                 }
             )
     return rows
+
+
+def _nba_season_filter(data: dict) -> dict | None:
+    """ESPN 回應須明確指出 NBA 及球季選項，缺資料不等於新人。"""
+    filters = {f.get("name"): f for f in data.get("filters", []) if isinstance(f, dict)}
+    if filters.get("league", {}).get("value") != "nba":
+        return None
+    season_filter = filters.get("season")
+    if not season_filter or not season_filter.get("options"):
+        return None
+    return season_filter
+
+
+def _played_minutes(row: dict) -> bool:
+    value = str((row.get("stats") or {}).get("minutes") or "0")
+    try:
+        if ":" in value:
+            m, sec = value.split(":", 1)
+            return float(m) + float(sec) / 60 > 0
+        return float(value) > 0
+    except (TypeError, ValueError):
+        return False
+
+
+def espn_prior_regular_seasons(athlete_id: str, season: int) -> int | None:
+    """按 ESPN 球員 ID 核對實際 NBA 例行賽年資，超過兩季即可排除。
+
+    回傳 0/1/2（2 表示至少兩季）；來源失敗或球季無法確認時回傳 None。
+    ESPN 年資欄位可混用不同計法，不能由一名球員推斷整個聯盟。
+    """
+    url = f"{ESPN_WEB}/athletes/{athlete_id}/gamelog?season="
+    try:
+        current = fetch_json(url + str(season), ttl=3600)
+        f = _nba_season_filter(current)
+        if not f:
+            return None
+        available = {int(o["value"]) for o in f["options"]}
+        prior = sorted((y for y in available if y < season), reverse=True)
+        played = 0
+        for y in prior:
+            data = fetch_json(url + str(y), ttl=3600)
+            prev_filter = _nba_season_filter(data)
+            if not prev_filter or str(prev_filter.get("value")) != str(y):
+                return None
+            if any(_played_minutes(row) for row in _regular_season_rows(data, y)):
+                played += 1
+                if played >= 2:
+                    return 2
+        return played
+    except (TypeError, ValueError, KeyError, AttributeError, RuntimeError, OSError, requests.RequestException):
+        return None
 
 
 # --------------------------------------------------------------------------- #

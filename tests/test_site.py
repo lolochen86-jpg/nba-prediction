@@ -13,6 +13,11 @@ from pipeline.validate import validate
 
 
 ROOT = Path(__file__).resolve().parents[1]
+FIXTURE = ROOT / "tests/fixtures/site_payload.json"
+
+
+def fixture():
+    return json.loads(FIXTURE.read_text(encoding="utf-8"))
 
 
 class SiteTests(unittest.TestCase):
@@ -27,7 +32,7 @@ class SiteTests(unittest.TestCase):
             self.assertTrue(en.find("script", src=True)["src"].startswith("../app.js"))
 
     def test_validation_rejects_previous_season_game_counts(self):
-        payload = json.loads((ROOT / "site/data/app.json").read_text(encoding="utf-8"))
+        payload = fixture()
         payload["rookies"]["combined"][0]["g"] = 81
         with tempfile.TemporaryDirectory(prefix=".site-test-", dir=ROOT) as directory:
             site = Path(directory)
@@ -36,8 +41,18 @@ class SiteTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Invalid season game count"):
                 validate(site)
 
+    def test_validation_rejects_missing_cohort(self):
+        payload = fixture()
+        payload["rookies"]["counts"]["sophomores"] = 0
+        with tempfile.TemporaryDirectory(prefix=".site-test-", dir=ROOT) as directory:
+            site = Path(directory)
+            (site / "data").mkdir()
+            (site / "data/app.json").write_text(json.dumps(payload), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Both rookie classes must be populated"):
+                validate(site)
+
     def test_fallback_and_nonempty_backtest_translate(self):
-        payload = json.loads((ROOT / "site/data/app.json").read_text(encoding="utf-8"))
+        payload = fixture()
         payload["health"][1].update(name="ESPN 逐場（BR 備援）", role="BR 被封鎖，改用逐場紀錄回推 per-36")
         summary = {"games": 1, "winner_acc": 100, "home_bucket_acc": 0, "away_bucket_acc": 0,
                    "both_bucket_acc": 0, "mae_total": 10, "brier": 0.2}

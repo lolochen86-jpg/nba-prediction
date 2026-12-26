@@ -169,7 +169,7 @@ def main(grade: bool = True) -> None:
     print(f"      完成 {len(predictions)} 場")
 
     print("[6/7] 新人榜（一年級＋二年級）…")
-    board = rookies.build_board(rosters, teams, per36_cur, per36_prev, with_trend=True, trend_days=7)
+    board = rookies.build_board(rosters, teams, per36_cur, per36_prev, with_trend=True, trend_days=7, season=sy)
 
     recheck = {"summary": {"games": 0}, "records": [], "rolling7": {}, "rolling30": {}}
     if grade:

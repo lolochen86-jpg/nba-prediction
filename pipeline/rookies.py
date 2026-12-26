@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor
 
-from .sources import current_season_year, espn_gamelog, norm_name
+from .sources import current_season_year, espn_gamelog, espn_prior_regular_seasons, norm_name
 
 KEEP_POS = {"G", "F", "C"}
 
@@ -133,72 +133,70 @@ def recent_trend(espn_id: str, days: int = 7, today=None) -> dict:
     }
 
 
-def season_years(exp, has_exp_one: bool):
-    """把 ESPN 的 experience.years 換算成「第幾季（0 = 新人）」。
-
-    ESPN 這批名單有一個偏移：新人記 0，但第 2 季記成 2、第 5 季記成 5（= 實際球季數 + 1），
-    名單裡完全不會出現 1。同時做防呆：若來源哪天出現 exp == 1（標準慣例），就照標準解讀。
-    """
-    if exp is None:
-        return None
-    if exp == 0:
-        return 0
-    if has_exp_one:
-        return exp
-    return exp - 1
-
-
 def build_board(rosters: dict, teams: dict, per36_cur: dict, per36_prev: dict,
-                with_trend: bool = True, trend_days: int = 7) -> dict:
-    """合併一年級＋二年級排行。"""
-    all_exps = {p.get("exp") for ps in rosters.values() for p in ps if p.get("exp") is not None}
-    has_exp_one = 1 in all_exps
-
-    rows = []
+                with_trend: bool = True, trend_days: int = 7, season: int | None = None) -> dict:
+    """合併一年級＋二年級排行；逐人核對已參與的 NBA 例行賽球季。"""
+    season = season or current_season_year()
+    candidates = []
     for tid, players in rosters.items():
         for p in players:
-            seasons = season_years(p.get("exp"), has_exp_one)
-            if seasons not in (0, 1):
+            if p.get("exp") not in (0, 1, 2):
                 continue
             key = norm_name(p["name"])
-            cur = per36_cur.get(key)
-            prev = per36_prev.get(key)
+            cur, prev = per36_cur.get(key), per36_prev.get(key)
             if not cur and not prev:
                 continue
-            src = cur or prev
-            games = int(cur["g"]) if cur else 0
-            mpg = cur["mpg"] if cur else 0.0
-            if mpg <= 0 and prev:
-                mpg = prev["mpg"]
-            rec = {
-                "espn_id": p.get("espn_id"),
-                "name": p["name"],
-                "class": "一年級" if seasons == 0 else "二年級",
-                "exp": seasons,
-                "pos": p.get("pos"),
-                "age": p.get("age"),
-                "headshot": p.get("headshot"),
-                "team": teams.get(tid, {}).get("abbrev", ""),
-                "team_name": teams.get(tid, {}).get("name", ""),
-                "team_logo": teams.get(tid, {}).get("logo"),
-                "g": games,
-                "mpg": round(mpg, 1),
-                "pts36": round(src["pts36"], 1),
-                "reb36": round(src["reb36"], 1),
-                "ast36": round(src["ast36"], 1),
-                "stl36": round(src["stl36"], 1),
-                "blk36": round(src["blk36"], 1),
-                "ts": round((src.get("ts_pct") or 0) * 100, 1),
-                "gs36": round(game_score_36(src), 2),
-                "sample": "足夠" if games >= 5 else ("偏少" if games >= 2 else "極少"),
-            }
-            if games > 0:
-                rec["ppg"] = round(src["pts36"] * mpg / 36.0, 1)
-                rec["gs_pg"] = round(rec["gs36"] * mpg / 36.0, 2)
-            else:
-                rec["ppg"] = 0.0
-                rec["gs_pg"] = 0.0
-            rows.append(rec)
+            candidates.append((tid, p, cur, prev))
+
+    def classify(candidate):
+        tid, p, cur, prev = candidate
+        eid = p.get("espn_id")
+        years = espn_prior_regular_seasons(eid, season) if eid and eid != "None" else None
+        return tid, p, cur, prev, years
+
+    rows, unverified = [], 0
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        classified = list(pool.map(classify, candidates))
+    for tid, p, cur, prev, seasons in classified:
+        if seasons is None:
+            unverified += 1
+            continue
+        if seasons not in (0, 1):
+            continue
+        src = cur or prev
+        games = int(cur["g"]) if cur else 0
+        mpg = cur["mpg"] if cur else 0.0
+        if mpg <= 0 and prev:
+            mpg = prev["mpg"]
+        rec = {
+            "espn_id": p.get("espn_id"),
+            "name": p["name"],
+            "class": "一年級" if seasons == 0 else "二年級",
+            "exp": seasons,
+            "pos": p.get("pos"),
+            "age": p.get("age"),
+            "headshot": p.get("headshot"),
+            "team": teams.get(tid, {}).get("abbrev", ""),
+            "team_name": teams.get(tid, {}).get("name", ""),
+            "team_logo": teams.get(tid, {}).get("logo"),
+            "g": games,
+            "mpg": round(mpg, 1),
+            "pts36": round(src["pts36"], 1),
+            "reb36": round(src["reb36"], 1),
+            "ast36": round(src["ast36"], 1),
+            "stl36": round(src["stl36"], 1),
+            "blk36": round(src["blk36"], 1),
+            "ts": round((src.get("ts_pct") or 0) * 100, 1),
+            "gs36": round(game_score_36(src), 2),
+            "sample": "足夠" if games >= 5 else ("偏少" if games >= 2 else "極少"),
+        }
+        if games > 0:
+            rec["ppg"] = round(src["pts36"] * mpg / 36.0, 1)
+            rec["gs_pg"] = round(rec["gs36"] * mpg / 36.0, 2)
+        else:
+            rec["ppg"] = 0.0
+            rec["gs_pg"] = 0.0
+        rows.append(rec)
 
     qualified = [r for r in rows if r["g"] >= 3 and r["mpg"] >= 8]
     qualified.sort(key=lambda r: -r["gs36"])
@@ -224,7 +222,7 @@ def build_board(rosters: dict, teams: dict, per36_cur: dict, per36_prev: dict,
 
     rookies_only = [r for r in qualified if r["exp"] == 0]
     sophs_only = [r for r in qualified if r["exp"] == 1]
-    print(f"      一年級 {len(rookies_only)} 位、二年級 {len(sophs_only)} 位（ESPN 年資偏移修正：has_exp_one={has_exp_one}）")
+    print(f"      一年級 {len(rookies_only)} 位、二年級 {len(sophs_only)} 位（逐人核對例行賽年資；{unverified} 位資料未確認）")
     return {
         "combined": qualified[:30],
         "watch": watch[:12],
@@ -233,5 +231,6 @@ def build_board(rosters: dict, teams: dict, per36_cur: dict, per36_prev: dict,
             "rookies": len(rookies_only),
             "sophomores": len(sophs_only),
             "trend_window_days": trend_days,
+            "year_unverified": unverified,
         },
     }
