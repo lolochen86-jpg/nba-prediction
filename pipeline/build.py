@@ -15,7 +15,7 @@ from datetime import datetime, timedelta, timezone
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import backtest, model, rookies, sources
+from . import backtest, model, rookies, sources, matchups
 from .injuries import gather as gather_injuries
 from .i18n import english_page
 
@@ -191,6 +191,12 @@ def main(grade: bool = True) -> None:
         if predictions:
             backtest.save_predictions(today_et.strftime("%Y-%m-%d"), predictions)
 
+    # Homepage context only: separate observed historical results from prediction inputs.
+    history, coverage = matchups.collect_history(
+        season_start.date(), now_utc.astimezone(matchups.ET).date(), sy
+    ) if predictions else ([], {"days": 0, "failed_days": 0})
+    matchup_context, featured_game = matchups.build_context(predictions, games_today, history, coverage, now_utc)
+
     print("[render] 產生網站…")
     conflicts = [r for r in consensus.values() if r.get("conflict")]
     payload = {
@@ -213,6 +219,8 @@ def main(grade: bool = True) -> None:
         "conflicts": len(conflicts),
         "players_tracked": len(consensus),
         "games": predictions,
+        "matchup_context": matchup_context,
+        "featured_game": featured_game,
         "rookies": board,
         "backtest": recheck,
     }
@@ -253,7 +261,12 @@ def render(payload: dict) -> None:
         ("backtest.html", "backtest.html"),
         ("method.html", "method.html"),
     ):
-        html = env.get_template(tpl).render(**payload, page=out.replace(".html", ""))
+        context = payload.get("matchup_context", {})
+        priorities = {"pregame": 0, "live": 1, "final": 2, "unknown": 3}
+        game_schedule = sorted(payload["games"], key=lambda g: (priorities.get(
+            context.get(str(g["event_id"]), {}).get("state", "unknown"), 3), g.get("date_utc") or ""))
+        html = env.get_template(tpl).render(**payload, page=out.replace(".html", ""),
+            team_names_zh=matchups.TEAM_NAMES_ZH, game_schedule=game_schedule)
         with open(os.path.join(SITE, out), "w", encoding="utf-8") as fh:
             fh.write(html)
         os.makedirs(os.path.join(SITE, "en"), exist_ok=True)

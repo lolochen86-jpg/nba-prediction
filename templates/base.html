@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}NBA 賽前預測{% endblock %} · HoopsLab</title>
 <meta name="description" content="NBA 賽前預測：依實際會上場球員推算兩隊得分級距與不讓分勝率，附新人（一年級＋二年級）每 36 分鐘排行榜。">
-<link rel="stylesheet" href="style.css?v=bilingual-20261031">
+<link rel="stylesheet" href="style.css?v=matchup-20261226">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏀</text></svg>">
 </head>
-<body>
+<body class="{{ 'homepage' if page == 'index' else '' }}">
 <header class="top">
   <div class="wrap topbar">
     <a class="brand" href="index.html">
@@ -59,11 +59,12 @@
 
 <footer class="wrap foot">
   <p>資料來源：ESPN · Basketball-Reference · CBS Sports · Yahoo Sports · NBA CDN（多重來源交叉比對）。</p>
-  <p>所有數字為模型估計值，僅供研究與討論，不構成任何投注建議。</p>
+  {% if page == "index" %}<p>比賽結果與歷史戰績為資料來源紀錄；預測數字為模型估計值，僅供研究與討論，不構成任何投注建議。</p>{% else %}<p>所有數字為模型估計值，僅供研究與討論，不構成任何投注建議。</p>{% endif %}
   <p class="muted">建置時間 {{ updated_utc }} UTC · 每次更新自動重新抓取名單、傷病與 per-36 數據後重算。</p>
 </footer>
 
 <script>window.HOOPSLAB_BUILT_AT = {{ updated_utc|tojson }};</script>
 <script src="app.js?v=bilingual-20261031" defer></script>
+{% if page == "index" %}<script src="matchups.js?v=20261226" defer></script>{% endif %}
 </body>
 </html>

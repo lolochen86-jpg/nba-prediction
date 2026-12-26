@@ -1,66 +1,110 @@
 {% extends "base.html" %}
-{% block title %}今日賽前預測{% endblock %}
+{% block title %}NBA 對戰中心{% endblock %}
 {% block content %}
-
-<section class="hero">
-  <div>
-    <h1>今日賽前預測 <small class="gdate">{{ game_date }}（美東球日）</small></h1>
-    <p class="sub">依「實際會上場的球員」推算兩隊得分，換算成 5 分一級的得分級距與<b>不讓分勝率</b>。傷病、停賽、個人因素缺陣者一律先從陣容剔除，其分鐘數自動分配給替補。</p>
+{% macro team_name(team) %}{{ team_names_zh.get(team.abbrev, team.short or team.abbrev) }}{% endmacro %}
+{% macro form_panel(team, form, direction) %}
+<section class="form-panel form-{{ direction }}">
+  <div class="context-heading"><span>{{ team.abbrev }}</span><span>近況</span></div>
+  {% if form.games %}
+  <div class="form-record"><b>{{ form.wins }}–{{ form.losses }}</b><span>近 {{ form.games }} 場</span></div>
+  <div class="form-streak" aria-label="由近到遠">
+    {% for r in form.recent %}<span class="result-pill {{ 'won' if r.win else 'lost' }}" title="{{ r.date }} · {{ r.opponent }} · {{ r["for"] }}:{{ r.against }}">{{ 'W' if r.win else 'L' }}</span>{% endfor %}
   </div>
-  <div class="hero-stats">
-    <div><b>{{ games|length }}</b><span>今日場次</span></div>
-    <div><b>{{ league.ppg|round(1) }}</b><span>聯盟場均得分</span></div>
-    <div><b>{{ league.poss|round(1) }}</b><span>聯盟場均回合</span></div>
-  </div>
+  <div class="form-averages"><div><b>{{ form.avg_for }}</b><small>場均得分</small></div><div><b>{{ form.avg_against }}</b><small>場均失分</small></div></div>
+  <details class="form-log"><summary>近期逐場比分</summary>
+    {% for r in form.recent %}<div><span>{{ r.date[5:] }} · {{ r.opponent }}</span><b>{{ r["for"] }} : {{ r.against }}</b></div>{% endfor %}
+  </details>
+  {% else %}
+  <p class="context-empty">尚無已確認近況</p>
+  {% endif %}
+</section>
+{% endmacro %}
+<section class="home-title">
+  <div><span class="eyebrow">HOOPSLAB / GAME DAY</span><h1>NBA 對戰中心</h1><p>虛擬球員對戰 · 真實近況與本季交手</p></div>
+  <div class="gametime"><strong>{{ game_date }}</strong><span>美東球日</span><b>{{ games|length }} 場比賽</b></div>
+</section>
+{% if not games %}
+<div class="empty"><h3>今日沒有排定比賽</h3><p>NBA 休兵日或球季尚未開打。下一次更新會自動抓取新的賽程。</p></div>
+{% else %}
+{% set contexts = matchup_context|default({}) %}
+<section class="schedule-rail" aria-label="今日賽程">
+  {% for g in game_schedule %}
+  {% set c = contexts.get(g.event_id|string, {}) %}
+  {% set state = c.state|default('unknown') %}
+  <a class="game-tab" href="#game-{{ g.event_id }}" data-game="{{ g.event_id }}" {% if featured_game == g.event_id|string %}aria-current="true"{% endif %}>
+     <span class="game-tab-time">{{ g.date_utc|tpe }} <span class="status-dot {{ state }}"></span></span>
+     <strong>{{ g.away.team.abbrev }} <small>VS</small> {{ g.home.team.abbrev }}</strong>
+     <span class="game-tab-state">
+      {% if state == 'pregame' %}未開賽
+      {% elif state == 'final' %}已結束
+      {% elif state == 'live' %}進行中
+      {% else %}狀態待確認{% endif %}
+     </span>
+  </a>
+  {% endfor %}
 </section>
 
-{% if not games %}
-  <div class="empty">
-    <h3>今日沒有排定比賽</h3>
-    <p>NBA 休兵日或球季尚未開打。下一次更新會自動抓取新的賽程。</p>
-  </div>
-{% endif %}
-
-<div class="cards">
-{% for g in games %}
-  {% set h = g.home %}{% set a = g.away %}
-  {% set hw = g.sim.home_win_prob %}
-  <article class="card">
-    <div class="card-top">
-      <span class="tipoff">{{ g.date_utc|tpe }}</span>
-      {% if g.status and 'Final' in g.status %}<span class="tag done">已結束</span>
-      {% elif g.status and ('Progress' in g.status or 'Half' in g.status) %}<span class="tag live">進行中</span>
-      {% else %}<span class="tag">未開賽</span>{% endif %}
-      <span class="venue">{{ g.venue }}</span>
+<div class="matchup-panels" data-featured="{{ featured_game|default('') }}">
+{% for g in game_schedule %}
+{% set h = g.home %}{% set a = g.away %}
+{% set c = contexts.get(g.event_id|string, {}) %}
+{% set state = c.state|default('unknown') %}
+{% set hw = g.sim.home_win_prob %}
+<article class="game-panel" id="game-{{ g.event_id }}" tabindex="-1" data-panel="{{ g.event_id }}">
+  <section class="match-stage">
+    <div class="stage-head"><span>{{ g.date_utc|tpe }} · {{ g.venue|default('', true) }}</span><span class="stage-state {{ state }}">
+      {% if state == 'pregame' %}未開賽{% elif state == 'final' %}已結束{% elif state == 'live' %}進行中{% else %}狀態待確認{% endif %}
+    </span></div>
+    <div class="stage-grid">
+      <div class="team-hero team-away">
+        <span class="side-label">客場 / AWAY</span>
+        <div class="avatar avatar-{{ a.team.abbrev }}" aria-hidden="true"></div>
+        <div class="team-label"><div><strong>{{ team_name(a.team) }}</strong><small>{{ a.team.abbrev }}</small></div></div>
+      </div>
+      <div class="model-center">
+        {% if state == 'pregame' %}
+        <span class="model-kicker">原模型賽前預測</span>
+        <div class="arena-score"><b>{{ a.pred_pts|round(0)|int }}</b><i>:</i><b>{{ h.pred_pts|round(0)|int }}</b></div>
+        <small>預測比分（客 : 主）</small>
+        <div class="win-title">不讓分勝率</div>
+        <div class="win-values"><b>{{ (100 - hw*100)|round(1) }}%</b><b>{{ (hw*100)|round(1) }}%</b></div>
+        <div class="match-winbar"><span style="width:{{ (100-hw*100)|round(1) }}%"></span><span style="width:{{ (hw*100)|round(1) }}%"></span></div>
+        <div class="model-meta"><span>{{ g.sim.confidence|stars }}　信心</span><span>預測總分 <b>{{ g.pred_total|round(0)|int }}</b></span></div>
+        {% else %}
+        <span class="model-kicker">{{ '實際比分' if state in ['final','live'] else '比分待確認' }}</span>
+        <div class="arena-score"><b>{{ c.away_score if c.away_score is defined and c.away_score is not none else '—' }}</b><i>:</i><b>{{ c.home_score if c.home_score is defined and c.home_score is not none else '—' }}</b></div>
+        <small>本頁不把開賽後重算當成賽前預測</small>
+        {% endif %}
+      </div>
+      <div class="team-hero team-home">
+        <span class="side-label">主場 / HOME</span>
+        <div class="avatar avatar-{{ h.team.abbrev }}" aria-hidden="true"></div>
+        <div class="team-label"><div><strong>{{ team_name(h.team) }}</strong><small>{{ h.team.abbrev }}</small></div></div>
+      </div>
     </div>
+    <p class="character-note">球衣風格虛擬角色，非真實球員肖像。</p>
+  </section>
 
-    <div class="matchup">
-      <div class="side {{ 'winner' if hw < 0.5 }}">
-        <img src="{{ a.team.logo }}" alt="{{ a.team.abbrev }}" loading="lazy">
-        <div class="abbr">{{ a.team.abbrev }}</div>
-        <div class="tname">{{ a.team.name }}</div>
-      </div>
-      <div class="score">
-        <div class="nums"><span class="{{ 'dimmer' if hw >= 0.5 }}">{{ a.pred_pts|round(0)|int }}</span><i>:</i><span class="{{ 'dimmer' if hw < 0.5 }}">{{ h.pred_pts|round(0)|int }}</span></div>
-        <div class="score-note">預測比分（客 : 主）</div>
-        <div class="margin">預期分差 {{ '%+.1f'|format(g.pred_margin) }}</div>
-      </div>
-      <div class="side {{ 'winner' if hw >= 0.5 }}">
-        <img src="{{ h.team.logo }}" alt="{{ h.team.abbrev }}" loading="lazy">
-        <div class="abbr">{{ h.team.abbrev }}</div>
-        <div class="tname">{{ h.team.name }}</div>
-      </div>
-    </div>
+  <section class="context-grid" aria-label="近期戰績與本季交手">
+    {{ form_panel(a.team, c.get('away', {}), 'away') }}
+    {{ form_panel(h.team, c.get('home', {}), 'home') }}
+    {% set head = c.get('head_to_head', {}) %}
+    <section class="h2h-panel">
+      <div class="context-heading"><span>本季交手</span><span>ESPN</span></div>
+      {% if head.games %}
+        <div class="h2h-record"><span>{{ a.team.abbrev }}</span><b>{{ head.away_wins }}–{{ head.home_wins }}</b><span>{{ h.team.abbrev }}</span></div>
+        <div class="h2h-matches">
+          {% for r in head.recent %}<div><span>{{ r.date[5:] }}</span><b>{{ r.away }} : {{ r.home }}</b></div>{% endfor %}
+        </div>
+      {% else %}<p class="context-empty">尚無已確認交手</p>{% endif %}
+    </section>
+  </section>
+  <p class="context-source">ESPN 已完成例行賽 · 開賽當日之前資料 · 近況及交手僅供對照，勝率仍由原模型計算。</p>
+  {% if c.coverage is defined and c.coverage.failed_days %}<p class="context-warning">部分歷史賽程未取得，不補造缺少的資料。</p>{% endif %}
 
-    <div class="winprob">
-      <div class="wp-head"><span>不讓分勝率</span><span class="stars">{{ g.sim.confidence|stars }} <em>信心</em></span></div>
-      <div class="wp-bar">
-        <div class="wp-away" style="width: {{ (100 - hw*100)|round(1) }}%">{{ (100 - hw*100)|round(1) }}%</div>
-        <div class="wp-home" style="width: {{ (hw*100)|round(1) }}%">{{ (hw*100)|round(1) }}%</div>
-      </div>
-      <div class="wp-foot"><span>{{ a.team.abbrev }} 勝</span><span>{{ h.team.abbrev }} 勝</span></div>
-    </div>
-
+  {% if state == 'pregame' %}
+  <details class="detail forecast-details">
+    <summary>完整賽前預測與輪替資料</summary>
     <div class="buckets">
       <div class="bcol">
         <div class="bhead">{{ a.team.abbrev }} 得分級距</div>
@@ -123,9 +167,12 @@
         {% endfor %}
       </div>
     </details>
-  </article>
+
+  </details>
+  {% endif %}
+</article>
 {% endfor %}
 </div>
-
+{% endif %}
 <p class="disclaimer">模型假設：球員 per-36 產出可轉移、缺陣分鐘由替補吸收且效率下降、主場優勢 1.4 分。實際傷病名單以開賽前 30 分鐘官方公布為準，本站每次更新都會重抓。</p>
 {% endblock %}
