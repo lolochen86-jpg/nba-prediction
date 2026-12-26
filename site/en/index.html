@@ -4,12 +4,12 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Today's predictions · HoopsLab</title>
+<title>NBA Matchup Center · HoopsLab</title>
 <meta content="NBA pregame predictions based on available lineups: scoring ranges, straight-up win probabilities and per-36 rankings for rookies and sophomores." name="description"/>
-<link href="../style.css?v=bilingual-20261031" rel="stylesheet"/>
+<link href="../style.css?v=matchup-20261226" rel="stylesheet"/>
 <link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;🏀&lt;/text&gt;&lt;/svg&gt;" rel="icon"/>
 </head>
-<body>
+<body class="homepage">
 <header class="top">
 <div class="wrap topbar">
 <a class="brand" href="index.html">
@@ -28,7 +28,7 @@
 </nav>
 </div>
 <div class="wrap statusbar">
-<div class="stamp">Last updated <b>2026-11-01 01:30</b> (Taipei) · Season 2026-27</div>
+<div class="stamp">Last updated <b>2026-12-26 21:31</b> (Taipei) · Season 2026-27</div>
 <div class="stamp-links">
 <button aria-controls="manualUpdatePanel" aria-expanded="false" class="btn-ghost primary" id="manualUpdateBtn">Update data</button>
 <button class="btn-ghost" id="reloadBtn" title="Reload this page">Reload page</button>
@@ -39,18 +39,18 @@
 <i></i>ESPN API <em>60</em>
 </span>
 <span class="chip ok" title="Player statistics per 36 minutes">
-<i></i>Basketball-Reference <em>455</em>
+<i></i>Basketball-Reference <em>531</em>
 </span>
 <span class="chip ok" title="Injury reports">
-<i></i>CBS Sports <em>88</em>
+<i></i>CBS Sports <em>109</em>
 </span>
 <span class="chip ok" title="Injury reports">
-<i></i>Yahoo Sports <em>94</em>
+<i></i>Yahoo Sports <em>128</em>
 </span>
 <span class="chip ok" title="Player headshots">
-<i></i>NBA CDN <em>521</em>
+<i></i>NBA CDN <em>526</em>
 </span>
-<span class="chip neutral" title="Players with conflicting reports across the three injury sources">Injury conflicts 11</span>
+<span class="chip neutral" title="Players with conflicting reports across the three injury sources">Injury conflicts 17</span>
 </div>
 </header>
 <div class="wrap"><div class="stale" hidden="" id="staleBar"></div></div>
@@ -63,114 +63,171 @@
 <p class="note">Only GitHub accounts with write access to this repository can start updates. Reloading the page only loads the existing snapshot.</p>
 </section>
 <main class="wrap">
-<section class="hero">
-<div>
-<h1>Today's predictions <small class="gdate">2026-10-31(US Eastern game date)</small></h1>
-<p class="sub">Scores are estimated from available lineups, then converted into five-point scoring ranges and <b>Straight-up win probability</b>. Players absent through injury, suspension or personal reasons are removed; their minutes are redistributed to available teammates.</p>
-</div>
-<div class="hero-stats">
-<div><b>7</b><span>Games today</span></div>
-<div><b>114.0</b><span>League points per game</span></div>
-<div><b>103.3</b><span>League possessions per game</span></div>
-</div>
+<section class="home-title">
+<div><span class="eyebrow">HOOPSLAB / GAME DAY</span><h1>NBA Matchup Center</h1><p>Virtual players · verified recent form and season matchups</p></div>
+<div class="gametime"><strong>2026-12-26</strong><span>US Eastern game date</span><b>8 games</b></div>
 </section>
-<div class="cards">
-<article class="card">
-<div class="card-top">
-<span class="tipoff">11/01 03:00</span>
-<span class="tag">Pregame</span> <span class="venue">Delta Center</span>
+<section aria-label="Today's schedule" class="schedule-rail">
+<a aria-current="true" class="game-tab" data-game="401910187" href="#game-401910187">
+<span class="game-tab-time">12/27 02:00 <span class="status-dot pregame"></span></span>
+<strong>POR <small>VS</small> WSH</strong>
+<span class="game-tab-state"> Pregame </span>
+</a>
+<a class="game-tab" data-game="401910188" href="#game-401910188">
+<span class="game-tab-time">12/27 04:30 <span class="status-dot pregame"></span></span>
+<strong>CHA <small>VS</small> ATL</strong>
+<span class="game-tab-state"> Pregame </span>
+</a>
+<a class="game-tab" data-game="401910189" href="#game-401910189">
+<span class="game-tab-time">12/27 06:00 <span class="status-dot pregame"></span></span>
+<strong>IND <small>VS</small> UTAH</strong>
+<span class="game-tab-state"> Pregame </span>
+</a>
+<a class="game-tab" data-game="401910190" href="#game-401910190">
+<span class="game-tab-time">12/27 07:00 <span class="status-dot pregame"></span></span>
+<strong>NO <small>VS</small> BKN</strong>
+<span class="game-tab-state"> Pregame </span>
+</a>
+<a class="game-tab" data-game="401910191" href="#game-401910191">
+<span class="game-tab-time">12/27 08:00 <span class="status-dot pregame"></span></span>
+<strong>TOR <small>VS</small> ORL</strong>
+<span class="game-tab-state"> Pregame </span>
+</a>
+<a class="game-tab" data-game="401910192" href="#game-401910192">
+<span class="game-tab-time">12/27 09:00 <span class="status-dot pregame"></span></span>
+<strong>DET <small>VS</small> CHI</strong>
+<span class="game-tab-state"> Pregame </span>
+</a>
+<a class="game-tab" data-game="401910193" href="#game-401910193">
+<span class="game-tab-time">12/27 09:00 <span class="status-dot pregame"></span></span>
+<strong>PHX <small>VS</small> DAL</strong>
+<span class="game-tab-state"> Pregame </span>
+</a>
+<a class="game-tab" data-game="401910194" href="#game-401910194">
+<span class="game-tab-time">12/27 11:30 <span class="status-dot pregame"></span></span>
+<strong>MEM <small>VS</small> LAC</strong>
+<span class="game-tab-state"> Pregame </span>
+</a>
+</section>
+<div class="matchup-panels" data-featured="401910187">
+<article class="game-panel" data-panel="401910187" id="game-401910187" tabindex="-1">
+<section class="match-stage">
+<div class="stage-head"><span>12/27 02:00 · Capital One Arena</span><span class="stage-state pregame"> Pregame </span></div>
+<div class="stage-grid">
+<div class="team-hero team-away">
+<span class="side-label">AWAY</span>
+<div aria-hidden="true" class="avatar avatar-POR"></div>
+<div class="team-label"><div><strong>Trail Blazers</strong><small>POR</small></div></div>
 </div>
-<div class="matchup">
-<div class="side winner">
-<img alt="POR" loading="lazy" src="https://a.espncdn.com/i/teamlogos/nba/500/por.png"/>
-<div class="abbr">POR</div>
-<div class="tname">Portland Trail Blazers</div>
+<div class="model-center">
+<span class="model-kicker">Pregame model</span>
+<div class="arena-score"><b>106</b><i>:</i><b>107</b></div>
+<small>Predicted score (away : home)</small>
+<div class="win-title">Straight-up win probability</div>
+<div class="win-values"><b>43.5%</b><b>56.5%</b></div>
+<div class="match-winbar"><span style="width:43.5%"></span><span style="width:56.5%"></span></div>
+<div class="model-meta"><span>★★☆☆☆ Confidence</span><span>Predicted total <b>213</b></span></div>
 </div>
-<div class="score">
-<div class="nums"><span class="">109</span><i>:</i><span class="dimmer">100</span></div>
-<div class="score-note">Predicted score (away : home)</div>
-<div class="margin">Expected margin -5.8</div>
-</div>
-<div class="side">
-<img alt="UTAH" loading="lazy" src="https://a.espncdn.com/i/teamlogos/nba/500/utah.png"/>
-<div class="abbr">UTAH</div>
-<div class="tname">Utah Jazz</div>
+<div class="team-hero team-home">
+<span class="side-label">HOME</span>
+<div aria-hidden="true" class="avatar avatar-WSH"></div>
+<div class="team-label"><div><strong>Wizards</strong><small>WSH</small></div></div>
 </div>
 </div>
-<div class="winprob">
-<div class="wp-head"><span>Straight-up win probability</span><span class="stars">★★☆☆☆ <em>Confidence</em></span></div>
-<div class="wp-bar">
-<div class="wp-away" style="width: 63.4%">63.4%</div>
-<div class="wp-home" style="width: 36.6%">36.6%</div>
-</div>
-<div class="wp-foot"><span>POR win</span><span>UTAH win</span></div>
-</div>
+<p class="character-note">Team-color fictional characters, not real player likenesses.</p>
+</section>
+<section aria-label="Recent form &amp; head-to-head" class="context-grid">
+<section class="form-panel form-away">
+<div class="context-heading"><span>POR</span><span>Recent form</span></div>
+<div class="form-record"><b>2–3</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill lost" title="2026-12-23 · BOS · 104:107">L</span><span class="result-pill lost" title="2026-12-21 · BKN · 95:112">L</span><span class="result-pill won" title="2026-12-19 · CHA · 119:108">W</span><span class="result-pill won" title="2026-12-17 · IND · 108:100">W</span><span class="result-pill lost" title="2026-12-15 · DEN · 111:120">L</span> </div>
+<div class="form-averages"><div><b>107.4</b><small>Points per game</small></div><div><b>109.4</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · BOS</span><b>104 : 107</b></div><div><span>12-21 · BKN</span><b>95 : 112</b></div><div><span>12-19 · CHA</span><b>119 : 108</b></div><div><span>12-17 · IND</span><b>108 : 100</b></div><div><span>12-15 · DEN</span><b>111 : 120</b></div> </details>
+</section>
+<section class="form-panel form-home">
+<div class="context-heading"><span>WSH</span><span>Recent form</span></div>
+<div class="form-record"><b>2–3</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill lost" title="2026-12-23 · CLE · 112:125">L</span><span class="result-pill won" title="2026-12-22 · TOR · 109:102">W</span><span class="result-pill lost" title="2026-12-20 · BKN · 102:105">L</span><span class="result-pill won" title="2026-12-18 · NY · 108:105">W</span><span class="result-pill lost" title="2026-12-16 · BOS · 114:119">L</span> </div>
+<div class="form-averages"><div><b>109.0</b><small>Points per game</small></div><div><b>111.2</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · CLE</span><b>112 : 125</b></div><div><span>12-22 · TOR</span><b>109 : 102</b></div><div><span>12-20 · BKN</span><b>102 : 105</b></div><div><span>12-18 · NY</span><b>108 : 105</b></div><div><span>12-16 · BOS</span><b>114 : 119</b></div> </details>
+</section>
+<section class="h2h-panel">
+<div class="context-heading"><span>Season head-to-head</span><span>ESPN</span></div>
+<p class="context-empty">No verified meetings</p> </section>
+</section>
+<p class="context-source">ESPN completed regular-season games before matchday. Form and head-to-head are context; win probabilities use the original model.</p>
+<details class="detail forecast-details">
+<summary>Full pregame forecast &amp; rotations</summary>
 <div class="buckets">
 <div class="bcol">
 <div class="bhead">POR Scoring range</div>
-<div class="brow lead"><span class="bl">106-110</span><span class="bb"><i style="width: 48.4%"></i></span><span class="bp">16.1%</span></div>
-<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 46.0%"></i></span><span class="bp">15.3%</span></div>
-<div class="brow"><span class="bl">111-115</span><span class="bb"><i style="width: 42.6%"></i></span><span class="bp">14.2%</span></div>
-<div class="brow"><span class="bl">96-100</span><span class="bb"><i style="width: 37.1%"></i></span><span class="bp">12.4%</span></div>
+<div class="brow lead"><span class="bl">101-105</span><span class="bb"><i style="width: 57.0%"></i></span><span class="bp">19.0%</span></div>
+<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 54.7%"></i></span><span class="bp">18.2%</span></div>
+<div class="brow"><span class="bl">96-100</span><span class="bb"><i style="width: 46.4%"></i></span><span class="bp">15.5%</span></div>
+<div class="brow"><span class="bl">111-115</span><span class="bb"><i style="width: 41.4%"></i></span><span class="bp">13.8%</span></div>
 </div>
 <div class="bcol">
-<div class="bhead">UTAH Scoring range</div>
-<div class="brow lead"><span class="bl">101-105</span><span class="bb"><i style="width: 46.1%"></i></span><span class="bp">15.4%</span></div>
-<div class="brow"><span class="bl">96-100</span><span class="bb"><i style="width: 45.6%"></i></span><span class="bp">15.2%</span></div>
-<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 39.6%"></i></span><span class="bp">13.2%</span></div>
-<div class="brow"><span class="bl">91-95</span><span class="bb"><i style="width: 38.0%"></i></span><span class="bp">12.6%</span></div>
+<div class="bhead">WSH Scoring range</div>
+<div class="brow lead"><span class="bl">106-110</span><span class="bb"><i style="width: 44.8%"></i></span><span class="bp">14.9%</span></div>
+<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 42.4%"></i></span><span class="bp">14.1%</span></div>
+<div class="brow"><span class="bl">111-115</span><span class="bb"><i style="width: 40.5%"></i></span><span class="bp">13.5%</span></div>
+<div class="brow"><span class="bl">96-100</span><span class="bb"><i style="width: 34.3%"></i></span><span class="bp">11.4%</span></div>
 </div>
 </div>
 <div class="mini">
-<div><span>Predicted total</span><b>209</b> <em>206-210</em></div>
-<div><span>Both scoring ranges hit</span><b>2.5%</b></div>
-<div><span>Most likely score</span><b>105-100</b></div>
+<div><span>Predicted total</span><b>213</b> <em>211-215</em></div>
+<div><span>Both scoring ranges hit</span><b>2.8%</b></div>
+<div><span>Most likely score</span><b>103-107</b></div>
 </div>
 <details class="detail">
 <summary>Absences &amp; availability (7 rotation players affected)</summary>
 <div class="detail-body">
 <div class="ds">
-<h4>POR · Estimated loss: 13.0 points (availability 89%)</h4>
+<h4>POR · Estimated loss: 10.5 points (availability 91%)</h4>
 <ul>
 <li>
 <span class="st st-out">OUT</span>
 <b>Shaedon Sharpe</b> <em>G</em>
-<span class="lost">Impact −5.8 points</span>
+<span class="lost">Impact −6.3 points</span>
 </li>
 <li>
 <span class="st st-out">OUT</span>
-<b>Ja Morant</b> <em>G</em>
-<span class="lost">Impact −5.1 points</span>
+<b>Damian Lillard</b> <em>G</em>
+<span class="lost">Impact −3.5 points</span>
 </li>
-<li>
-<span class="st st-questionable">QUESTIONABLE</span>
-<b>Robert Williams III</b> <em>C</em>
-<span class="lost">Impact −1.1 points</span>
-<span class="warn" title="Sources disagree">⚠︎</span> </li>
 </ul>
 </div>
 <div class="ds">
-<h4>UTAH · Estimated loss: 25.9 points (availability 80%)</h4>
+<h4>WSH · Estimated loss: 8.9 points (availability 92%)</h4>
 <ul>
 <li>
-<span class="st st-out">OUT</span>
-<b>Jaren Jackson Jr.</b> <em>F</em>
-<span class="lost">Impact −10.2 points</span>
-</li>
-<li>
-<span class="st st-out">OUT</span>
-<b>Blake Hinson</b> <em>F</em>
-<span class="lost">Impact −6.1 points</span>
-</li>
-<li>
 <span class="st st-questionable">QUESTIONABLE</span>
-<b>Lauri Markkanen</b> <em>F</em>
-<span class="lost">Impact −6.0 points</span>
+<b>Anthony Davis</b> <em>F</em>
+<span class="lost">Impact −2.3 points</span>
 <span class="warn" title="Sources disagree">⚠︎</span> </li>
 <li>
 <span class="st st-out">OUT</span>
-<b>Trey Alexander</b> <em>G</em>
-<span class="lost">Impact −2.5 points</span>
+<b>Tristan Vukcevic</b> <em>F</em>
+<span class="lost">Impact −1.8 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Justin Champagnie</b> <em>F</em>
+<span class="lost">Impact −1.7 points</span>
+</li>
+<li>
+<span class="st st-questionable">QUESTIONABLE</span>
+<b>Kyshawn George</b> <em>F</em>
+<span class="lost">Impact −1.7 points</span>
+<span class="warn" title="Sources disagree">⚠︎</span> </li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Jamir Watkins</b> <em>G</em>
+<span class="lost">Impact −1.4 points</span>
 </li>
 </ul>
 </div>
@@ -184,17 +241,360 @@
 <table class="mini-table">
 <thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
 <tbody>
-<tr><td>Deni Avdija</td><td>33.2</td><td>24.4</td></tr>
-<tr><td>Toumani Camara</td><td>31.5</td><td>15.0</td></tr>
-<tr><td>Jrue Holiday</td><td>28.6</td><td>15.4</td></tr>
-<tr><td>Donovan Clingan</td><td>26.7</td><td>11.9</td></tr>
-<tr><td>Scoot Henderson</td><td>23.6</td><td>12.1</td></tr>
-<tr><td>Sidy Cissoko</td><td>20.2</td><td>5.5</td></tr>
-<tr><td>Micah Potter</td><td>18.2</td><td>8.9</td></tr>
-<tr><td>Damian Lillard</td><td>12.0</td><td>5.0</td></tr>
-<tr><td>Branden Carlson</td><td>11.8</td><td>5.7</td></tr>
-<tr><td>Robert Williams III</td><td>8.7</td><td>4.0</td></tr>
-<tr><td>Yang Hansen</td><td>7.3</td><td>2.3</td></tr>
+<tr><td>Deni Avdija</td><td>33.3</td><td>23.7</td></tr>
+<tr><td>Toumani Camara</td><td>32.4</td><td>13.8</td></tr>
+<tr><td>Ja Morant</td><td>29.1</td><td>18.5</td></tr>
+<tr><td>Jrue Holiday</td><td>28.7</td><td>14.4</td></tr>
+<tr><td>Donovan Clingan</td><td>27.3</td><td>11.6</td></tr>
+<tr><td>Scoot Henderson</td><td>25.4</td><td>11.9</td></tr>
+<tr><td>Sidy Cissoko</td><td>23.5</td><td>6.7</td></tr>
+<tr><td>Robert Williams III</td><td>16.6</td><td>6.3</td></tr>
+<tr><td>Micah Potter</td><td>12.8</td><td>5.1</td></tr>
+<tr><td>Jayson Kent</td><td>10.9</td><td>4.0</td></tr>
+</tbody>
+</table>
+</div>
+<div class="ds">
+<h4>WSH</h4>
+<table class="mini-table">
+<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
+<tbody>
+<tr><td>Trae Young</td><td>30.3</td><td>17.7</td></tr>
+<tr><td>Alex Sarr</td><td>26.6</td><td>12.1</td></tr>
+<tr><td>AJ Dybantsa</td><td>25.7</td><td>11.2</td></tr>
+<tr><td>Bilal Coulibaly</td><td>24.3</td><td>7.9</td></tr>
+<tr><td>Tre Johnson</td><td>20.3</td><td>8.9</td></tr>
+<tr><td>Bub Carrington</td><td>18.5</td><td>5.9</td></tr>
+<tr><td>Deandre Ayton</td><td>17.6</td><td>6.3</td></tr>
+<tr><td>Anthony Davis</td><td>16.7</td><td>11.5</td></tr>
+<tr><td>Khris Middleton</td><td>16.4</td><td>5.0</td></tr>
+<tr><td>Kyshawn George</td><td>16.1</td><td>8.4</td></tr>
+<tr><td>Will Riley</td><td>15.8</td><td>6.2</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</details>
+</details>
+</article>
+<article class="game-panel" data-panel="401910188" id="game-401910188" tabindex="-1">
+<section class="match-stage">
+<div class="stage-head"><span>12/27 04:30 · State Farm Arena</span><span class="stage-state pregame"> Pregame </span></div>
+<div class="stage-grid">
+<div class="team-hero team-away">
+<span class="side-label">AWAY</span>
+<div aria-hidden="true" class="avatar avatar-CHA"></div>
+<div class="team-label"><div><strong>Hornets</strong><small>CHA</small></div></div>
+</div>
+<div class="model-center">
+<span class="model-kicker">Pregame model</span>
+<div class="arena-score"><b>100</b><i>:</i><b>102</b></div>
+<small>Predicted score (away : home)</small>
+<div class="win-title">Straight-up win probability</div>
+<div class="win-values"><b>39.0%</b><b>61.0%</b></div>
+<div class="match-winbar"><span style="width:39.0%"></span><span style="width:61.0%"></span></div>
+<div class="model-meta"><span>★★★☆☆ Confidence</span><span>Predicted total <b>202</b></span></div>
+</div>
+<div class="team-hero team-home">
+<span class="side-label">HOME</span>
+<div aria-hidden="true" class="avatar avatar-ATL"></div>
+<div class="team-label"><div><strong>Hawks</strong><small>ATL</small></div></div>
+</div>
+</div>
+<p class="character-note">Team-color fictional characters, not real player likenesses.</p>
+</section>
+<section aria-label="Recent form &amp; head-to-head" class="context-grid">
+<section class="form-panel form-away">
+<div class="context-heading"><span>CHA</span><span>Recent form</span></div>
+<div class="form-record"><b>4–1</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill won" title="2026-12-23 · ORL · 129:114">W</span><span class="result-pill won" title="2026-12-21 · PHI · 107:96">W</span><span class="result-pill lost" title="2026-12-19 · POR · 108:119">L</span><span class="result-pill won" title="2026-12-18 · OKC · 121:109">W</span><span class="result-pill won" title="2026-12-16 · LAC · 109:86">W</span> </div>
+<div class="form-averages"><div><b>114.8</b><small>Points per game</small></div><div><b>104.8</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · ORL</span><b>129 : 114</b></div><div><span>12-21 · PHI</span><b>107 : 96</b></div><div><span>12-19 · POR</span><b>108 : 119</b></div><div><span>12-18 · OKC</span><b>121 : 109</b></div><div><span>12-16 · LAC</span><b>109 : 86</b></div> </details>
+</section>
+<section class="form-panel form-home">
+<div class="context-heading"><span>ATL</span><span>Recent form</span></div>
+<div class="form-record"><b>3–2</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill won" title="2026-12-23 · DET · 129:102">W</span><span class="result-pill lost" title="2026-12-20 · OKC · 110:120">L</span><span class="result-pill won" title="2026-12-19 · ORL · 99:91">W</span><span class="result-pill won" title="2026-12-17 · DEN · 122:115">W</span><span class="result-pill lost" title="2026-12-14 · PHX · 106:124">L</span> </div>
+<div class="form-averages"><div><b>113.2</b><small>Points per game</small></div><div><b>110.4</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · DET</span><b>129 : 102</b></div><div><span>12-20 · OKC</span><b>110 : 120</b></div><div><span>12-19 · ORL</span><b>99 : 91</b></div><div><span>12-17 · DEN</span><b>122 : 115</b></div><div><span>12-14 · PHX</span><b>106 : 124</b></div> </details>
+</section>
+<section class="h2h-panel">
+<div class="context-heading"><span>Season head-to-head</span><span>ESPN</span></div>
+<div class="h2h-record"><span>CHA</span><b>0–2</b><span>ATL</span></div>
+<div class="h2h-matches">
+<div><span>11-20</span><b>97 : 111</b></div><div><span>10-23</span><b>81 : 128</b></div> </div>
+</section>
+</section>
+<p class="context-source">ESPN completed regular-season games before matchday. Form and head-to-head are context; win probabilities use the original model.</p>
+<details class="detail forecast-details">
+<summary>Full pregame forecast &amp; rotations</summary>
+<div class="buckets">
+<div class="bcol">
+<div class="bhead">CHA Scoring range</div>
+<div class="brow lead"><span class="bl">96-100</span><span class="bb"><i style="width: 52.0%"></i></span><span class="bp">17.3%</span></div>
+<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 46.8%"></i></span><span class="bp">15.6%</span></div>
+<div class="brow"><span class="bl">91-95</span><span class="bb"><i style="width: 46.4%"></i></span><span class="bp">15.5%</span></div>
+<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 36.1%"></i></span><span class="bp">12.0%</span></div>
+</div>
+<div class="bcol">
+<div class="bhead">ATL Scoring range</div>
+<div class="brow lead"><span class="bl">101-105</span><span class="bb"><i style="width: 57.8%"></i></span><span class="bp">19.3%</span></div>
+<div class="brow"><span class="bl">96-100</span><span class="bb"><i style="width: 51.7%"></i></span><span class="bp">17.2%</span></div>
+<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 49.7%"></i></span><span class="bp">16.6%</span></div>
+<div class="brow"><span class="bl">91-95</span><span class="bb"><i style="width: 37.7%"></i></span><span class="bp">12.6%</span></div>
+</div>
+</div>
+<div class="mini">
+<div><span>Predicted total</span><b>202</b> <em>201-205</em></div>
+<div><span>Both scoring ranges hit</span><b>3.3%</b></div>
+<div><span>Most likely score</span><b>97-107</b></div>
+</div>
+<details class="detail">
+<summary>Absences &amp; availability (8 rotation players affected)</summary>
+<div class="detail-body">
+<div class="ds">
+<h4>CHA · Estimated loss: 18.5 points (availability 84%)</h4>
+<ul>
+<li>
+<span class="st st-out">OUT</span>
+<b>Kon Knueppel</b> <em>G</em>
+<span class="lost">Impact −6.5 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Coby White</b> <em>G</em>
+<span class="lost">Impact −6.4 points</span>
+</li>
+<li>
+<span class="st st-questionable">QUESTIONABLE</span>
+<b>Grayson Allen</b> <em>G</em>
+<span class="lost">Impact −2.9 points</span>
+<span class="warn" title="Sources disagree">⚠︎</span> </li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Moussa Diabate</b> <em>F</em>
+<span class="lost">Impact −2.8 points</span>
+</li>
+</ul>
+</div>
+<div class="ds">
+<h4>ATL · Estimated loss: 17.0 points (availability 86%)</h4>
+<ul>
+<li>
+<span class="st st-out">OUT</span>
+<b>Jalen Johnson</b> <em>F</em>
+<span class="lost">Impact −5.8 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>CJ McCollum</b> <em>G</em>
+<span class="lost">Impact −4.6 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Aaron Wiggins</b> <em>G</em>
+<span class="lost">Impact −3.4 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Mouhamed Gueye</b> <em>F</em>
+<span class="lost">Impact −1.2 points</span>
+</li>
+</ul>
+</div>
+</div>
+</details>
+<details class="detail">
+<summary>Expected rotation &amp; minutes</summary>
+<div class="detail-body rot">
+<div class="ds">
+<h4>CHA</h4>
+<table class="mini-table">
+<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
+<tbody>
+<tr><td>Brandon Miller</td><td>30.5</td><td>18.6</td></tr>
+<tr><td>Naz Reid</td><td>30.4</td><td>15.3</td></tr>
+<tr><td>Royce O'Neale</td><td>22.4</td><td>6.4</td></tr>
+<tr><td>Sion James</td><td>20.8</td><td>4.2</td></tr>
+<tr><td>Grant Williams</td><td>19.7</td><td>7.4</td></tr>
+<tr><td>Ryan Kalkbrenner</td><td>18.9</td><td>6.2</td></tr>
+<tr><td>Dennis Schroder</td><td>16.5</td><td>5.6</td></tr>
+<tr><td>Grayson Allen</td><td>13.8</td><td>7.4</td></tr>
+<tr><td>PJ Hall</td><td>13.8</td><td>4.5</td></tr>
+<tr><td>Christian Anderson</td><td>13.0</td><td>5.3</td></tr>
+<tr><td>Tidjane Salaun</td><td>10.7</td><td>4.5</td></tr>
+</tbody>
+</table>
+</div>
+<div class="ds">
+<h4>ATL</h4>
+<table class="mini-table">
+<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
+<tbody>
+<tr><td>Dyson Daniels</td><td>34.1</td><td>9.9</td></tr>
+<tr><td>Nickeil Alexander-Walker</td><td>33.8</td><td>21.7</td></tr>
+<tr><td>Onyeka Okongwu</td><td>32.1</td><td>15.9</td></tr>
+<tr><td>Luguentz Dort</td><td>27.1</td><td>10.0</td></tr>
+<tr><td>Kingston Flemings</td><td>20.2</td><td>6.9</td></tr>
+<tr><td>Corey Kispert</td><td>18.1</td><td>10.4</td></tr>
+<tr><td>Jock Landale</td><td>18.1</td><td>8.4</td></tr>
+<tr><td>Jalen Wilson</td><td>14.2</td><td>5.0</td></tr>
+<tr><td>Zuby Ejiofor</td><td>12.7</td><td>4.9</td></tr>
+<tr><td>Dorian Finney-Smith</td><td>12.2</td><td>2.3</td></tr>
+<tr><td>RayJ Dennis</td><td>11.1</td><td>3.8</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</details>
+</details>
+</article>
+<article class="game-panel" data-panel="401910189" id="game-401910189" tabindex="-1">
+<section class="match-stage">
+<div class="stage-head"><span>12/27 06:00 · Delta Center</span><span class="stage-state pregame"> Pregame </span></div>
+<div class="stage-grid">
+<div class="team-hero team-away">
+<span class="side-label">AWAY</span>
+<div aria-hidden="true" class="avatar avatar-IND"></div>
+<div class="team-label"><div><strong>Pacers</strong><small>IND</small></div></div>
+</div>
+<div class="model-center">
+<span class="model-kicker">Pregame model</span>
+<div class="arena-score"><b>113</b><i>:</i><b>111</b></div>
+<small>Predicted score (away : home)</small>
+<div class="win-title">Straight-up win probability</div>
+<div class="win-values"><b>48.4%</b><b>51.6%</b></div>
+<div class="match-winbar"><span style="width:48.4%"></span><span style="width:51.6%"></span></div>
+<div class="model-meta"><span>★★☆☆☆ Confidence</span><span>Predicted total <b>224</b></span></div>
+</div>
+<div class="team-hero team-home">
+<span class="side-label">HOME</span>
+<div aria-hidden="true" class="avatar avatar-UTAH"></div>
+<div class="team-label"><div><strong>Jazz</strong><small>UTAH</small></div></div>
+</div>
+</div>
+<p class="character-note">Team-color fictional characters, not real player likenesses.</p>
+</section>
+<section aria-label="Recent form &amp; head-to-head" class="context-grid">
+<section class="form-panel form-away">
+<div class="context-heading"><span>IND</span><span>Recent form</span></div>
+<div class="form-record"><b>3–2</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill won" title="2026-12-23 · PHX · 111:82">W</span><span class="result-pill lost" title="2026-12-21 · LAL · 108:109">L</span><span class="result-pill won" title="2026-12-20 · LAC · 132:124">W</span><span class="result-pill lost" title="2026-12-17 · POR · 100:108">L</span><span class="result-pill won" title="2026-12-16 · GS · 129:106">W</span> </div>
+<div class="form-averages"><div><b>116.0</b><small>Points per game</small></div><div><b>105.8</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · PHX</span><b>111 : 82</b></div><div><span>12-21 · LAL</span><b>108 : 109</b></div><div><span>12-20 · LAC</span><b>132 : 124</b></div><div><span>12-17 · POR</span><b>100 : 108</b></div><div><span>12-16 · GS</span><b>129 : 106</b></div> </details>
+</section>
+<section class="form-panel form-home">
+<div class="context-heading"><span>UTAH</span><span>Recent form</span></div>
+<div class="form-record"><b>1–4</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill won" title="2026-12-23 · NY · 127:114">W</span><span class="result-pill lost" title="2026-12-20 · CLE · 115:119">L</span><span class="result-pill lost" title="2026-12-18 · BOS · 129:144">L</span><span class="result-pill lost" title="2026-12-16 · CHI · 96:131">L</span><span class="result-pill lost" title="2026-12-14 · MIN · 115:119">L</span> </div>
+<div class="form-averages"><div><b>116.4</b><small>Points per game</small></div><div><b>125.4</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · NY</span><b>127 : 114</b></div><div><span>12-20 · CLE</span><b>115 : 119</b></div><div><span>12-18 · BOS</span><b>129 : 144</b></div><div><span>12-16 · CHI</span><b>96 : 131</b></div><div><span>12-14 · MIN</span><b>115 : 119</b></div> </details>
+</section>
+<section class="h2h-panel">
+<div class="context-heading"><span>Season head-to-head</span><span>ESPN</span></div>
+<p class="context-empty">No verified meetings</p> </section>
+</section>
+<p class="context-source">ESPN completed regular-season games before matchday. Form and head-to-head are context; win probabilities use the original model.</p>
+<details class="detail forecast-details">
+<summary>Full pregame forecast &amp; rotations</summary>
+<div class="buckets">
+<div class="bcol">
+<div class="bhead">IND Scoring range</div>
+<div class="brow lead"><span class="bl">111-115</span><span class="bb"><i style="width: 56.7%"></i></span><span class="bp">18.9%</span></div>
+<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 55.3%"></i></span><span class="bp">18.4%</span></div>
+<div class="brow"><span class="bl">116-120</span><span class="bb"><i style="width: 45.1%"></i></span><span class="bp">15.0%</span></div>
+<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 42.7%"></i></span><span class="bp">14.2%</span></div>
+</div>
+<div class="bcol">
+<div class="bhead">UTAH Scoring range</div>
+<div class="brow lead"><span class="bl">111-115</span><span class="bb"><i style="width: 50.2%"></i></span><span class="bp">16.8%</span></div>
+<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 48.5%"></i></span><span class="bp">16.2%</span></div>
+<div class="brow"><span class="bl">116-120</span><span class="bb"><i style="width: 43.3%"></i></span><span class="bp">14.4%</span></div>
+<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 38.8%"></i></span><span class="bp">12.9%</span></div>
+</div>
+</div>
+<div class="mini">
+<div><span>Predicted total</span><b>224</b> <em>221-225</em></div>
+<div><span>Both scoring ranges hit</span><b>3.2%</b></div>
+<div><span>Most likely score</span><b>109-111</b></div>
+</div>
+<details class="detail">
+<summary>Absences &amp; availability (7 rotation players affected)</summary>
+<div class="detail-body">
+<div class="ds">
+<h4>IND · Estimated loss: 2.5 points (availability 98%)</h4>
+<ul>
+<li>
+<span class="st st-out">OUT</span>
+<b>Quenton Jackson</b> <em>G</em>
+<span class="lost">Impact −1.0 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Tyrese Haliburton</b> <em>G</em>
+<span class="lost">Impact −0.8 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Ben Sheppard</b> <em>G</em>
+<span class="lost">Impact −0.7 points</span>
+</li>
+</ul>
+</div>
+<div class="ds">
+<h4>UTAH · Estimated loss: 2.6 points (availability 98%)</h4>
+<ul>
+<li>
+<span class="st st-questionable">QUESTIONABLE</span>
+<b>Lauri Markkanen</b> <em>F</em>
+<span class="lost">Impact −1.0 points</span>
+<span class="warn" title="Sources disagree">⚠︎</span> </li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Darryn Peterson</b> <em>G</em>
+<span class="lost">Impact −0.9 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Josh Green</b> <em>G</em>
+<span class="lost">Impact −0.4 points</span>
+</li>
+<li>
+<span class="st st-questionable">QUESTIONABLE</span>
+<b>Jusuf Nurkic</b> <em>C</em>
+<span class="lost">Impact −0.4 points</span>
+<span class="warn" title="Sources disagree">⚠︎</span> </li>
+</ul>
+</div>
+</div>
+</details>
+<details class="detail">
+<summary>Expected rotation &amp; minutes</summary>
+<div class="detail-body rot">
+<div class="ds">
+<h4>IND</h4>
+<table class="mini-table">
+<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
+<tbody>
+<tr><td>Andrew Nembhard</td><td>30.5</td><td>13.3</td></tr>
+<tr><td>Pascal Siakam</td><td>30.4</td><td>21.5</td></tr>
+<tr><td>Aaron Nesmith</td><td>27.7</td><td>12.8</td></tr>
+<tr><td>Kelly Oubre Jr.</td><td>26.4</td><td>12.9</td></tr>
+<tr><td>Ivica Zubac</td><td>24.0</td><td>11.3</td></tr>
+<tr><td>Obi Toppin</td><td>18.5</td><td>11.7</td></tr>
+<tr><td>Jarace Walker</td><td>18.0</td><td>6.3</td></tr>
+<tr><td>Kobe Brown</td><td>16.9</td><td>6.3</td></tr>
+<tr><td>Jalen Slawson</td><td>16.5</td><td>5.1</td></tr>
+<tr><td>Johnny Furphy</td><td>15.7</td><td>4.1</td></tr>
+<tr><td>T.J. McConnell</td><td>15.4</td><td>7.7</td></tr>
 </tbody>
 </table>
 </div>
@@ -203,242 +603,124 @@
 <table class="mini-table">
 <thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
 <tbody>
-<tr><td>Keyonte George</td><td>31.8</td><td>23.5</td></tr>
-<tr><td>Ace Bailey</td><td>27.2</td><td>13.3</td></tr>
-<tr><td>Isaiah Collier</td><td>22.6</td><td>9.6</td></tr>
-<tr><td>Svi Mykhailiuk</td><td>20.4</td><td>7.1</td></tr>
-<tr><td>Brice Sensabaugh</td><td>20.1</td><td>13.0</td></tr>
-<tr><td>Jaxson Hayes</td><td>19.7</td><td>8.4</td></tr>
-<tr><td>Kyle Filipowski</td><td>19.6</td><td>7.9</td></tr>
-<tr><td>Mo Bamba</td><td>18.7</td><td>5.6</td></tr>
-<tr><td>Josh Okogie</td><td>16.5</td><td>3.5</td></tr>
-<tr><td>Lauri Markkanen</td><td>15.8</td><td>11.6</td></tr>
-<tr><td>Josh Green</td><td>15.4</td><td>4.0</td></tr>
+<tr><td>Keyonte George</td><td>32.0</td><td>20.4</td></tr>
+<tr><td>Ace Bailey</td><td>28.3</td><td>13.7</td></tr>
+<tr><td>Jaren Jackson Jr.</td><td>21.8</td><td>17.7</td></tr>
+<tr><td>Jaxson Hayes</td><td>20.6</td><td>9.4</td></tr>
+<tr><td>Brice Sensabaugh</td><td>20.6</td><td>12.4</td></tr>
+<tr><td>Svi Mykhailiuk</td><td>20.1</td><td>7.2</td></tr>
+<tr><td>Isaiah Collier</td><td>18.5</td><td>7.9</td></tr>
+<tr><td>Mo Bamba</td><td>17.3</td><td>6.2</td></tr>
+<tr><td>Josh Okogie</td><td>15.7</td><td>3.5</td></tr>
+<tr><td>Lauri Markkanen</td><td>15.4</td><td>10.4</td></tr>
+<tr><td>Cam Thomas</td><td>15.2</td><td>9.7</td></tr>
 </tbody>
 </table>
 </div>
 </div>
+</details>
 </details>
 </article>
-<article class="card">
-<div class="card-top">
-<span class="tipoff">11/01 06:00</span>
-<span class="tag">Pregame</span> <span class="venue">Spectrum Center</span>
+<article class="game-panel" data-panel="401910190" id="game-401910190" tabindex="-1">
+<section class="match-stage">
+<div class="stage-head"><span>12/27 07:00 · Barclays Center</span><span class="stage-state pregame"> Pregame </span></div>
+<div class="stage-grid">
+<div class="team-hero team-away">
+<span class="side-label">AWAY</span>
+<div aria-hidden="true" class="avatar avatar-NO"></div>
+<div class="team-label"><div><strong>Pelicans</strong><small>NO</small></div></div>
 </div>
-<div class="matchup">
-<div class="side">
-<img alt="PHI" loading="lazy" src="https://a.espncdn.com/i/teamlogos/nba/500/phi.png"/>
-<div class="abbr">PHI</div>
-<div class="tname">Philadelphia 76ers</div>
+<div class="model-center">
+<span class="model-kicker">Pregame model</span>
+<div class="arena-score"><b>112</b><i>:</i><b>113</b></div>
+<small>Predicted score (away : home)</small>
+<div class="win-title">Straight-up win probability</div>
+<div class="win-values"><b>41.5%</b><b>58.5%</b></div>
+<div class="match-winbar"><span style="width:41.5%"></span><span style="width:58.5%"></span></div>
+<div class="model-meta"><span>★★☆☆☆ Confidence</span><span>Predicted total <b>225</b></span></div>
 </div>
-<div class="score">
-<div class="nums"><span class="dimmer">97</span><i>:</i><span class="">101</span></div>
-<div class="score-note">Predicted score (away : home)</div>
-<div class="margin">Expected margin +6.1</div>
-</div>
-<div class="side winner">
-<img alt="CHA" loading="lazy" src="https://a.espncdn.com/i/teamlogos/nba/500/cha.png"/>
-<div class="abbr">CHA</div>
-<div class="tname">Charlotte Hornets</div>
+<div class="team-hero team-home">
+<span class="side-label">HOME</span>
+<div aria-hidden="true" class="avatar avatar-BKN"></div>
+<div class="team-label"><div><strong>Nets</strong><small>BKN</small></div></div>
 </div>
 </div>
-<div class="winprob">
-<div class="wp-head"><span>Straight-up win probability</span><span class="stars">★★☆☆☆ <em>Confidence</em></span></div>
-<div class="wp-bar">
-<div class="wp-away" style="width: 36.5%">36.5%</div>
-<div class="wp-home" style="width: 63.5%">63.5%</div>
-</div>
-<div class="wp-foot"><span>PHI win</span><span>CHA win</span></div>
-</div>
+<p class="character-note">Team-color fictional characters, not real player likenesses.</p>
+</section>
+<section aria-label="Recent form &amp; head-to-head" class="context-grid">
+<section class="form-panel form-away">
+<div class="context-heading"><span>NO</span><span>Recent form</span></div>
+<div class="form-record"><b>0–5</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill lost" title="2026-12-23 · OKC · 98:108">L</span><span class="result-pill lost" title="2026-12-21 · MEM · 90:102">L</span><span class="result-pill lost" title="2026-12-20 · SA · 96:109">L</span><span class="result-pill lost" title="2026-12-18 · SAC · 112:123">L</span><span class="result-pill lost" title="2026-12-16 · NY · 113:114">L</span> </div>
+<div class="form-averages"><div><b>101.8</b><small>Points per game</small></div><div><b>111.2</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · OKC</span><b>98 : 108</b></div><div><span>12-21 · MEM</span><b>90 : 102</b></div><div><span>12-20 · SA</span><b>96 : 109</b></div><div><span>12-18 · SAC</span><b>112 : 123</b></div><div><span>12-16 · NY</span><b>113 : 114</b></div> </details>
+</section>
+<section class="form-panel form-home">
+<div class="context-heading"><span>BKN</span><span>Recent form</span></div>
+<div class="form-record"><b>2–3</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill lost" title="2026-12-23 · SA · 90:94">L</span><span class="result-pill won" title="2026-12-21 · POR · 112:95">W</span><span class="result-pill won" title="2026-12-20 · WSH · 105:102">W</span><span class="result-pill lost" title="2026-12-18 · ORL · 97:101">L</span><span class="result-pill lost" title="2026-12-16 · DAL · 118:124">L</span> </div>
+<div class="form-averages"><div><b>104.4</b><small>Points per game</small></div><div><b>103.2</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · SA</span><b>90 : 94</b></div><div><span>12-21 · POR</span><b>112 : 95</b></div><div><span>12-20 · WSH</span><b>105 : 102</b></div><div><span>12-18 · ORL</span><b>97 : 101</b></div><div><span>12-16 · DAL</span><b>118 : 124</b></div> </details>
+</section>
+<section class="h2h-panel">
+<div class="context-heading"><span>Season head-to-head</span><span>ESPN</span></div>
+<div class="h2h-record"><span>NO</span><b>0–2</b><span>BKN</span></div>
+<div class="h2h-matches">
+<div><span>12-10</span><b>116 : 121</b></div><div><span>11-11</span><b>111 : 145</b></div> </div>
+</section>
+</section>
+<p class="context-source">ESPN completed regular-season games before matchday. Form and head-to-head are context; win probabilities use the original model.</p>
+<details class="detail forecast-details">
+<summary>Full pregame forecast &amp; rotations</summary>
 <div class="buckets">
-<div class="bcol">
-<div class="bhead">PHI Scoring range</div>
-<div class="brow lead"><span class="bl">91-95</span><span class="bb"><i style="width: 46.4%"></i></span><span class="bp">15.5%</span></div>
-<div class="brow"><span class="bl">96-100</span><span class="bb"><i style="width: 45.8%"></i></span><span class="bp">15.3%</span></div>
-<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 38.9%"></i></span><span class="bp">13.0%</span></div>
-<div class="brow"><span class="bl">86-90</span><span class="bb"><i style="width: 38.7%"></i></span><span class="bp">12.9%</span></div>
-</div>
-<div class="bcol">
-<div class="bhead">CHA Scoring range</div>
-<div class="brow lead"><span class="bl">101-105</span><span class="bb"><i style="width: 52.8%"></i></span><span class="bp">17.6%</span></div>
-<div class="brow"><span class="bl">96-100</span><span class="bb"><i style="width: 51.0%"></i></span><span class="bp">17.0%</span></div>
-<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 44.5%"></i></span><span class="bp">14.8%</span></div>
-<div class="brow"><span class="bl">91-95</span><span class="bb"><i style="width: 40.1%"></i></span><span class="bp">13.4%</span></div>
-</div>
-</div>
-<div class="mini">
-<div><span>Predicted total</span><b>198</b> <em>196-200</em></div>
-<div><span>Both scoring ranges hit</span><b>2.7%</b></div>
-<div><span>Most likely score</span><b>93-101</b></div>
-</div>
-<details class="detail">
-<summary>Absences &amp; availability (7 rotation players affected)</summary>
-<div class="detail-body">
-<div class="ds">
-<h4>PHI · Estimated loss: 24.7 points (availability 80%)</h4>
-<ul>
-<li>
-<span class="st st-out">OUT</span>
-<b>Joel Embiid</b> <em>C</em>
-<span class="lost">Impact −8.3 points</span>
-</li>
-<li>
-<span class="st st-out">OUT</span>
-<b>LeBron James</b> <em>F</em>
-<span class="lost">Impact −6.5 points</span>
-</li>
-<li>
-<span class="st st-questionable">QUESTIONABLE</span>
-<b>Jaylen Brown</b> <em>G</em>
-<span class="lost">Impact −4.4 points</span>
-<span class="warn" title="Sources disagree">⚠︎</span> </li>
-<li>
-<span class="st st-out">OUT</span>
-<b>Dominick Barlow</b> <em>F</em>
-<span class="lost">Impact −2.6 points</span>
-</li>
-</ul>
-</div>
-<div class="ds">
-<h4>CHA · Estimated loss: 15.9 points (availability 86%)</h4>
-<ul>
-<li>
-<span class="st st-out">OUT</span>
-<b>Kon Knueppel</b> <em>G</em>
-<span class="lost">Impact −6.9 points</span>
-</li>
-<li>
-<span class="st st-out">OUT</span>
-<b>Coby White</b> <em>G</em>
-<span class="lost">Impact −5.7 points</span>
-</li>
-<li>
-<span class="st st-out">OUT</span>
-<b>Grant Williams</b> <em>F</em>
-<span class="lost">Impact −2.6 points</span>
-</li>
-</ul>
-</div>
-</div>
-</details>
-<details class="detail">
-<summary>Expected rotation &amp; minutes</summary>
-<div class="detail-body rot">
-<div class="ds">
-<h4>PHI</h4>
-<table class="mini-table">
-<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
-<tbody>
-<tr><td>Tyrese Maxey</td><td>37.4</td><td>28.2</td></tr>
-<tr><td>VJ Edgecombe</td><td>33.9</td><td>14.2</td></tr>
-<tr><td>Rayan Rupert</td><td>30.6</td><td>11.8</td></tr>
-<tr><td>Anfernee Simons</td><td>26.7</td><td>13.4</td></tr>
-<tr><td>Dean Wade</td><td>23.3</td><td>5.4</td></tr>
-<tr><td>Kentavious Caldwell-Pope</td><td>22.4</td><td>7.8</td></tr>
-<tr><td>Caleb Love</td><td>18.9</td><td>8.2</td></tr>
-<tr><td>Jaylen Brown</td><td>17.3</td><td>13.0</td></tr>
-<tr><td>Adem Bona</td><td>15.6</td><td>3.5</td></tr>
-<tr><td>Justin Edwards</td><td>13.9</td><td>4.9</td></tr>
-</tbody>
-</table>
-</div>
-<div class="ds">
-<h4>CHA</h4>
-<table class="mini-table">
-<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
-<tbody>
-<tr><td>Brandon Miller</td><td>33.0</td><td>22.1</td></tr>
-<tr><td>Grayson Allen</td><td>29.3</td><td>16.2</td></tr>
-<tr><td>Naz Reid</td><td>27.8</td><td>14.8</td></tr>
-<tr><td>Royce O'Neale</td><td>25.7</td><td>8.3</td></tr>
-<tr><td>Sion James</td><td>24.7</td><td>4.7</td></tr>
-<tr><td>Ryan Kalkbrenner</td><td>20.5</td><td>7.4</td></tr>
-<tr><td>Dennis Schroder</td><td>15.3</td><td>5.6</td></tr>
-<tr><td>PJ Hall</td><td>14.8</td><td>4.8</td></tr>
-<tr><td>Moussa Diabate</td><td>14.5</td><td>5.0</td></tr>
-<tr><td>Liam McNeeley</td><td>11.2</td><td>3.6</td></tr>
-<tr><td>Tidjane Salaun</td><td>8.7</td><td>3.2</td></tr>
-</tbody>
-</table>
-</div>
-</div>
-</details>
-</article>
-<article class="card">
-<div class="card-top">
-<span class="tipoff">11/01 07:00</span>
-<span class="tag">Pregame</span> <span class="venue">Smoothie King Center</span>
-</div>
-<div class="matchup">
-<div class="side">
-<img alt="ATL" loading="lazy" src="https://a.espncdn.com/i/teamlogos/nba/500/atl.png"/>
-<div class="abbr">ATL</div>
-<div class="tname">Atlanta Hawks</div>
-</div>
-<div class="score">
-<div class="nums"><span class="dimmer">119</span><i>:</i><span class="">118</span></div>
-<div class="score-note">Predicted score (away : home)</div>
-<div class="margin">Expected margin +2.1</div>
-</div>
-<div class="side winner">
-<img alt="NO" loading="lazy" src="https://a.espncdn.com/i/teamlogos/nba/500/no.png"/>
-<div class="abbr">NO</div>
-<div class="tname">New Orleans Pelicans</div>
-</div>
-</div>
-<div class="winprob">
-<div class="wp-head"><span>Straight-up win probability</span><span class="stars">★★☆☆☆ <em>Confidence</em></span></div>
-<div class="wp-bar">
-<div class="wp-away" style="width: 45.4%">45.4%</div>
-<div class="wp-home" style="width: 54.6%">54.6%</div>
-</div>
-<div class="wp-foot"><span>ATL win</span><span>NO win</span></div>
-</div>
-<div class="buckets">
-<div class="bcol">
-<div class="bhead">ATL Scoring range</div>
-<div class="brow lead"><span class="bl">116-120</span><span class="bb"><i style="width: 53.8%"></i></span><span class="bp">17.9%</span></div>
-<div class="brow"><span class="bl">111-115</span><span class="bb"><i style="width: 50.4%"></i></span><span class="bp">16.8%</span></div>
-<div class="brow"><span class="bl">121-125</span><span class="bb"><i style="width: 45.2%"></i></span><span class="bp">15.1%</span></div>
-<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 38.1%"></i></span><span class="bp">12.7%</span></div>
-</div>
 <div class="bcol">
 <div class="bhead">NO Scoring range</div>
-<div class="brow lead"><span class="bl">116-120</span><span class="bb"><i style="width: 52.5%"></i></span><span class="bp">17.5%</span></div>
-<div class="brow"><span class="bl">121-125</span><span class="bb"><i style="width: 48.5%"></i></span><span class="bp">16.2%</span></div>
-<div class="brow"><span class="bl">111-115</span><span class="bb"><i style="width: 45.9%"></i></span><span class="bp">15.3%</span></div>
-<div class="brow"><span class="bl">126-130</span><span class="bb"><i style="width: 37.6%"></i></span><span class="bp">12.5%</span></div>
+<div class="brow lead"><span class="bl">106-110</span><span class="bb"><i style="width: 56.0%"></i></span><span class="bp">18.7%</span></div>
+<div class="brow"><span class="bl">111-115</span><span class="bb"><i style="width: 55.9%"></i></span><span class="bp">18.6%</span></div>
+<div class="brow"><span class="bl">116-120</span><span class="bb"><i style="width: 44.1%"></i></span><span class="bp">14.7%</span></div>
+<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 43.4%"></i></span><span class="bp">14.5%</span></div>
+</div>
+<div class="bcol">
+<div class="bhead">BKN Scoring range</div>
+<div class="brow lead"><span class="bl">111-115</span><span class="bb"><i style="width: 57.7%"></i></span><span class="bp">19.2%</span></div>
+<div class="brow"><span class="bl">116-120</span><span class="bb"><i style="width: 52.6%"></i></span><span class="bp">17.5%</span></div>
+<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 48.4%"></i></span><span class="bp">16.1%</span></div>
+<div class="brow"><span class="bl">121-125</span><span class="bb"><i style="width: 38.5%"></i></span><span class="bp">12.8%</span></div>
 </div>
 </div>
 <div class="mini">
-<div><span>Predicted total</span><b>237</b> <em>236-240</em></div>
-<div><span>Both scoring ranges hit</span><b>3.1%</b></div>
-<div><span>Most likely score</span><b>118-110</b></div>
+<div><span>Predicted total</span><b>225</b> <em>221-225</em></div>
+<div><span>Both scoring ranges hit</span><b>3.6%</b></div>
+<div><span>Most likely score</span><b>112-116</b></div>
 </div>
 <details class="detail">
 <summary>Absences &amp; availability (3 rotation players affected)</summary>
 <div class="detail-body">
-<div class="ds">
-<h4>ATL · Estimated loss: 0.0 points (availability 100%)</h4>
-<ul>
-<li>
-<span class="st st-out">OUT</span>
-<b>Mouhamed Gueye</b> <em>F</em>
-<span class="lost">Impact −0.0 points</span>
-</li>
-</ul>
-</div>
 <div class="ds">
 <h4>NO · Estimated loss: 0.0 points (availability 100%)</h4>
 <ul>
 <li>
 <span class="st st-out">OUT</span>
-<b>Yves Missi</b> <em>C</em>
+<b>Bennedict Mathurin</b> <em>G</em>
 <span class="lost">Impact −0.0 points</span>
 </li>
 <li>
 <span class="st st-out">OUT</span>
-<b>Jordan Poole</b> <em>G</em>
+<b>Karlo Matkovic</b> <em>F</em>
+<span class="lost">Impact −0.0 points</span>
+</li>
+</ul>
+</div>
+<div class="ds">
+<h4>BKN · Estimated loss: 0.0 points (availability 100%)</h4>
+<ul>
+<li>
+<span class="st st-out">OUT</span>
+<b>Nolan Traore</b> <em>G</em>
 <span class="lost">Impact −0.0 points</span>
 </li>
 </ul>
@@ -448,134 +730,340 @@
 <details class="detail">
 <summary>Expected rotation &amp; minutes</summary>
 <div class="detail-body rot">
-<div class="ds">
-<h4>ATL</h4>
-<table class="mini-table">
-<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
-<tbody>
-<tr><td>Jalen Johnson</td><td>33.1</td><td>20.3</td></tr>
-<tr><td>Nickeil Alexander-Walker</td><td>31.0</td><td>20.4</td></tr>
-<tr><td>Dyson Daniels</td><td>30.5</td><td>10.8</td></tr>
-<tr><td>Onyeka Okongwu</td><td>28.9</td><td>13.9</td></tr>
-<tr><td>CJ McCollum</td><td>26.8</td><td>16.6</td></tr>
-<tr><td>Keshon Gilbert</td><td>24.9</td><td>10.6</td></tr>
-<tr><td>Luguentz Dort</td><td>24.4</td><td>7.7</td></tr>
-<tr><td>Aaron Wiggins</td><td>22.2</td><td>10.9</td></tr>
-<tr><td>Jock Landale</td><td>18.0</td><td>8.1</td></tr>
-</tbody>
-</table>
-</div>
 <div class="ds">
 <h4>NO</h4>
 <table class="mini-table">
 <thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
 <tbody>
-<tr><td>Trey Murphy III</td><td>32.6</td><td>18.5</td></tr>
-<tr><td>Julian Reese</td><td>29.1</td><td>11.1</td></tr>
-<tr><td>Zion Williamson</td><td>28.6</td><td>21.1</td></tr>
-<tr><td>Saddiq Bey</td><td>27.5</td><td>15.6</td></tr>
-<tr><td>Dejounte Murray</td><td>27.2</td><td>16.0</td></tr>
-<tr><td>Herbert Jones</td><td>24.5</td><td>7.2</td></tr>
-<tr><td>Jeremiah Fears</td><td>23.8</td><td>12.1</td></tr>
-<tr><td>Bennedict Mathurin</td><td>23.4</td><td>13.2</td></tr>
-<tr><td>Derik Queen</td><td>23.2</td><td>11.1</td></tr>
+<tr><td>Zion Williamson</td><td>32.0</td><td>22.6</td></tr>
+<tr><td>Michael Porter Jr.</td><td>31.5</td><td>20.7</td></tr>
+<tr><td>Jeremiah Fears</td><td>29.3</td><td>14.2</td></tr>
+<tr><td>Saddiq Bey</td><td>28.9</td><td>14.6</td></tr>
+<tr><td>Jalen Green</td><td>27.7</td><td>16.5</td></tr>
+<tr><td>Herbert Jones</td><td>24.7</td><td>5.9</td></tr>
+<tr><td>Derik Queen</td><td>22.3</td><td>11.1</td></tr>
+<tr><td>Julian Reese</td><td>22.1</td><td>6.9</td></tr>
+<tr><td>Terance Mann</td><td>21.6</td><td>6.1</td></tr>
+</tbody>
+</table>
+</div>
+<div class="ds">
+<h4>BKN</h4>
+<table class="mini-table">
+<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
+<tbody>
+<tr><td>Trey Murphy III</td><td>33.3</td><td>19.3</td></tr>
+<tr><td>Julius Randle</td><td>32.0</td><td>20.9</td></tr>
+<tr><td>Noah Clowney</td><td>22.4</td><td>8.4</td></tr>
+<tr><td>Day'Ron Sharpe</td><td>22.4</td><td>8.8</td></tr>
+<tr><td>Danny Wolf</td><td>21.7</td><td>8.5</td></tr>
+<tr><td>Jordan Poole</td><td>19.8</td><td>10.3</td></tr>
+<tr><td>Keon Ellis</td><td>19.6</td><td>5.0</td></tr>
+<tr><td>Mikel Brown Jr.</td><td>19.0</td><td>9.2</td></tr>
+<tr><td>Ben Saraf</td><td>17.7</td><td>6.4</td></tr>
+<tr><td>Egor Demin</td><td>16.0</td><td>7.1</td></tr>
+<tr><td>Drake Powell</td><td>16.0</td><td>4.8</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 </details>
+</details>
 </article>
-<article class="card">
-<div class="card-top">
-<span class="tipoff">11/01 08:00</span>
-<span class="tag">Pregame</span> <span class="venue">FedExForum</span>
+<article class="game-panel" data-panel="401910191" id="game-401910191" tabindex="-1">
+<section class="match-stage">
+<div class="stage-head"><span>12/27 08:00 · Kia Center</span><span class="stage-state pregame"> Pregame </span></div>
+<div class="stage-grid">
+<div class="team-hero team-away">
+<span class="side-label">AWAY</span>
+<div aria-hidden="true" class="avatar avatar-TOR"></div>
+<div class="team-label"><div><strong>Raptors</strong><small>TOR</small></div></div>
 </div>
-<div class="matchup">
-<div class="side">
-<img alt="SAC" loading="lazy" src="https://a.espncdn.com/i/teamlogos/nba/500/sac.png"/>
-<div class="abbr">SAC</div>
-<div class="tname">Sacramento Kings</div>
+<div class="model-center">
+<span class="model-kicker">Pregame model</span>
+<div class="arena-score"><b>94</b><i>:</i><b>99</b></div>
+<small>Predicted score (away : home)</small>
+<div class="win-title">Straight-up win probability</div>
+<div class="win-values"><b>30.2%</b><b>69.8%</b></div>
+<div class="match-winbar"><span style="width:30.2%"></span><span style="width:69.8%"></span></div>
+<div class="model-meta"><span>★★★★☆ Confidence</span><span>Predicted total <b>193</b></span></div>
 </div>
-<div class="score">
-<div class="nums"><span class="dimmer">113</span><i>:</i><span class="">110</span></div>
-<div class="score-note">Predicted score (away : home)</div>
-<div class="margin">Expected margin +0.4</div>
-</div>
-<div class="side winner">
-<img alt="MEM" loading="lazy" src="https://a.espncdn.com/i/teamlogos/nba/500/mem.png"/>
-<div class="abbr">MEM</div>
-<div class="tname">Memphis Grizzlies</div>
+<div class="team-hero team-home">
+<span class="side-label">HOME</span>
+<div aria-hidden="true" class="avatar avatar-ORL"></div>
+<div class="team-label"><div><strong>Magic</strong><small>ORL</small></div></div>
 </div>
 </div>
-<div class="winprob">
-<div class="wp-head"><span>Straight-up win probability</span><span class="stars">★☆☆☆☆ <em>Confidence</em></span></div>
-<div class="wp-bar">
-<div class="wp-away" style="width: 49.6%">49.6%</div>
-<div class="wp-home" style="width: 50.4%">50.4%</div>
-</div>
-<div class="wp-foot"><span>SAC win</span><span>MEM win</span></div>
-</div>
+<p class="character-note">Team-color fictional characters, not real player likenesses.</p>
+</section>
+<section aria-label="Recent form &amp; head-to-head" class="context-grid">
+<section class="form-panel form-away">
+<div class="context-heading"><span>TOR</span><span>Recent form</span></div>
+<div class="form-record"><b>2–3</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill lost" title="2026-12-23 · MEM · 104:141">L</span><span class="result-pill lost" title="2026-12-22 · WSH · 102:109">L</span><span class="result-pill won" title="2026-12-20 · HOU · 108:106">W</span><span class="result-pill won" title="2026-12-18 · GS · 115:112">W</span><span class="result-pill lost" title="2026-12-16 · SA · 93:106">L</span> </div>
+<div class="form-averages"><div><b>104.4</b><small>Points per game</small></div><div><b>114.8</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · MEM</span><b>104 : 141</b></div><div><span>12-22 · WSH</span><b>102 : 109</b></div><div><span>12-20 · HOU</span><b>108 : 106</b></div><div><span>12-18 · GS</span><b>115 : 112</b></div><div><span>12-16 · SA</span><b>93 : 106</b></div> </details>
+</section>
+<section class="form-panel form-home">
+<div class="context-heading"><span>ORL</span><span>Recent form</span></div>
+<div class="form-record"><b>2–3</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill lost" title="2026-12-23 · CHA · 114:129">L</span><span class="result-pill won" title="2026-12-21 · SAC · 136:103">W</span><span class="result-pill lost" title="2026-12-19 · ATL · 91:99">L</span><span class="result-pill won" title="2026-12-18 · BKN · 101:97">W</span><span class="result-pill lost" title="2026-12-16 · CLE · 112:130">L</span> </div>
+<div class="form-averages"><div><b>110.8</b><small>Points per game</small></div><div><b>111.6</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · CHA</span><b>114 : 129</b></div><div><span>12-21 · SAC</span><b>136 : 103</b></div><div><span>12-19 · ATL</span><b>91 : 99</b></div><div><span>12-18 · BKN</span><b>101 : 97</b></div><div><span>12-16 · CLE</span><b>112 : 130</b></div> </details>
+</section>
+<section class="h2h-panel">
+<div class="context-heading"><span>Season head-to-head</span><span>ESPN</span></div>
+<div class="h2h-record"><span>TOR</span><b>1–1</b><span>ORL</span></div>
+<div class="h2h-matches">
+<div><span>10-30</span><b>114 : 121</b></div><div><span>10-28</span><b>129 : 99</b></div> </div>
+</section>
+</section>
+<p class="context-source">ESPN completed regular-season games before matchday. Form and head-to-head are context; win probabilities use the original model.</p>
+<details class="detail forecast-details">
+<summary>Full pregame forecast &amp; rotations</summary>
 <div class="buckets">
 <div class="bcol">
-<div class="bhead">SAC Scoring range</div>
-<div class="brow lead"><span class="bl">111-115</span><span class="bb"><i style="width: 52.0%"></i></span><span class="bp">17.3%</span></div>
-<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 50.8%"></i></span><span class="bp">16.9%</span></div>
-<div class="brow"><span class="bl">116-120</span><span class="bb"><i style="width: 42.7%"></i></span><span class="bp">14.2%</span></div>
-<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 40.8%"></i></span><span class="bp">13.6%</span></div>
+<div class="bhead">TOR Scoring range</div>
+<div class="brow lead"><span class="bl">91-95</span><span class="bb"><i style="width: 52.3%"></i></span><span class="bp">17.4%</span></div>
+<div class="brow"><span class="bl">86-90</span><span class="bb"><i style="width: 49.4%"></i></span><span class="bp">16.5%</span></div>
+<div class="brow"><span class="bl">96-100</span><span class="bb"><i style="width: 44.0%"></i></span><span class="bp">14.7%</span></div>
+<div class="brow"><span class="bl">81-85</span><span class="bb"><i style="width: 38.0%"></i></span><span class="bp">12.7%</span></div>
 </div>
 <div class="bcol">
-<div class="bhead">MEM Scoring range</div>
-<div class="brow lead"><span class="bl">111-115</span><span class="bb"><i style="width: 51.6%"></i></span><span class="bp">17.2%</span></div>
-<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 50.3%"></i></span><span class="bp">16.8%</span></div>
-<div class="brow"><span class="bl">116-120</span><span class="bb"><i style="width: 43.5%"></i></span><span class="bp">14.5%</span></div>
-<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 40.7%"></i></span><span class="bp">13.6%</span></div>
+<div class="bhead">ORL Scoring range</div>
+<div class="brow lead"><span class="bl">96-100</span><span class="bb"><i style="width: 52.9%"></i></span><span class="bp">17.6%</span></div>
+<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 51.8%"></i></span><span class="bp">17.3%</span></div>
+<div class="brow"><span class="bl">91-95</span><span class="bb"><i style="width: 44.2%"></i></span><span class="bp">14.7%</span></div>
+<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 41.6%"></i></span><span class="bp">13.9%</span></div>
 </div>
 </div>
 <div class="mini">
-<div><span>Predicted total</span><b>223</b> <em>221-225</em></div>
-<div><span>Both scoring ranges hit</span><b>3.0%</b></div>
-<div><span>Most likely score</span><b>117-111</b></div>
+<div><span>Predicted total</span><b>193</b> <em>191-195</em></div>
+<div><span>Both scoring ranges hit</span><b>3.1%</b></div>
+<div><span>Most likely score</span><b>91-94</b></div>
+</div>
+<details class="detail">
+<summary>Absences &amp; availability (9 rotation players affected)</summary>
+<div class="detail-body">
+<div class="ds">
+<h4>TOR · Estimated loss: 30.9 points (availability 75%)</h4>
+<ul>
+<li>
+<span class="st st-out">OUT</span>
+<b>Kawhi Leonard</b> <em>F</em>
+<span class="lost">Impact −12.0 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Scottie Barnes</b> <em>F</em>
+<span class="lost">Impact −10.7 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Jakob Poeltl</b> <em>C</em>
+<span class="lost">Impact −4.9 points</span>
+</li>
+<li>
+<span class="st st-questionable">QUESTIONABLE</span>
+<b>Jamison Battle</b> <em>F</em>
+<span class="lost">Impact −1.7 points</span>
+<span class="warn" title="Sources disagree">⚠︎</span> </li>
+</ul>
+</div>
+<div class="ds">
+<h4>ORL · Estimated loss: 20.6 points (availability 83%)</h4>
+<ul>
+<li>
+<span class="st st-out">OUT</span>
+<b>Franz Wagner</b> <em>F</em>
+<span class="lost">Impact −7.7 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Paolo Banchero</b> <em>F</em>
+<span class="lost">Impact −7.5 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Goga Bitadze</b> <em>C</em>
+<span class="lost">Impact −2.0 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Noah Penda</b> <em>F</em>
+<span class="lost">Impact −1.2 points</span>
+</li>
+<li>
+<span class="st st-questionable">QUESTIONABLE</span>
+<b>Jase Richardson</b> <em>G</em>
+<span class="lost">Impact −0.7 points</span>
+<span class="warn" title="Sources disagree">⚠︎</span> </li>
+</ul>
+</div>
+</div>
+</details>
+<details class="detail">
+<summary>Expected rotation &amp; minutes</summary>
+<div class="detail-body rot">
+<div class="ds">
+<h4>TOR</h4>
+<table class="mini-table">
+<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
+<tbody>
+<tr><td>RJ Barrett</td><td>33.8</td><td>19.9</td></tr>
+<tr><td>Immanuel Quickley</td><td>33.7</td><td>18.1</td></tr>
+<tr><td>Ja'Kobe Walter</td><td>29.4</td><td>10.5</td></tr>
+<tr><td>Collin Murray-Boyles</td><td>24.8</td><td>11.0</td></tr>
+<tr><td>Jamal Shead</td><td>24.6</td><td>7.7</td></tr>
+<tr><td>Malachi Smith</td><td>17.3</td><td>5.6</td></tr>
+<tr><td>Allen Graves</td><td>17.2</td><td>5.2</td></tr>
+<tr><td>Kyle Anderson</td><td>13.0</td><td>2.4</td></tr>
+<tr><td>Alijah Martin</td><td>12.1</td><td>4.5</td></tr>
+<tr><td>Jamison Battle</td><td>8.8</td><td>4.1</td></tr>
+<tr><td>Nate Bittle</td><td>8.2</td><td>3.1</td></tr>
+</tbody>
+</table>
+</div>
+<div class="ds">
+<h4>ORL</h4>
+<table class="mini-table">
+<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
+<tbody>
+<tr><td>Desmond Bane</td><td>34.3</td><td>20.5</td></tr>
+<tr><td>Wendell Carter Jr.</td><td>31.1</td><td>12.5</td></tr>
+<tr><td>Anthony Black</td><td>30.9</td><td>13.7</td></tr>
+<tr><td>Tristan da Silva</td><td>28.9</td><td>13.0</td></tr>
+<tr><td>Jalen Suggs</td><td>28.6</td><td>13.5</td></tr>
+<tr><td>Kevin Porter Jr.</td><td>26.6</td><td>14.6</td></tr>
+<tr><td>Jevon Carter</td><td>15.8</td><td>5.1</td></tr>
+<tr><td>Nikola Vucevic</td><td>12.2</td><td>4.1</td></tr>
+<tr><td>Jamal Cain</td><td>11.9</td><td>4.3</td></tr>
+<tr><td>Alex Morales</td><td>7.4</td><td>1.7</td></tr>
+<tr><td>Jase Richardson</td><td>6.6</td><td>2.1</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</details>
+</details>
+</article>
+<article class="game-panel" data-panel="401910192" id="game-401910192" tabindex="-1">
+<section class="match-stage">
+<div class="stage-head"><span>12/27 09:00 · United Center</span><span class="stage-state pregame"> Pregame </span></div>
+<div class="stage-grid">
+<div class="team-hero team-away">
+<span class="side-label">AWAY</span>
+<div aria-hidden="true" class="avatar avatar-DET"></div>
+<div class="team-label"><div><strong>Pistons</strong><small>DET</small></div></div>
+</div>
+<div class="model-center">
+<span class="model-kicker">Pregame model</span>
+<div class="arena-score"><b>102</b><i>:</i><b>111</b></div>
+<small>Predicted score (away : home)</small>
+<div class="win-title">Straight-up win probability</div>
+<div class="win-values"><b>22.6%</b><b>77.4%</b></div>
+<div class="match-winbar"><span style="width:22.6%"></span><span style="width:77.4%"></span></div>
+<div class="model-meta"><span>★★★★☆ Confidence</span><span>Predicted total <b>213</b></span></div>
+</div>
+<div class="team-hero team-home">
+<span class="side-label">HOME</span>
+<div aria-hidden="true" class="avatar avatar-CHI"></div>
+<div class="team-label"><div><strong>Bulls</strong><small>CHI</small></div></div>
+</div>
+</div>
+<p class="character-note">Team-color fictional characters, not real player likenesses.</p>
+</section>
+<section aria-label="Recent form &amp; head-to-head" class="context-grid">
+<section class="form-panel form-away">
+<div class="context-heading"><span>DET</span><span>Recent form</span></div>
+<div class="form-record"><b>2–3</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill lost" title="2026-12-23 · ATL · 102:129">L</span><span class="result-pill won" title="2026-12-22 · OKC · 127:117">W</span><span class="result-pill lost" title="2026-12-20 · BOS · 115:118">L</span><span class="result-pill won" title="2026-12-18 · CLE · 118:109">W</span><span class="result-pill lost" title="2026-12-16 · PHX · 108:120">L</span> </div>
+<div class="form-averages"><div><b>114.0</b><small>Points per game</small></div><div><b>118.6</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · ATL</span><b>102 : 129</b></div><div><span>12-22 · OKC</span><b>127 : 117</b></div><div><span>12-20 · BOS</span><b>115 : 118</b></div><div><span>12-18 · CLE</span><b>118 : 109</b></div><div><span>12-16 · PHX</span><b>108 : 120</b></div> </details>
+</section>
+<section class="form-panel form-home">
+<div class="context-heading"><span>CHI</span><span>Recent form</span></div>
+<div class="form-record"><b>3–2</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill won" title="2026-12-23 · MIA · 143:110">W</span><span class="result-pill lost" title="2026-12-21 · MIA · 122:128">L</span><span class="result-pill lost" title="2026-12-19 · DAL · 107:128">L</span><span class="result-pill won" title="2026-12-18 · SA · 111:107">W</span><span class="result-pill won" title="2026-12-16 · UTAH · 131:96">W</span> </div>
+<div class="form-averages"><div><b>122.8</b><small>Points per game</small></div><div><b>113.8</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · MIA</span><b>143 : 110</b></div><div><span>12-21 · MIA</span><b>122 : 128</b></div><div><span>12-19 · DAL</span><b>107 : 128</b></div><div><span>12-18 · SA</span><b>111 : 107</b></div><div><span>12-16 · UTAH</span><b>131 : 96</b></div> </details>
+</section>
+<section class="h2h-panel">
+<div class="context-heading"><span>Season head-to-head</span><span>ESPN</span></div>
+<p class="context-empty">No verified meetings</p> </section>
+</section>
+<p class="context-source">ESPN completed regular-season games before matchday. Form and head-to-head are context; win probabilities use the original model.</p>
+<details class="detail forecast-details">
+<summary>Full pregame forecast &amp; rotations</summary>
+<div class="buckets">
+<div class="bcol">
+<div class="bhead">DET Scoring range</div>
+<div class="brow lead"><span class="bl">96-100</span><span class="bb"><i style="width: 56.2%"></i></span><span class="bp">18.7%</span></div>
+<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 55.9%"></i></span><span class="bp">18.6%</span></div>
+<div class="brow"><span class="bl">91-95</span><span class="bb"><i style="width: 44.7%"></i></span><span class="bp">14.9%</span></div>
+<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 43.0%"></i></span><span class="bp">14.3%</span></div>
+</div>
+<div class="bcol">
+<div class="bhead">CHI Scoring range</div>
+<div class="brow lead"><span class="bl">111-115</span><span class="bb"><i style="width: 52.6%"></i></span><span class="bp">17.5%</span></div>
+<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 50.6%"></i></span><span class="bp">16.9%</span></div>
+<div class="brow"><span class="bl">116-120</span><span class="bb"><i style="width: 44.2%"></i></span><span class="bp">14.7%</span></div>
+<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 39.5%"></i></span><span class="bp">13.2%</span></div>
+</div>
+</div>
+<div class="mini">
+<div><span>Predicted total</span><b>213</b> <em>211-215</em></div>
+<div><span>Both scoring ranges hit</span><b>3.3%</b></div>
+<div><span>Most likely score</span><b>99-111</b></div>
 </div>
 <details class="detail">
 <summary>Absences &amp; availability (6 rotation players affected)</summary>
 <div class="detail-body">
 <div class="ds">
-<h4>SAC · Estimated loss: 0.9 points (availability 99%)</h4>
+<h4>DET · Estimated loss: 20.3 points (availability 83%)</h4>
 <ul>
 <li>
 <span class="st st-out">OUT</span>
-<b>Maxime Raynaud</b> <em>C</em>
-<span class="lost">Impact −0.4 points</span>
+<b>Cade Cunningham</b> <em>G</em>
+<span class="lost">Impact −9.6 points</span>
 </li>
 <li>
 <span class="st st-out">OUT</span>
-<b>Keegan Murray</b> <em>F</em>
-<span class="lost">Impact −0.3 points</span>
+<b>Jalen Duren</b> <em>C</em>
+<span class="lost">Impact −7.7 points</span>
 </li>
 <li>
 <span class="st st-out">OUT</span>
-<b>Dylan Cardwell</b> <em>C</em>
-<span class="lost">Impact −0.1 points</span>
+<b>Taurean Prince</b> <em>F</em>
+<span class="lost">Impact −3.0 points</span>
 </li>
 </ul>
 </div>
 <div class="ds">
-<h4>MEM · Estimated loss: 9.1 points (availability 92%)</h4>
+<h4>CHI · Estimated loss: 4.0 points (availability 97%)</h4>
 <ul>
 <li>
-<span class="st st-questionable">QUESTIONABLE</span>
-<b>Ty Jerome</b> <em>G</em>
-<span class="lost">Impact −5.1 points</span>
-<span class="warn" title="Sources disagree">⚠︎</span> </li>
-<li>
-<span class="st st-questionable">QUESTIONABLE</span>
-<b>Scotty Pippen Jr.</b> <em>G</em>
-<span class="lost">Impact −2.2 points</span>
-<span class="warn" title="Sources disagree">⚠︎</span> </li>
-<li>
-<span class="st st-doubtful">DOUBTFUL</span>
-<b>Quinten Post</b> <em>C</em>
+<span class="st st-out">OUT</span>
+<b>Jalen Smith</b> <em>F</em>
 <span class="lost">Impact −1.8 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Caleb Wilson</b> <em>F</em>
+<span class="lost">Impact −1.2 points</span>
+</li>
+<li>
+<span class="st st-questionable">QUESTIONABLE</span>
+<b>Patrick Williams</b> <em>F</em>
+<span class="lost">Impact −0.5 points</span>
 <span class="warn" title="Sources disagree">⚠︎</span> </li>
 </ul>
 </div>
@@ -585,378 +1073,168 @@
 <summary>Expected rotation &amp; minutes</summary>
 <div class="detail-body rot">
 <div class="ds">
-<h4>SAC</h4>
+<h4>DET</h4>
 <table class="mini-table">
 <thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
 <tbody>
-<tr><td>Zach LaVine</td><td>32.3</td><td>21.3</td></tr>
-<tr><td>Domantas Sabonis</td><td>31.2</td><td>16.6</td></tr>
-<tr><td>De'Andre Hunter</td><td>26.0</td><td>8.1</td></tr>
-<tr><td>Precious Achiuwa</td><td>25.1</td><td>10.9</td></tr>
-<tr><td>Leaky Black</td><td>24.8</td><td>5.7</td></tr>
-<tr><td>Daeqwon Plowden</td><td>23.5</td><td>8.1</td></tr>
-<tr><td>Nique Clifford</td><td>20.1</td><td>6.3</td></tr>
-<tr><td>Malik Monk</td><td>18.9</td><td>8.7</td></tr>
-<tr><td>Darius Acuff Jr.</td><td>14.7</td><td>6.4</td></tr>
-<tr><td>Emanuel Sharp</td><td>9.0</td><td>2.9</td></tr>
-<tr><td>Jonathan Mogbo</td><td>7.8</td><td>1.8</td></tr>
+<tr><td>Duncan Robinson</td><td>28.2</td><td>14.3</td></tr>
+<tr><td>Ausar Thompson</td><td>27.8</td><td>10.5</td></tr>
+<tr><td>Daniss Jenkins</td><td>27.4</td><td>13.1</td></tr>
+<tr><td>John Collins</td><td>25.6</td><td>12.9</td></tr>
+<tr><td>Kevin Huerter</td><td>24.3</td><td>9.3</td></tr>
+<tr><td>Isaiah Joe</td><td>23.6</td><td>12.7</td></tr>
+<tr><td>Paul Reed</td><td>20.2</td><td>10.0</td></tr>
+<tr><td>Javonte Green</td><td>17.1</td><td>6.4</td></tr>
+<tr><td>Elijah Harkless</td><td>14.9</td><td>4.5</td></tr>
+<tr><td>Ronald Holland II</td><td>12.8</td><td>4.8</td></tr>
+<tr><td>Tolu Smith</td><td>9.3</td><td>3.2</td></tr>
 </tbody>
 </table>
 </div>
 <div class="ds">
-<h4>MEM</h4>
+<h4>CHI</h4>
 <table class="mini-table">
 <thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
 <tbody>
-<tr><td>Jerami Grant</td><td>26.7</td><td>14.3</td></tr>
-<tr><td>Jaylen Wells</td><td>25.4</td><td>12.4</td></tr>
-<tr><td>Cedric Coward</td><td>25.2</td><td>13.1</td></tr>
-<tr><td>Zach Edey</td><td>23.2</td><td>12.0</td></tr>
-<tr><td>Cam Spencer</td><td>20.9</td><td>10.3</td></tr>
-<tr><td>Jahmai Mashack</td><td>20.5</td><td>5.5</td></tr>
-<tr><td>Isaiah Stewart</td><td>20.2</td><td>10.0</td></tr>
-<tr><td>Taylor Hendricks</td><td>20.1</td><td>7.1</td></tr>
-<tr><td>Kris Murray</td><td>19.9</td><td>4.0</td></tr>
-<tr><td>Javon Small</td><td>19.1</td><td>9.3</td></tr>
-<tr><td>GG Jackson</td><td>18.7</td><td>9.7</td></tr>
+<tr><td>Josh Giddey</td><td>29.6</td><td>11.8</td></tr>
+<tr><td>Norman Powell</td><td>29.3</td><td>21.6</td></tr>
+<tr><td>Matas Buzelis</td><td>28.3</td><td>16.1</td></tr>
+<tr><td>Isaac Okoro</td><td>25.7</td><td>8.4</td></tr>
+<tr><td>Nic Claxton</td><td>23.7</td><td>10.0</td></tr>
+<tr><td>Tre Jones</td><td>22.2</td><td>13.4</td></tr>
+<tr><td>Leonard Miller</td><td>17.4</td><td>8.2</td></tr>
+<tr><td>Buddy Hield</td><td>15.6</td><td>9.8</td></tr>
+<tr><td>Zach Collins</td><td>14.3</td><td>6.0</td></tr>
+<tr><td>Jordan Hawkins</td><td>13.7</td><td>5.8</td></tr>
+<tr><td>Patrick Williams</td><td>10.1</td><td>3.3</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 </details>
+</details>
 </article>
-<article class="card">
-<div class="card-top">
-<span class="tipoff">11/01 08:00</span>
-<span class="tag">Pregame</span> <span class="venue">Fiserv Forum</span>
+<article class="game-panel" data-panel="401910193" id="game-401910193" tabindex="-1">
+<section class="match-stage">
+<div class="stage-head"><span>12/27 09:00 · American Airlines Center</span><span class="stage-state pregame"> Pregame </span></div>
+<div class="stage-grid">
+<div class="team-hero team-away">
+<span class="side-label">AWAY</span>
+<div aria-hidden="true" class="avatar avatar-PHX"></div>
+<div class="team-label"><div><strong>Suns</strong><small>PHX</small></div></div>
 </div>
-<div class="matchup">
-<div class="side">
-<img alt="CLE" loading="lazy" src="https://a.espncdn.com/i/teamlogos/nba/500/cle.png"/>
-<div class="abbr">CLE</div>
-<div class="tname">Cleveland Cavaliers</div>
+<div class="model-center">
+<span class="model-kicker">Pregame model</span>
+<div class="arena-score"><b>106</b><i>:</i><b>109</b></div>
+<small>Predicted score (away : home)</small>
+<div class="win-title">Straight-up win probability</div>
+<div class="win-values"><b>35.5%</b><b>64.5%</b></div>
+<div class="match-winbar"><span style="width:35.5%"></span><span style="width:64.5%"></span></div>
+<div class="model-meta"><span>★★★★☆ Confidence</span><span>Predicted total <b>215</b></span></div>
 </div>
-<div class="score">
-<div class="nums"><span class="dimmer">116</span><i>:</i><span class="">116</span></div>
-<div class="score-note">Predicted score (away : home)</div>
-<div class="margin">Expected margin +2.4</div>
-</div>
-<div class="side winner">
-<img alt="MIL" loading="lazy" src="https://a.espncdn.com/i/teamlogos/nba/500/mil.png"/>
-<div class="abbr">MIL</div>
-<div class="tname">Milwaukee Bucks</div>
+<div class="team-hero team-home">
+<span class="side-label">HOME</span>
+<div aria-hidden="true" class="avatar avatar-DAL"></div>
+<div class="team-label"><div><strong>Mavericks</strong><small>DAL</small></div></div>
 </div>
 </div>
-<div class="winprob">
-<div class="wp-head"><span>Straight-up win probability</span><span class="stars">★★☆☆☆ <em>Confidence</em></span></div>
-<div class="wp-bar">
-<div class="wp-away" style="width: 44.7%">44.7%</div>
-<div class="wp-home" style="width: 55.3%">55.3%</div>
-</div>
-<div class="wp-foot"><span>CLE win</span><span>MIL win</span></div>
-</div>
+<p class="character-note">Team-color fictional characters, not real player likenesses.</p>
+</section>
+<section aria-label="Recent form &amp; head-to-head" class="context-grid">
+<section class="form-panel form-away">
+<div class="context-heading"><span>PHX</span><span>Recent form</span></div>
+<div class="form-record"><b>4–1</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill lost" title="2026-12-23 · IND · 82:111">L</span><span class="result-pill won" title="2026-12-21 · MIN · 119:113">W</span><span class="result-pill won" title="2026-12-20 · MEM · 105:96">W</span><span class="result-pill won" title="2026-12-18 · MIL · 119:113">W</span><span class="result-pill won" title="2026-12-16 · DET · 120:108">W</span> </div>
+<div class="form-averages"><div><b>109.0</b><small>Points per game</small></div><div><b>108.2</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · IND</span><b>82 : 111</b></div><div><span>12-21 · MIN</span><b>119 : 113</b></div><div><span>12-20 · MEM</span><b>105 : 96</b></div><div><span>12-18 · MIL</span><b>119 : 113</b></div><div><span>12-16 · DET</span><b>120 : 108</b></div> </details>
+</section>
+<section class="form-panel form-home">
+<div class="context-heading"><span>DAL</span><span>Recent form</span></div>
+<div class="form-record"><b>4–1</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill won" title="2026-12-23 · SAC · 117:111">W</span><span class="result-pill won" title="2026-12-22 · GS · 128:118">W</span><span class="result-pill won" title="2026-12-19 · CHI · 128:107">W</span><span class="result-pill lost" title="2026-12-17 · PHI · 108:111">L</span><span class="result-pill won" title="2026-12-16 · BKN · 124:118">W</span> </div>
+<div class="form-averages"><div><b>121.0</b><small>Points per game</small></div><div><b>113.0</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · SAC</span><b>117 : 111</b></div><div><span>12-22 · GS</span><b>128 : 118</b></div><div><span>12-19 · CHI</span><b>128 : 107</b></div><div><span>12-17 · PHI</span><b>108 : 111</b></div><div><span>12-16 · BKN</span><b>124 : 118</b></div> </details>
+</section>
+<section class="h2h-panel">
+<div class="context-heading"><span>Season head-to-head</span><span>ESPN</span></div>
+<div class="h2h-record"><span>PHX</span><b>0–1</b><span>DAL</span></div>
+<div class="h2h-matches">
+<div><span>11-27</span><b>109 : 113</b></div> </div>
+</section>
+</section>
+<p class="context-source">ESPN completed regular-season games before matchday. Form and head-to-head are context; win probabilities use the original model.</p>
+<details class="detail forecast-details">
+<summary>Full pregame forecast &amp; rotations</summary>
 <div class="buckets">
 <div class="bcol">
-<div class="bhead">CLE Scoring range</div>
-<div class="brow lead"><span class="bl">111-115</span><span class="bb"><i style="width: 52.6%"></i></span><span class="bp">17.5%</span></div>
-<div class="brow"><span class="bl">116-120</span><span class="bb"><i style="width: 50.0%"></i></span><span class="bp">16.7%</span></div>
-<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 43.7%"></i></span><span class="bp">14.6%</span></div>
-<div class="brow"><span class="bl">121-125</span><span class="bb"><i style="width: 39.5%"></i></span><span class="bp">13.2%</span></div>
+<div class="bhead">PHX Scoring range</div>
+<div class="brow lead"><span class="bl">101-105</span><span class="bb"><i style="width: 57.8%"></i></span><span class="bp">19.3%</span></div>
+<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 53.2%"></i></span><span class="bp">17.7%</span></div>
+<div class="brow"><span class="bl">96-100</span><span class="bb"><i style="width: 47.9%"></i></span><span class="bp">16.0%</span></div>
+<div class="brow"><span class="bl">111-115</span><span class="bb"><i style="width: 38.9%"></i></span><span class="bp">13.0%</span></div>
 </div>
 <div class="bcol">
-<div class="bhead">MIL Scoring range</div>
-<div class="brow lead"><span class="bl">116-120</span><span class="bb"><i style="width: 52.3%"></i></span><span class="bp">17.4%</span></div>
-<div class="brow"><span class="bl">111-115</span><span class="bb"><i style="width: 50.1%"></i></span><span class="bp">16.7%</span></div>
-<div class="brow"><span class="bl">121-125</span><span class="bb"><i style="width: 44.1%"></i></span><span class="bp">14.7%</span></div>
-<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 38.9%"></i></span><span class="bp">13.0%</span></div>
+<div class="bhead">DAL Scoring range</div>
+<div class="brow lead"><span class="bl">106-110</span><span class="bb"><i style="width: 49.4%"></i></span><span class="bp">16.4%</span></div>
+<div class="brow"><span class="bl">111-115</span><span class="bb"><i style="width: 48.4%"></i></span><span class="bp">16.1%</span></div>
+<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 42.0%"></i></span><span class="bp">14.0%</span></div>
+<div class="brow"><span class="bl">116-120</span><span class="bb"><i style="width: 39.6%"></i></span><span class="bp">13.2%</span></div>
 </div>
 </div>
 <div class="mini">
-<div><span>Predicted total</span><b>232</b> <em>231-235</em></div>
-<div><span>Both scoring ranges hit</span><b>3.1%</b></div>
-<div><span>Most likely score</span><b>113-116</b></div>
-</div>
-<details class="detail">
-<summary>Absences &amp; availability (1 rotation players affected)</summary>
-<div class="detail-body">
-<div class="ds">
-<h4>CLE · Estimated loss: 0.4 points (availability 100%)</h4>
-<ul>
-<li>
-<span class="st st-out">OUT</span>
-<b>Jaylon Tyson</b> <em>G</em>
-<span class="lost">Impact −0.3 points</span>
-</li>
-</ul>
-</div>
-<div class="ds">
-<h4>MIL · Estimated loss: 0.0 points (availability 100%)</h4>
-<p class="ok-note">No injuries reported for the main rotation.</p> </div>
-</div>
-</details>
-<details class="detail">
-<summary>Expected rotation &amp; minutes</summary>
-<div class="detail-body rot">
-<div class="ds">
-<h4>CLE</h4>
-<table class="mini-table">
-<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
-<tbody>
-<tr><td>James Harden</td><td>34.1</td><td>20.0</td></tr>
-<tr><td>Donovan Mitchell</td><td>33.7</td><td>27.4</td></tr>
-<tr><td>Evan Mobley</td><td>32.5</td><td>18.6</td></tr>
-<tr><td>Peyton Watson</td><td>29.5</td><td>13.7</td></tr>
-<tr><td>Jarrett Allen</td><td>27.4</td><td>15.7</td></tr>
-<tr><td>Sam Merrill</td><td>25.8</td><td>11.9</td></tr>
-<tr><td>Craig Porter Jr.</td><td>15.4</td><td>3.7</td></tr>
-<tr><td>Thomas Bryant</td><td>12.1</td><td>6.3</td></tr>
-<tr><td>Tyrese Proctor</td><td>10.7</td><td>5.0</td></tr>
-<tr><td>Tristan Enaruna</td><td>9.4</td><td>4.1</td></tr>
-<tr><td>Mario Hezonja</td><td>9.3</td><td>3.4</td></tr>
-</tbody>
-</table>
-</div>
-<div class="ds">
-<h4>MIL</h4>
-<table class="mini-table">
-<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
-<tbody>
-<tr><td>Tyler Herro</td><td>29.7</td><td>20.8</td></tr>
-<tr><td>Ryan Rollins</td><td>29.0</td><td>14.4</td></tr>
-<tr><td>Jaime Jaquez Jr.</td><td>27.2</td><td>15.5</td></tr>
-<tr><td>Myles Turner</td><td>25.5</td><td>9.6</td></tr>
-<tr><td>Kyle Kuzma</td><td>25.4</td><td>11.8</td></tr>
-<tr><td>Cormac Ryan</td><td>23.4</td><td>14.6</td></tr>
-<tr><td>Ousmane Dieng</td><td>22.3</td><td>7.7</td></tr>
-<tr><td>Kel'el Ware</td><td>20.1</td><td>11.0</td></tr>
-<tr><td>Gary Trent Jr.</td><td>19.1</td><td>7.2</td></tr>
-<tr><td>Caris LeVert</td><td>18.3</td><td>6.8</td></tr>
-</tbody>
-</table>
-</div>
-</div>
-</details>
-</article>
-<article class="card">
-<div class="card-top">
-<span class="tipoff">11/01 08:00</span>
-<span class="tag">Pregame</span> <span class="venue">Frost Bank Center</span>
-</div>
-<div class="matchup">
-<div class="side">
-<img alt="MIN" loading="lazy" src="https://a.espncdn.com/i/teamlogos/nba/500/min.png"/>
-<div class="abbr">MIN</div>
-<div class="tname">Minnesota Timberwolves</div>
-</div>
-<div class="score">
-<div class="nums"><span class="dimmer">110</span><i>:</i><span class="">113</span></div>
-<div class="score-note">Predicted score (away : home)</div>
-<div class="margin">Expected margin +6.0</div>
-</div>
-<div class="side winner">
-<img alt="SA" loading="lazy" src="https://a.espncdn.com/i/teamlogos/nba/500/sa.png"/>
-<div class="abbr">SA</div>
-<div class="tname">San Antonio Spurs</div>
-</div>
-</div>
-<div class="winprob">
-<div class="wp-head"><span>Straight-up win probability</span><span class="stars">★★☆☆☆ <em>Confidence</em></span></div>
-<div class="wp-bar">
-<div class="wp-away" style="width: 35.7%">35.7%</div>
-<div class="wp-home" style="width: 64.3%">64.3%</div>
-</div>
-<div class="wp-foot"><span>MIN win</span><span>SA win</span></div>
-</div>
-<div class="buckets">
-<div class="bcol">
-<div class="bhead">MIN Scoring range</div>
-<div class="brow lead"><span class="bl">106-110</span><span class="bb"><i style="width: 54.1%"></i></span><span class="bp">18.0%</span></div>
-<div class="brow"><span class="bl">111-115</span><span class="bb"><i style="width: 48.0%"></i></span><span class="bp">16.0%</span></div>
-<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 47.9%"></i></span><span class="bp">16.0%</span></div>
-<div class="brow"><span class="bl">116-120</span><span class="bb"><i style="width: 35.5%"></i></span><span class="bp">11.8%</span></div>
-</div>
-<div class="bcol">
-<div class="bhead">SA Scoring range</div>
-<div class="brow lead"><span class="bl">111-115</span><span class="bb"><i style="width: 52.4%"></i></span><span class="bp">17.5%</span></div>
-<div class="brow"><span class="bl">116-120</span><span class="bb"><i style="width: 49.0%"></i></span><span class="bp">16.3%</span></div>
-<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 45.3%"></i></span><span class="bp">15.1%</span></div>
-<div class="brow"><span class="bl">121-125</span><span class="bb"><i style="width: 37.7%"></i></span><span class="bp">12.6%</span></div>
-</div>
-</div>
-<div class="mini">
-<div><span>Predicted total</span><b>223</b> <em>221-225</em></div>
+<div><span>Predicted total</span><b>215</b> <em>211-215</em></div>
 <div><span>Both scoring ranges hit</span><b>3.2%</b></div>
-<div><span>Most likely score</span><b>110-116</b></div>
-</div>
-<details class="detail">
-<summary>Absences &amp; availability (3 rotation players affected)</summary>
-<div class="detail-body">
-<div class="ds">
-<h4>MIN · Estimated loss: 13.0 points (availability 89%)</h4>
-<ul>
-<li>
-<span class="st st-out">OUT</span>
-<b>Anthony Edwards</b> <em>G</em>
-<span class="lost">Impact −9.3 points</span>
-</li>
-<li>
-<span class="st st-out">OUT</span>
-<b>Donte DiVincenzo</b> <em>G</em>
-<span class="lost">Impact −3.7 points</span>
-</li>
-</ul>
-</div>
-<div class="ds">
-<h4>SA · Estimated loss: 5.3 points (availability 96%)</h4>
-<ul>
-<li>
-<span class="st st-out">OUT</span>
-<b>Tobias Harris</b> <em>F</em>
-<span class="lost">Impact −4.6 points</span>
-</li>
-</ul>
-</div>
-</div>
-</details>
-<details class="detail">
-<summary>Expected rotation &amp; minutes</summary>
-<div class="detail-body rot">
-<div class="ds">
-<h4>MIN</h4>
-<table class="mini-table">
-<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
-<tbody>
-<tr><td>Jaden McDaniels</td><td>31.8</td><td>15.9</td></tr>
-<tr><td>Rudy Gobert</td><td>30.7</td><td>9.6</td></tr>
-<tr><td>Ayo Dosunmu</td><td>28.4</td><td>14.3</td></tr>
-<tr><td>LaMelo Ball</td><td>27.2</td><td>18.0</td></tr>
-<tr><td>Jonathan Kuminga</td><td>24.3</td><td>12.2</td></tr>
-<tr><td>Cody Williams</td><td>19.0</td><td>4.6</td></tr>
-<tr><td>Terrence Shannon Jr.</td><td>15.8</td><td>8.1</td></tr>
-<tr><td>Bones Hyland</td><td>14.8</td><td>8.2</td></tr>
-<tr><td>Jaylen Clark</td><td>11.3</td><td>3.5</td></tr>
-<tr><td>Joan Beringer</td><td>10.5</td><td>5.2</td></tr>
-<tr><td>Trey Lyles</td><td>9.3</td><td>3.3</td></tr>
-</tbody>
-</table>
-</div>
-<div class="ds">
-<h4>SA</h4>
-<table class="mini-table">
-<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
-<tbody>
-<tr><td>De'Aaron Fox</td><td>29.9</td><td>17.2</td></tr>
-<tr><td>Devin Vassell</td><td>29.7</td><td>12.9</td></tr>
-<tr><td>Stephon Castle</td><td>29.1</td><td>16.1</td></tr>
-<tr><td>Victor Wembanyama</td><td>28.9</td><td>24.7</td></tr>
-<tr><td>Julian Champagnie</td><td>26.7</td><td>11.3</td></tr>
-<tr><td>Dylan Harper</td><td>24.5</td><td>12.8</td></tr>
-<tr><td>Keldon Johnson</td><td>22.0</td><td>11.8</td></tr>
-<tr><td>Harrison Barnes</td><td>20.5</td><td>6.9</td></tr>
-<tr><td>Luke Kornet</td><td>18.4</td><td>5.1</td></tr>
-<tr><td>Carter Bryant</td><td>10.2</td><td>3.0</td></tr>
-</tbody>
-</table>
-</div>
-</div>
-</details>
-</article>
-<article class="card">
-<div class="card-top">
-<span class="tipoff">11/01 08:30</span>
-<span class="tag">Pregame</span> <span class="venue">Toyota Center (Houston)</span>
-</div>
-<div class="matchup">
-<div class="side">
-<img alt="OKC" loading="lazy" src="https://a.espncdn.com/i/teamlogos/nba/500/okc.png"/>
-<div class="abbr">OKC</div>
-<div class="tname">Oklahoma City Thunder</div>
-</div>
-<div class="score">
-<div class="nums"><span class="dimmer">107</span><i>:</i><span class="">114</span></div>
-<div class="score-note">Predicted score (away : home)</div>
-<div class="margin">Expected margin +9.1</div>
-</div>
-<div class="side winner">
-<img alt="HOU" loading="lazy" src="https://a.espncdn.com/i/teamlogos/nba/500/hou.png"/>
-<div class="abbr">HOU</div>
-<div class="tname">Houston Rockets</div>
-</div>
-</div>
-<div class="winprob">
-<div class="wp-head"><span>Straight-up win probability</span><span class="stars">★★★☆☆ <em>Confidence</em></span></div>
-<div class="wp-bar">
-<div class="wp-away" style="width: 29.6%">29.6%</div>
-<div class="wp-home" style="width: 70.4%">70.4%</div>
-</div>
-<div class="wp-foot"><span>OKC win</span><span>HOU win</span></div>
-</div>
-<div class="buckets">
-<div class="bcol">
-<div class="bhead">OKC Scoring range</div>
-<div class="brow lead"><span class="bl">101-105</span><span class="bb"><i style="width: 51.7%"></i></span><span class="bp">17.2%</span></div>
-<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 51.4%"></i></span><span class="bp">17.1%</span></div>
-<div class="brow"><span class="bl">96-100</span><span class="bb"><i style="width: 41.9%"></i></span><span class="bp">14.0%</span></div>
-<div class="brow"><span class="bl">111-115</span><span class="bb"><i style="width: 41.3%"></i></span><span class="bp">13.8%</span></div>
-</div>
-<div class="bcol">
-<div class="bhead">HOU Scoring range</div>
-<div class="brow lead"><span class="bl">111-115</span><span class="bb"><i style="width: 48.3%"></i></span><span class="bp">16.1%</span></div>
-<div class="brow"><span class="bl">116-120</span><span class="bb"><i style="width: 46.0%"></i></span><span class="bp">15.3%</span></div>
-<div class="brow"><span class="bl">106-110</span><span class="bb"><i style="width: 42.2%"></i></span><span class="bp">14.1%</span></div>
-<div class="brow"><span class="bl">121-125</span><span class="bb"><i style="width: 37.9%"></i></span><span class="bp">12.6%</span></div>
-</div>
-</div>
-<div class="mini">
-<div><span>Predicted total</span><b>221</b> <em>216-220</em></div>
-<div><span>Both scoring ranges hit</span><b>2.8%</b></div>
-<div><span>Most likely score</span><b>104-114</b></div>
+<div><span>Most likely score</span><b>105-101</b></div>
 </div>
 <details class="detail">
 <summary>Absences &amp; availability (7 rotation players affected)</summary>
 <div class="detail-body">
 <div class="ds">
-<h4>OKC · Estimated loss: 6.0 points (availability 95%)</h4>
+<h4>PHX · Estimated loss: 10.7 points (availability 91%)</h4>
 <ul>
 <li>
 <span class="st st-out">OUT</span>
-<b>Chet Holmgren</b> <em>C</em>
-<span class="lost">Impact −1.9 points</span>
+<b>Dillon Brooks</b> <em>F</em>
+<span class="lost">Impact −4.4 points</span>
 </li>
 <li>
 <span class="st st-out">OUT</span>
-<b>Jalen Williams</b> <em>G</em>
-<span class="lost">Impact −1.9 points</span>
+<b>Mark Williams</b> <em>C</em>
+<span class="lost">Impact −3.0 points</span>
 </li>
 <li>
 <span class="st st-out">OUT</span>
-<b>Cason Wallace</b> <em>G</em>
-<span class="lost">Impact −0.9 points</span>
-</li>
-<li>
-<span class="st st-out">OUT</span>
-<b>Alex Caruso</b> <em>G</em>
-<span class="lost">Impact −0.8 points</span>
+<b>Collin Gillespie</b> <em>G</em>
+<span class="lost">Impact −2.7 points</span>
 </li>
 </ul>
 </div>
 <div class="ds">
-<h4>HOU · Estimated loss: 0.0 points (availability 100%)</h4>
+<h4>DAL · Estimated loss: 6.4 points (availability 94%)</h4>
 <ul>
 <li>
 <span class="st st-out">OUT</span>
-<b>Steven Adams</b> <em>C</em>
-<span class="lost">Impact −0.0 points</span>
+<b>P.J. Washington</b> <em>F</em>
+<span class="lost">Impact −2.1 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Kyrie Irving</b> <em>G</em>
+<span class="lost">Impact −1.7 points</span>
 </li>
 <li>
 <span class="st st-questionable">QUESTIONABLE</span>
-<b>Reed Sheppard</b> <em>G</em>
-<span class="lost">Impact −0.0 points</span>
+<b>Naji Marshall</b> <em>F</em>
+<span class="lost">Impact −0.8 points</span>
 <span class="warn" title="Sources disagree">⚠︎</span> </li>
 <li>
 <span class="st st-out">OUT</span>
-<b>Fred VanVleet</b> <em>G</em>
-<span class="lost">Impact −0.0 points</span>
+<b>Dereck Lively II</b> <em>C</em>
+<span class="lost">Impact −0.7 points</span>
 </li>
 </ul>
 </div>
@@ -966,44 +1244,221 @@
 <summary>Expected rotation &amp; minutes</summary>
 <div class="detail-body rot">
 <div class="ds">
-<h4>OKC</h4>
+<h4>PHX</h4>
 <table class="mini-table">
 <thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
 <tbody>
-<tr><td>Shai Gilgeous-Alexander</td><td>40.0</td><td>36.9</td></tr>
-<tr><td>Ajay Mitchell</td><td>34.3</td><td>20.4</td></tr>
-<tr><td>Isaiah Hartenstein</td><td>32.1</td><td>12.7</td></tr>
-<tr><td>Jared McCain</td><td>26.4</td><td>14.3</td></tr>
-<tr><td>Jaylin Williams</td><td>25.0</td><td>7.5</td></tr>
-<tr><td>Kenrich Williams</td><td>19.2</td><td>7.5</td></tr>
-<tr><td>Micah Peavy</td><td>18.9</td><td>4.5</td></tr>
-<tr><td>Aday Mara</td><td>11.8</td><td>4.2</td></tr>
-<tr><td>Josh Dix</td><td>11.2</td><td>3.3</td></tr>
-<tr><td>Bennett Stirtz</td><td>10.8</td><td>3.4</td></tr>
-<tr><td>Brooks Barnhizer</td><td>10.3</td><td>1.7</td></tr>
+<tr><td>Devin Booker</td><td>35.1</td><td>26.9</td></tr>
+<tr><td>Miles Bridges</td><td>30.5</td><td>16.0</td></tr>
+<tr><td>Dejounte Murray</td><td>26.4</td><td>13.9</td></tr>
+<tr><td>Oso Ighodaro</td><td>23.0</td><td>5.9</td></tr>
+<tr><td>Jordan Goodwin</td><td>22.0</td><td>7.9</td></tr>
+<tr><td>Luke Kennard</td><td>19.2</td><td>8.0</td></tr>
+<tr><td>Ryan Dunn</td><td>17.5</td><td>4.6</td></tr>
+<tr><td>Khaman Maluach</td><td>17.2</td><td>6.6</td></tr>
+<tr><td>Pat Spencer</td><td>12.5</td><td>4.4</td></tr>
+<tr><td>Jamaree Bouyea</td><td>11.6</td><td>4.6</td></tr>
+<tr><td>Rasheer Fleming</td><td>10.0</td><td>2.8</td></tr>
 </tbody>
 </table>
 </div>
 <div class="ds">
-<h4>HOU</h4>
+<h4>DAL</h4>
 <table class="mini-table">
 <thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
 <tbody>
-<tr><td>Amen Thompson</td><td>36.0</td><td>18.1</td></tr>
-<tr><td>Kevin Durant</td><td>35.3</td><td>25.8</td></tr>
-<tr><td>Jabari Smith Jr.</td><td>34.4</td><td>16.2</td></tr>
-<tr><td>Marcus Smart</td><td>26.7</td><td>8.8</td></tr>
-<tr><td>Tari Eason</td><td>25.1</td><td>10.0</td></tr>
-<tr><td>Oscar Tshiebwe</td><td>15.8</td><td>7.3</td></tr>
-<tr><td>Clint Capela</td><td>12.9</td><td>3.7</td></tr>
-<tr><td>Alperen Sengun</td><td>12.8</td><td>5.8</td></tr>
-<tr><td>Reed Sheppard</td><td>12.5</td><td>6.2</td></tr>
-<tr><td>Bogdan Bogdanovic</td><td>8.4</td><td>3.7</td></tr>
-<tr><td>Julian Phillips</td><td>7.1</td><td>3.0</td></tr>
+<tr><td>Cooper Flagg</td><td>38.1</td><td>28.1</td></tr>
+<tr><td>Zaccharie Risacher</td><td>26.4</td><td>10.6</td></tr>
+<tr><td>Daniel Gafford</td><td>26.0</td><td>12.1</td></tr>
+<tr><td>Santi Aldama</td><td>23.1</td><td>10.4</td></tr>
+<tr><td>Max Christie</td><td>22.7</td><td>9.1</td></tr>
+<tr><td>Caleb Martin</td><td>22.3</td><td>6.9</td></tr>
+<tr><td>Walter Clayton Jr.</td><td>20.7</td><td>8.7</td></tr>
+<tr><td>Morez Johnson Jr.</td><td>17.1</td><td>6.1</td></tr>
+<tr><td>Naji Marshall</td><td>13.6</td><td>6.4</td></tr>
+<tr><td>Marcus Sasser</td><td>12.8</td><td>4.5</td></tr>
+<tr><td>Sergio de Larrea</td><td>8.2</td><td>3.0</td></tr>
 </tbody>
 </table>
 </div>
 </div>
+</details>
+</details>
+</article>
+<article class="game-panel" data-panel="401910194" id="game-401910194" tabindex="-1">
+<section class="match-stage">
+<div class="stage-head"><span>12/27 11:30 · Intuit Dome</span><span class="stage-state pregame"> Pregame </span></div>
+<div class="stage-grid">
+<div class="team-hero team-away">
+<span class="side-label">AWAY</span>
+<div aria-hidden="true" class="avatar avatar-MEM"></div>
+<div class="team-label"><div><strong>Grizzlies</strong><small>MEM</small></div></div>
+</div>
+<div class="model-center">
+<span class="model-kicker">Pregame model</span>
+<div class="arena-score"><b>112</b><i>:</i><b>106</b></div>
+<small>Predicted score (away : home)</small>
+<div class="win-title">Straight-up win probability</div>
+<div class="win-values"><b>60.1%</b><b>39.9%</b></div>
+<div class="match-winbar"><span style="width:60.1%"></span><span style="width:39.9%"></span></div>
+<div class="model-meta"><span>★★★☆☆ Confidence</span><span>Predicted total <b>218</b></span></div>
+</div>
+<div class="team-hero team-home">
+<span class="side-label">HOME</span>
+<div aria-hidden="true" class="avatar avatar-LAC"></div>
+<div class="team-label"><div><strong>Clippers</strong><small>LAC</small></div></div>
+</div>
+</div>
+<p class="character-note">Team-color fictional characters, not real player likenesses.</p>
+</section>
+<section aria-label="Recent form &amp; head-to-head" class="context-grid">
+<section class="form-panel form-away">
+<div class="context-heading"><span>MEM</span><span>Recent form</span></div>
+<div class="form-record"><b>3–2</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill won" title="2026-12-23 · TOR · 141:104">W</span><span class="result-pill won" title="2026-12-21 · NO · 102:90">W</span><span class="result-pill lost" title="2026-12-20 · PHX · 96:105">L</span><span class="result-pill lost" title="2026-12-18 · HOU · 104:131">L</span><span class="result-pill won" title="2026-12-16 · MIA · 113:106">W</span> </div>
+<div class="form-averages"><div><b>111.2</b><small>Points per game</small></div><div><b>107.2</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · TOR</span><b>141 : 104</b></div><div><span>12-21 · NO</span><b>102 : 90</b></div><div><span>12-20 · PHX</span><b>96 : 105</b></div><div><span>12-18 · HOU</span><b>104 : 131</b></div><div><span>12-16 · MIA</span><b>113 : 106</b></div> </details>
+</section>
+<section class="form-panel form-home">
+<div class="context-heading"><span>LAC</span><span>Recent form</span></div>
+<div class="form-record"><b>1–4</b><span>last 5 games</span></div>
+<div aria-label="Newest to oldest" class="form-streak">
+<span class="result-pill won" title="2026-12-23 · GS · 114:109">W</span><span class="result-pill lost" title="2026-12-21 · DEN · 88:126">L</span><span class="result-pill lost" title="2026-12-20 · IND · 124:132">L</span><span class="result-pill lost" title="2026-12-18 · MIA · 106:117">L</span><span class="result-pill lost" title="2026-12-16 · CHA · 86:109">L</span> </div>
+<div class="form-averages"><div><b>103.6</b><small>Points per game</small></div><div><b>118.6</b><small>Points allowed per game</small></div></div>
+<details class="form-log"><summary>Recent game scores</summary>
+<div><span>12-23 · GS</span><b>114 : 109</b></div><div><span>12-21 · DEN</span><b>88 : 126</b></div><div><span>12-20 · IND</span><b>124 : 132</b></div><div><span>12-18 · MIA</span><b>106 : 117</b></div><div><span>12-16 · CHA</span><b>86 : 109</b></div> </details>
+</section>
+<section class="h2h-panel">
+<div class="context-heading"><span>Season head-to-head</span><span>ESPN</span></div>
+<div class="h2h-record"><span>MEM</span><b>1–0</b><span>LAC</span></div>
+<div class="h2h-matches">
+<div><span>11-25</span><b>115 : 97</b></div> </div>
+</section>
+</section>
+<p class="context-source">ESPN completed regular-season games before matchday. Form and head-to-head are context; win probabilities use the original model.</p>
+<details class="detail forecast-details">
+<summary>Full pregame forecast &amp; rotations</summary>
+<div class="buckets">
+<div class="bcol">
+<div class="bhead">MEM Scoring range</div>
+<div class="brow lead"><span class="bl">106-110</span><span class="bb"><i style="width: 56.2%"></i></span><span class="bp">18.7%</span></div>
+<div class="brow"><span class="bl">111-115</span><span class="bb"><i style="width: 55.9%"></i></span><span class="bp">18.6%</span></div>
+<div class="brow"><span class="bl">116-120</span><span class="bb"><i style="width: 43.9%"></i></span><span class="bp">14.6%</span></div>
+<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 43.7%"></i></span><span class="bp">14.6%</span></div>
+</div>
+<div class="bcol">
+<div class="bhead">LAC Scoring range</div>
+<div class="brow lead"><span class="bl">106-110</span><span class="bb"><i style="width: 57.2%"></i></span><span class="bp">19.0%</span></div>
+<div class="brow"><span class="bl">101-105</span><span class="bb"><i style="width: 53.8%"></i></span><span class="bp">17.9%</span></div>
+<div class="brow"><span class="bl">111-115</span><span class="bb"><i style="width: 47.2%"></i></span><span class="bp">15.8%</span></div>
+<div class="brow"><span class="bl">96-100</span><span class="bb"><i style="width: 40.6%"></i></span><span class="bp">13.5%</span></div>
+</div>
+</div>
+<div class="mini">
+<div><span>Predicted total</span><b>218</b> <em>216-220</em></div>
+<div><span>Both scoring ranges hit</span><b>3.6%</b></div>
+<div><span>Most likely score</span><b>110-101</b></div>
+</div>
+<details class="detail">
+<summary>Absences &amp; availability (8 rotation players affected)</summary>
+<div class="detail-body">
+<div class="ds">
+<h4>MEM · Estimated loss: 3.2 points (availability 97%)</h4>
+<ul>
+<li>
+<span class="st st-out">OUT</span>
+<b>Ty Jerome</b> <em>G</em>
+<span class="lost">Impact −1.5 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>GG Jackson</b> <em>F</em>
+<span class="lost">Impact −0.7 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Quinten Post</b> <em>C</em>
+<span class="lost">Impact −0.4 points</span>
+</li>
+<li>
+<span class="st st-questionable">QUESTIONABLE</span>
+<b>Lawson Lovering</b> <em>C</em>
+<span class="lost">Impact −0.3 points</span>
+<span class="warn" title="Sources disagree">⚠︎</span> </li>
+</ul>
+</div>
+<div class="ds">
+<h4>LAC · Estimated loss: 8.2 points (availability 93%)</h4>
+<ul>
+<li>
+<span class="st st-out">OUT</span>
+<b>Darius Garland</b> <em>G</em>
+<span class="lost">Impact −3.6 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Jordan Miller</b> <em>G</em>
+<span class="lost">Impact −1.9 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Bradley Beal</b> <em>G</em>
+<span class="lost">Impact −1.4 points</span>
+</li>
+<li>
+<span class="st st-out">OUT</span>
+<b>Isaiah Jackson</b> <em>F</em>
+<span class="lost">Impact −1.4 points</span>
+</li>
+</ul>
+</div>
+</div>
+</details>
+<details class="detail">
+<summary>Expected rotation &amp; minutes</summary>
+<div class="detail-body rot">
+<div class="ds">
+<h4>MEM</h4>
+<table class="mini-table">
+<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
+<tbody>
+<tr><td>Cedric Coward</td><td>28.0</td><td>16.6</td></tr>
+<tr><td>Cam Spencer</td><td>25.1</td><td>13.7</td></tr>
+<tr><td>Jaylen Wells</td><td>25.0</td><td>10.7</td></tr>
+<tr><td>Jerami Grant</td><td>24.3</td><td>13.6</td></tr>
+<tr><td>Zach Edey</td><td>21.8</td><td>10.6</td></tr>
+<tr><td>Kris Murray</td><td>20.7</td><td>4.7</td></tr>
+<tr><td>Cameron Boozer</td><td>19.9</td><td>9.1</td></tr>
+<tr><td>Isaiah Stewart</td><td>19.7</td><td>10.5</td></tr>
+<tr><td>Taylor Hendricks</td><td>19.1</td><td>8.7</td></tr>
+<tr><td>Javon Small</td><td>18.3</td><td>8.7</td></tr>
+<tr><td>Scotty Pippen Jr.</td><td>18.1</td><td>8.9</td></tr>
+</tbody>
+</table>
+</div>
+<div class="ds">
+<h4>LAC</h4>
+<table class="mini-table">
+<thead><tr><th>Player</th><th>MIN</th><th>PTS</th></tr></thead>
+<tbody>
+<tr><td>Brandon Ingram</td><td>35.7</td><td>20.4</td></tr>
+<tr><td>Aaron Gordon</td><td>31.4</td><td>18.4</td></tr>
+<tr><td>Max Strus</td><td>27.8</td><td>10.4</td></tr>
+<tr><td>Brook Lopez</td><td>26.2</td><td>13.5</td></tr>
+<tr><td>Kobe Sanders</td><td>22.0</td><td>7.7</td></tr>
+<tr><td>Keaton Wagler</td><td>19.1</td><td>8.7</td></tr>
+<tr><td>Gradey Dick</td><td>16.5</td><td>6.8</td></tr>
+<tr><td>Jalen Pickett</td><td>14.6</td><td>4.8</td></tr>
+<tr><td>Baba Miller</td><td>11.0</td><td>4.5</td></tr>
+<tr><td>Yanic Konan Niederhauser</td><td>10.7</td><td>3.8</td></tr>
+<tr><td>Zeke Nnaji</td><td>10.0</td><td>4.2</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</details>
 </details>
 </article>
 </div>
@@ -1011,10 +1466,9 @@
 </main>
 <footer class="wrap foot">
 <p>Sources: ESPN · Basketball-Reference · CBS Sports · Yahoo Sports · NBA CDN (cross-checked across sources).</p>
-<p>All figures are model estimates for research and discussion, and are not betting advice.</p>
-<p class="muted">Snapshot built 2026-10-31T17:30:11+00:00 UTC · Each update fetches rosters, injury reports and per-36 statistics, then recalculates the model.</p>
+<p>Results and historical records come from data sources; forecasts are model estimates for research and discussion, not betting advice.</p> <p class="muted">Snapshot built 2026-12-26T13:31:00+00:00 UTC · Each update fetches rosters, injury reports and per-36 statistics, then recalculates the model.</p>
 </footer>
-<script>window.HOOPSLAB_BUILT_AT = "2026-10-31T17:30:11+00:00";</script>
+<script>window.HOOPSLAB_BUILT_AT = "2026-12-26T13:31:00+00:00";</script>
 <script defer="" src="../app.js?v=bilingual-20261031"></script>
-</body>
+<script defer="" src="../matchups.js?v=20261226"></script></body>
 </html>
