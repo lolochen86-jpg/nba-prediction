@@ -5,15 +5,15 @@
   "status": "STATUS_SCHEDULED",
   "home_abbrev": "WSH",
   "away_abbrev": "POR",
-  "home_pred": 106.8,
-  "away_pred": 106.5,
-  "home_sigma": 13.3,
+  "home_pred": 102.5,
+  "away_pred": 106.7,
+  "home_sigma": 10.3,
   "away_sigma": 10.3,
-  "home_bucket": "106-110",
+  "home_bucket": "101-105",
   "away_bucket": "101-105",
-  "home_win_prob": 0.5654,
-  "pred_total": 213.3,
-  "created_at": "2026-12-26T13:31:10+00:00"
+  "home_win_prob": 0.4553,
+  "pred_total": 209.2,
+  "created_at": "2026-12-26T17:55:37+00:00"
  },
  {
   "event_id": "401910188",
@@ -29,7 +29,7 @@
   "away_bucket": "96-100",
   "home_win_prob": 0.6101,
   "pred_total": 201.8,
-  "created_at": "2026-12-26T13:31:10+00:00"
+  "created_at": "2026-12-26T17:55:37+00:00"
  },
  {
   "event_id": "401910189",
@@ -45,7 +45,7 @@
   "away_bucket": "111-115",
   "home_win_prob": 0.5163,
   "pred_total": 223.5,
-  "created_at": "2026-12-26T13:31:10+00:00"
+  "created_at": "2026-12-26T17:55:37+00:00"
  },
  {
   "event_id": "401910190",
@@ -61,7 +61,7 @@
   "away_bucket": "106-110",
   "home_win_prob": 0.585,
   "pred_total": 225.4,
-  "created_at": "2026-12-26T13:31:10+00:00"
+  "created_at": "2026-12-26T17:55:37+00:00"
  },
  {
   "event_id": "401910191",
@@ -69,15 +69,15 @@
   "status": "STATUS_SCHEDULED",
   "home_abbrev": "ORL",
   "away_abbrev": "TOR",
-  "home_pred": 99.1,
+  "home_pred": 99.5,
   "away_pred": 93.6,
-  "home_sigma": 10.9,
+  "home_sigma": 10.3,
   "away_sigma": 11.4,
   "home_bucket": "96-100",
   "away_bucket": "91-95",
-  "home_win_prob": 0.6985,
-  "pred_total": 192.7,
-  "created_at": "2026-12-26T13:31:10+00:00"
+  "home_win_prob": 0.712,
+  "pred_total": 193.1,
+  "created_at": "2026-12-26T17:55:37+00:00"
  },
  {
   "event_id": "401910192",
@@ -85,15 +85,15 @@
   "status": "STATUS_SCHEDULED",
   "home_abbrev": "CHI",
   "away_abbrev": "DET",
-  "home_pred": 110.8,
+  "home_pred": 110.5,
   "away_pred": 102.0,
-  "home_sigma": 11.2,
+  "home_sigma": 11.0,
   "away_sigma": 10.3,
   "home_bucket": "111-115",
   "away_bucket": "96-100",
-  "home_win_prob": 0.7737,
-  "pred_total": 212.8,
-  "created_at": "2026-12-26T13:31:10+00:00"
+  "home_win_prob": 0.7698,
+  "pred_total": 212.5,
+  "created_at": "2026-12-26T17:55:37+00:00"
  },
  {
   "event_id": "401910193",
@@ -101,15 +101,15 @@
   "status": "STATUS_SCHEDULED",
   "home_abbrev": "DAL",
   "away_abbrev": "PHX",
-  "home_pred": 109.0,
+  "home_pred": 109.2,
   "away_pred": 105.8,
-  "home_sigma": 11.8,
+  "home_sigma": 12.2,
   "away_sigma": 10.3,
   "home_bucket": "106-110",
   "away_bucket": "101-105",
-  "home_win_prob": 0.6455,
-  "pred_total": 214.8,
-  "created_at": "2026-12-26T13:31:10+00:00"
+  "home_win_prob": 0.6471,
+  "pred_total": 215.0,
+  "created_at": "2026-12-26T17:55:37+00:00"
  },
  {
   "event_id": "401910194",
@@ -125,6 +125,6 @@
   "away_bucket": "106-110",
   "home_win_prob": 0.3987,
   "pred_total": 218.2,
-  "created_at": "2026-12-26T13:31:10+00:00"
+  "created_at": "2026-12-26T17:55:37+00:00"
  }
 ]
