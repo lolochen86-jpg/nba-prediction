@@ -5,7 +5,7 @@ from pathlib import Path
 
 import requests
 
-BASE = "https://nba-prediction-00.pages.dev"
+BASE = "https://nba-prediction.pages.dev"
 expected = Path("site/data/app.json").read_bytes()
 for attempt in range(6):
     response = requests.get(BASE + "/data/app.json", headers={"Cache-Control": "no-cache"}, timeout=35)

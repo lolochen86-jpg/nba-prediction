@@ -54,8 +54,8 @@ python -m unittest discover -s tests -v
 
 ## 中英文與手動更新
 
-- 中文：`https://nba-prediction-00.pages.dev/`
-- English: `https://nba-prediction-00.pages.dev/en/`
+- 中文：`https://nba-prediction.pages.dev/`
+- English: `https://nba-prediction.pages.dev/en/`
 - 各頁面右上角的「中文 / English」會保留目前頁面，語言偏好儲存在本機瀏覽器。
 - 「手動更新資料 / Update data」會展開更新面板。按 Open GitHub，使用有此 repo 寫入權限的帳號，選 `main` 再按 **Run workflow**。
 - 網站只讀取公開的執行狀態，不持有 GitHub 或 Cloudflare 權杖。流程成功與新快照實際上線會分別顯示；新快照可按「載入新資料」。
@@ -67,14 +67,14 @@ python -m unittest discover -s tests -v
 2. 權杖需有此 Cloudflare 帳戶的 **Cloudflare Pages → Edit** 權限。請透過 GitHub Secrets 填入，不寫進程式、JSON 或網頁。
 3. 帳戶 ID 已在 workflow 提供預設值；如需覆寫，可設定 `CLOUDFLARE_ACCOUNT_ID` secret。
 4. 開啟 **Actions → 更新 NBA 預測網站 → Run workflow**，選 `main` 執行。
-5. 手動執行使用全新的資料快取；排程執行則沿用快取。建置後會跑測試與資料驗證，通過才部署 `nba-prediction-00`，並驗證正式站 JSON 與八個頁面。
+5. 手動執行使用全新的資料快取；排程執行則沿用快取。建置後會跑測試與資料驗證，通過才部署 `nba-prediction`，並驗證正式站 JSON 與八個頁面。
 
 排程由 `.github/workflows/update.yml` 控制。GitHub 排程可能延遲；以 workflow 執行紀錄與網站「最後更新」為準。
 
 本機已授權 Wrangler 時也可部署：
 
 ```bash
-npx --yes wrangler@latest pages deploy site --project-name nba-prediction-00 --branch main --commit-dirty=true
+npx --yes wrangler@latest pages deploy site --project-name nba-prediction --branch main --commit-dirty=true
 ```
 
 ## 資料夾結構

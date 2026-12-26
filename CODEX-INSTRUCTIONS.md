@@ -10,9 +10,9 @@
 | 項目 | 內容 |
 | --- | --- |
 | 網站 | NBA 賽前預測 + 新人榜（4 個頁面，靜態網站） |
-| 部署平台 | Cloudflare Pages，專案名稱 **`nba-prediction-00`** |
+| 部署平台 | Cloudflare Pages，專案名稱 **`nba-prediction`** |
 | 帳號 | Cloudflare Account ID `fccf86dabdc8bdbd5770ad7fcdb14b7d`（`Lolochen86@gmail.com's Account`） |
-| 正式網址 | `https://nba-prediction-00.pages.dev` |
+| 正式網址 | `https://nba-prediction.pages.dev` |
 | 更新頻率 | 台灣時間 **07:00 / 14:00 / 21:00** |
 | 專案根目錄 | 解壓後的 `nba-prediction/`（內含 `pipeline/`、`templates/`、`site/`…） |
 
@@ -121,11 +121,11 @@ npx --yes wrangler@latest whoami
 
 # 5-2 確認專案存在
 npx --yes wrangler@latest pages project list
-# 預期：看到 nba-prediction-00
+# 預期：看到 nba-prediction
 
 # 5-3 部署
 npx --yes wrangler@latest pages deploy site \
-  --project-name nba-prediction-00 \
+  --project-name nba-prediction \
   --branch main \
   --commit-dirty=true
 ```
@@ -133,19 +133,18 @@ npx --yes wrangler@latest pages deploy site \
 **預期輸出結尾**：
 
 ```
-✨ Deployment complete! Take a peek over at https://xxxx.nba-prediction-00.pages.dev
+✨ Deployment complete! Take a peek over at https://xxxx.nba-prediction.pages.dev
 ```
 
 驗證：
 
 ```bash
-curl -s -o /dev/null -w "%{http_code}\n" https://nba-prediction-00.pages.dev
-curl -sL -o /dev/null -w "%{http_code}\n" https://nba-prediction-00.pages.dev/rookies
+curl -s -o /dev/null -w "%{http_code}\n" https://nba-prediction.pages.dev
+curl -sL -o /dev/null -w "%{http_code}\n" https://nba-prediction.pages.dev/rookies
 # 兩個都要是 200
 ```
 
-> 若 `wrangler pages project list` 顯示找不到專案，先執行：
-> `npx --yes wrangler@latest pages project create nba-prediction-00 --production-branch main`
+> 若 `wrangler pages project list` 顯示找不到專案，停止部署並確認帳戶與權杖。請使用已存在的 nba-prediction，不要建立其他專案或覆蓋 nba-live-dashboard。
 
 ---
 
@@ -245,9 +244,9 @@ Linux 用 crontab（`crontab -e`）：
 
 | # | 檢查 | 指令 / 方式 | 通過標準 |
 | --- | --- | --- | --- |
-| 1 | 首頁可開 | `curl -s -o /dev/null -w "%{http_code}" https://nba-prediction-00.pages.dev` | `200` |
+| 1 | 首頁可開 | `curl -s -o /dev/null -w "%{http_code}" https://nba-prediction.pages.dev` | `200` |
 | 2 | 四個頁面都可開 | 逐一 `curl -L` `/`、`/rookies`、`/backtest`、`/method` | 全部 `200` |
-| 3 | 資料有內容 | `curl -s https://nba-prediction-00.pages.dev/data/app.json \| head -c 200` | 看到 `updated_tpe`、`games` |
+| 3 | 資料有內容 | `curl -s https://nba-prediction.pages.dev/data/app.json \| head -c 200` | 看到 `updated_tpe`、`games` |
 | 4 | 今日場次數 | 同上，`games` 陣列長度 | 等於當天 NBA 場次數 |
 | 4b | 新人榜非空 | `curl -s .../data/app.json` 看 `rookies.combined` 長度 | >= 10（若為 0，看 `br_fallback` 是否為 true） |
 | 4c | **一年級與二年級都有** | 同上，看 `rookies.counts.rookies` / `rookies.counts.sophomores` | **兩者都 > 0**（若 sophomores = 0，代表 ESPN 年資偏移處理失效） |
@@ -281,7 +280,7 @@ Linux 用 crontab（`crontab -e`）：
 
 - ❌ 不要把 `CLOUDFLARE_API_TOKEN` 寫進 repo、`.env` 或任何會被 commit 的檔案
 - ❌ 不要修改 `pipeline/model.py` 的模型參數（κ=12、σ=10.3、主場 1.4）除非明確要求
-- ❌ 不要改動 `--project-name nba-prediction-00`（改名等於換網址）
+- ❌ 不要改動 `--project-name nba-prediction`（改名等於換網址）
 - ❌ 不要刪除 `data/predictions/`、`data/results/`（回測歷史，刪了命中率會歸零）
 - ❌ 不要用 Selenium / Playwright 取代現有抓取（現有四個來源都可用，且已做快取與退路）
 

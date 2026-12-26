@@ -5,7 +5,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-PROJECT="${CF_PROJECT:-nba-prediction-00}"
+PROJECT="${CF_PROJECT:-nba-prediction}"
 BRANCH="${CF_BRANCH:-main}"
 
 echo "=== [1/3] 安裝 Python 依賴"
