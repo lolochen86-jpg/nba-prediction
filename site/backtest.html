@@ -27,7 +27,7 @@
     </nav>
   </div>
   <div class="wrap statusbar">
-    <div class="stamp">最後更新 <b>2026-12-27 01:55</b>（台灣時間）· 球季 2026-27</div>
+    <div class="stamp">最後更新 <b>2026-12-27 10:15</b>（台灣時間）· 球季 2026-27</div>
     <div class="stamp-links">
       <button id="manualUpdateBtn" class="btn-ghost primary" aria-expanded="false" aria-controls="manualUpdatePanel">手動更新資料</button>
       <button id="reloadBtn" class="btn-ghost" title="重新載入本頁">重新整理</button>
@@ -41,15 +41,15 @@
         <i></i>Basketball-Reference <em>531</em>
       </span>
       <span class="chip ok" title="傷病報告">
-        <i></i>CBS Sports <em>110</em>
+        <i></i>CBS Sports <em>109</em>
       </span>
       <span class="chip ok" title="傷病報告">
-        <i></i>Yahoo Sports <em>116</em>
+        <i></i>Yahoo Sports <em>127</em>
       </span>
       <span class="chip ok" title="球員大頭貼">
         <i></i>NBA CDN <em>527</em>
       </span>
-    <span class="chip neutral" title="三源傷病報告比對後不一致的球員數">傷病衝突 20</span>
+    <span class="chip neutral" title="三源傷病報告比對後不一致的球員數">傷病衝突 16</span>
   </div>
 </header>
 
@@ -70,24 +70,102 @@
     <p class="sub">每一次更新都會把當日預測存檔；比賽結束後自動用官方比分評分，不做任何事後修改。全部紀錄公開，含失準的場次。</p>
   </div>
   <div class="hero-stats">
-    <div><b>0</b><span>已評分場次</span></div>
-    <div><b>—%</b><span>勝負命中率</span></div>
-    <div><b>—</b><span>總分平均誤差</span></div>
+    <div><b>4</b><span>已評分場次</span></div>
+    <div><b>25.0%</b><span>勝負命中率</span></div>
+    <div><b>13.5</b><span>總分平均誤差</span></div>
   </div>
 </section>
 
-  <div class="empty">
-    <h3>回測從今天開始累積</h3>
-    <p>為了不做事後校準（避免後見之明偏誤），系統只記錄「更新當下」的預測，等比賽結束後再評分。目前還沒有已完成的比賽，下一次更新後就會出現第一批成績。</p>
+<div class="kpis">
+  <div class="kpi"><span>勝負命中</span><b>25.0%</b><em>4 場</em></div>
+  <div class="kpi"><span>主隊級距命中</span><b>50.0%</b></div>
+  <div class="kpi"><span>客隊級距命中</span><b>25.0%</b></div>
+  <div class="kpi"><span>兩隊同時命中</span><b>25.0%</b></div>
+  <div class="kpi"><span>總分 MAE</span><b>13.5</b><em>分</em></div>
+  <div class="kpi"><span>Brier 分數</span><b>0.2769</b><em>越低越好</em></div>
+</div>
+
+<div class="two-col">
+  <div>
+    <h2 class="sec">近期場次</h2>
+    <table class="board">
+      <thead><tr><th>日期</th><th>對戰</th><th>預測</th><th>實際</th><th>勝負</th><th>級距</th><th>誤差</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>12-26</td>
+          <td><b>POR</b> @ <b>WSH</b></td>
+          <td class="mono">107–102</td>
+          <td class="mono">113–123</td>
+          <td><span class="miss">✕</span></td>
+          <td>
+<span class="miss">✕</span>          </td>
+          <td class="mono">26.8</td>
+        </tr>
+        <tr>
+          <td>12-26</td>
+          <td><b>CHA</b> @ <b>ATL</b></td>
+          <td class="mono">100–102</td>
+          <td class="mono">111–107</td>
+          <td><span class="miss">✕</span></td>
+          <td>
+<span class="miss">✕</span>          </td>
+          <td class="mono">16.2</td>
+        </tr>
+        <tr>
+          <td>12-26</td>
+          <td><b>IND</b> @ <b>UTAH</b></td>
+          <td class="mono">113–111</td>
+          <td class="mono">118–114</td>
+          <td><span class="miss">✕</span></td>
+          <td>
+<span class="half">✓</span>
+          </td>
+          <td class="mono">8.5</td>
+        </tr>
+        <tr>
+          <td>12-26</td>
+          <td><b>NO</b> @ <b>BKN</b></td>
+          <td class="mono">112–113</td>
+          <td class="mono">110–113</td>
+          <td><span class="hit">✓</span></td>
+          <td>
+<span class="hit">✓✓</span>
+          </td>
+          <td class="mono">2.4</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
+  <aside>
+    <h2 class="sec">滾動表現</h2>
+    <div class="roll">
+      <h4>近 7 天 <span>4 場</span></h4>
+      <div class="roll-row"><span>勝負</span><b>25.0%</b></div>
+      <div class="roll-row"><span>兩隊級距</span><b>25.0%</b></div>
+      <div class="roll-row"><span>總分 MAE</span><b>13.5</b></div>
+    </div>
+    <div class="roll">
+      <h4>近 30 天 <span>4 場</span></h4>
+      <div class="roll-row"><span>勝負</span><b>25.0%</b></div>
+      <div class="roll-row"><span>兩隊級距</span><b>25.0%</b></div>
+      <div class="roll-row"><span>總分 MAE</span><b>13.5</b></div>
+    </div>
+    <div class="roll">
+      <h4>全部 <span>4 場</span></h4>
+      <div class="roll-row"><span>勝負</span><b>25.0%</b></div>
+      <div class="roll-row"><span>兩隊級距</span><b>25.0%</b></div>
+      <div class="roll-row"><span>總分 MAE</span><b>13.5</b></div>
+    </div>
+  </aside>
+</div>
 </main>
 
 <footer class="wrap foot">
   <p>資料來源：ESPN · Basketball-Reference · CBS Sports · Yahoo Sports · NBA CDN（多重來源交叉比對）。</p>
-<p>所有數字為模型估計值，僅供研究與討論，不構成任何投注建議。</p>  <p class="muted">建置時間 2026-12-26T17:55:20+00:00 UTC · 每次更新自動重新抓取名單、傷病與 per-36 數據後重算。</p>
+<p>所有數字為模型估計值，僅供研究與討論，不構成任何投注建議。</p>  <p class="muted">建置時間 2026-12-27T02:15:43+00:00 UTC · 每次更新自動重新抓取名單、傷病與 per-36 數據後重算。</p>
 </footer>
 
-<script>window.HOOPSLAB_BUILT_AT = "2026-12-26T17:55:20+00:00";</script>
+<script>window.HOOPSLAB_BUILT_AT = "2026-12-27T02:15:43+00:00";</script>
 <script src="app.js?v=bilingual-20261031" defer></script>
 </body>
 </html>
