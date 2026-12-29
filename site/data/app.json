@@ -1,7 +1,7 @@
 {
- "updated_utc": "2026-12-28T15:37:09+00:00",
- "updated_tpe": "2026-12-28 23:37",
- "game_date": "2026-12-28",
+ "updated_utc": "2026-12-29T04:33:33+00:00",
+ "updated_tpe": "2026-12-29 12:33",
+ "game_date": "2026-12-29",
  "season": "2026-27",
  "league": {
   "ppg": 112.48,
@@ -26,7 +26,7 @@
   {
    "name": "CBS Sports",
    "role": "傷病報告",
-   "count": 118,
+   "count": 111,
    "ok": true
   },
   {
@@ -38,49 +38,49 @@
   {
    "name": "NBA CDN",
    "role": "球員大頭貼",
-   "count": 527,
+   "count": 526,
    "ok": true
   }
  ],
  "br_fallback": false,
  "injury_counts": {
-  "ESPN": 119,
-  "CBS": 118,
+  "ESPN": 112,
+  "CBS": 111,
   "Yahoo": 127
  },
- "conflicts": 36,
- "players_tracked": 245,
+ "conflicts": 23,
+ "players_tracked": 238,
  "games": [
   {
-   "event_id": "401910207",
-   "date_utc": "2026-12-29T00:30Z",
+   "event_id": "401910211",
+   "date_utc": "2026-12-30T00:00Z",
    "status": "STATUS_SCHEDULED",
-   "venue": "Scotiabank Arena",
+   "venue": "State Farm Arena",
    "home": {
     "team": {
-     "id": "28",
-     "abbrev": "TOR",
-     "name": "Toronto Raptors",
-     "short": "Raptors",
-     "location": "Toronto",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-     "color": "#d91244"
+     "id": "1",
+     "abbrev": "ATL",
+     "name": "Atlanta Hawks",
+     "short": "Hawks",
+     "location": "Atlanta",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+     "color": "#c8102e"
     },
-    "pred_pts": 96.5,
-    "sigma": 11.0,
-    "ortg": 111.3,
+    "pred_pts": 104.3,
+    "sigma": 11.1,
+    "ortg": 110.9,
     "drtg_opp": 112.2,
-    "pace": 101.3,
-    "availability": 0.761,
-    "season_ppg": 110.4,
-    "lost_points": 30.4,
+    "pace": 102.7,
+    "availability": 0.851,
+    "season_ppg": 113.4,
+    "lost_points": 18.2,
     "out_players": [
      {
-      "name": "Kawhi Leonard",
+      "name": "Jalen Johnson",
       "pos": "F",
       "status": "OUT",
-      "est_lost_points": 13.7,
-      "detail": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
+      "est_lost_points": 5.8,
+      "detail": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports.",
       "sources": {
        "ESPN": "OUT",
        "Yahoo": "OUT"
@@ -88,11 +88,11 @@
       "conflict": false
      },
      {
-      "name": "Scottie Barnes",
-      "pos": "F",
+      "name": "CJ McCollum",
+      "pos": "G",
       "status": "OUT",
-      "est_lost_points": 12.2,
-      "detail": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
+      "est_lost_points": 4.6,
+      "detail": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls.",
       "sources": {
        "ESPN": "OUT",
        "Yahoo": "OUT"
@@ -100,11 +100,35 @@
       "conflict": false
      },
      {
-      "name": "Jamison Battle",
+      "name": "Aaron Wiggins",
+      "pos": "G",
+      "status": "OUT",
+      "est_lost_points": 3.4,
+      "detail": "Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad Rowland of the Locked On Podcast Network.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Mouhamed Gueye",
+      "pos": "F",
+      "status": "OUT",
+      "est_lost_points": 1.2,
+      "detail": "Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Corey Kispert",
       "pos": "F",
       "status": "QUESTIONABLE",
-      "est_lost_points": 2.0,
-      "detail": "Battle (ankle) is listed as questionable for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
+      "est_lost_points": 1.2,
+      "detail": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago.",
       "sources": {
        "ESPN": "DAY_TO_DAY",
        "Yahoo": "QUESTIONABLE"
@@ -114,402 +138,503 @@
     ],
     "rotation": [
      {
-      "name": "RJ Barrett",
-      "pos": "F",
+      "name": "Dyson Daniels",
+      "pos": "G",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4869342.png",
+      "status": "AVAILABLE",
+      "proj_min": 35.0,
+      "proj_pts": 10.7
+     },
+     {
+      "name": "Nickeil Alexander-Walker",
+      "pos": "G",
       "exp": 8,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395625.png",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png",
       "status": "AVAILABLE",
-      "proj_min": 31.7,
-      "proj_pts": 18.9
+      "proj_min": 34.6,
+      "proj_pts": 21.6
      },
      {
-      "name": "Immanuel Quickley",
-      "pos": "G",
-      "exp": 7,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395724.png",
-      "status": "AVAILABLE",
-      "proj_min": 31.5,
-      "proj_pts": 16.9
-     },
-     {
-      "name": "Ja'Kobe Walter",
-      "pos": "G",
-      "exp": 3,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4684272.png",
-      "status": "AVAILABLE",
-      "proj_min": 27.6,
-      "proj_pts": 9.6
-     },
-     {
-      "name": "Jakob Poeltl",
-      "pos": "C",
-      "exp": 11,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png",
-      "status": "AVAILABLE",
-      "proj_min": 25.0,
-      "proj_pts": 10.6
-     },
-     {
-      "name": "Collin Murray-Boyles",
+      "name": "Onyeka Okongwu",
       "pos": "F",
-      "exp": 2,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png",
+      "exp": 7,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431680.png",
       "status": "AVAILABLE",
-      "proj_min": 23.2,
+      "proj_min": 32.9,
+      "proj_pts": 16.6
+     },
+     {
+      "name": "Luguentz Dort",
+      "pos": "G",
+      "exp": 8,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397020.png",
+      "status": "AVAILABLE",
+      "proj_min": 28.1,
       "proj_pts": 10.3
      },
      {
-      "name": "Jamal Shead",
+      "name": "Kingston Flemings",
       "pos": "G",
-      "exp": 3,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432241.png",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5149077.png",
       "status": "AVAILABLE",
-      "proj_min": 22.7,
-      "proj_pts": 6.9
+      "proj_min": 21.5,
+      "proj_pts": 7.4
      },
      {
-      "name": "Allen Graves",
+      "name": "Jock Landale",
+      "pos": "C",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3146557.png",
+      "status": "AVAILABLE",
+      "proj_min": 18.6,
+      "proj_pts": 8.8
+     },
+     {
+      "name": "Jalen Wilson",
+      "pos": "F",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431714.png",
+      "status": "AVAILABLE",
+      "proj_min": 15.4,
+      "proj_pts": 6.5
+     },
+     {
+      "name": "Zuby Ejiofor",
       "pos": "F",
       "exp": 0,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5149115.png",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106262.png",
       "status": "AVAILABLE",
-      "proj_min": 16.3,
-      "proj_pts": 4.9
-     },
-     {
-      "name": "Malachi Smith",
-      "pos": "G",
-      "exp": 2,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397784.png",
-      "status": "AVAILABLE",
-      "proj_min": 16.0,
+      "proj_min": 13.8,
       "proj_pts": 5.2
      },
      {
-      "name": "Kyle Anderson",
-      "pos": "F",
-      "exp": 13,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2993874.png",
-      "status": "AVAILABLE",
-      "proj_min": 12.1,
-      "proj_pts": 2.2
-     },
-     {
-      "name": "Alijah Martin",
+      "name": "RayJ Dennis",
       "pos": "G",
-      "exp": 2,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702656.png",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431941.png",
       "status": "AVAILABLE",
-      "proj_min": 11.3,
-      "proj_pts": 4.1
+      "proj_min": 12.2,
+      "proj_pts": 4.0
      },
      {
-      "name": "Jamison Battle",
+      "name": "Dorian Finney-Smith",
       "pos": "F",
-      "exp": 3,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431893.png",
+      "exp": 11,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2578185.png",
+      "status": "AVAILABLE",
+      "proj_min": 12.2,
+      "proj_pts": 1.9
+     },
+     {
+      "name": "Corey Kispert",
+      "pos": "F",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4280151.png",
       "status": "QUESTIONABLE",
-      "proj_min": 8.2,
-      "proj_pts": 3.8
+      "proj_min": 9.4,
+      "proj_pts": 5.2
      }
     ],
     "data_games": 31
    },
    "away": {
     "team": {
-     "id": "3",
-     "abbrev": "NO",
-     "name": "New Orleans Pelicans",
-     "short": "Pelicans",
-     "location": "New Orleans",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-     "color": "#0a2240"
+     "id": "4",
+     "abbrev": "CHI",
+     "name": "Chicago Bulls",
+     "short": "Bulls",
+     "location": "Chicago",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+     "color": "#ce1141"
     },
-    "pred_pts": 112.1,
-    "sigma": 10.3,
-    "ortg": 109.6,
+    "pred_pts": 114.3,
+    "sigma": 11.4,
+    "ortg": 112.3,
     "drtg_opp": 112.2,
-    "pace": 101.3,
-    "availability": 1.0,
-    "season_ppg": 112.3,
-    "lost_points": 0.0,
-    "out_players": [],
-    "rotation": [
+    "pace": 102.7,
+    "availability": 0.985,
+    "season_ppg": 115.5,
+    "lost_points": 1.8,
+    "out_players": [
      {
-      "name": "Zion Williamson",
+      "name": "Jalen Smith",
       "pos": "F",
-      "exp": 7,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395628.png",
-      "status": "AVAILABLE",
-      "proj_min": 32.2,
-      "proj_pts": 22.8
+      "status": "OUT",
+      "est_lost_points": 1.2,
+      "detail": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
      },
      {
-      "name": "Michael Porter Jr.",
-      "pos": "F",
-      "exp": 8,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278104.png",
-      "status": "AVAILABLE",
-      "proj_min": 31.6,
-      "proj_pts": 20.6
-     },
-     {
-      "name": "Jeremiah Fears",
-      "pos": "G",
-      "exp": 2,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5144091.png",
-      "status": "AVAILABLE",
-      "proj_min": 29.4,
-      "proj_pts": 14.2
-     },
-     {
-      "name": "Saddiq Bey",
-      "pos": "F",
-      "exp": 6,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397136.png",
-      "status": "AVAILABLE",
-      "proj_min": 28.9,
-      "proj_pts": 14.7
-     },
-     {
-      "name": "Jalen Green",
-      "pos": "G",
-      "exp": 6,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4437244.png",
-      "status": "AVAILABLE",
-      "proj_min": 27.4,
-      "proj_pts": 16.2
-     },
-     {
-      "name": "Herbert Jones",
-      "pos": "F",
-      "exp": 6,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277813.png",
-      "status": "AVAILABLE",
-      "proj_min": 24.6,
-      "proj_pts": 5.8
-     },
-     {
-      "name": "Derik Queen",
+      "name": "Nic Claxton",
       "pos": "C",
-      "exp": 2,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4869780.png",
-      "status": "AVAILABLE",
-      "proj_min": 22.2,
-      "proj_pts": 11.1
-     },
-     {
-      "name": "Julian Reese",
-      "pos": "F",
-      "exp": 2,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683742.png",
-      "status": "AVAILABLE",
-      "proj_min": 22.1,
-      "proj_pts": 6.9
-     },
-     {
-      "name": "Terance Mann",
-      "pos": "G",
-      "exp": 8,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3907823.png",
-      "status": "AVAILABLE",
-      "proj_min": 21.7,
-      "proj_pts": 6.1
+      "status": "QUESTIONABLE",
+      "est_lost_points": 0.5,
+      "detail": "Claxton (left midfoot sprain) is questionable for Tuesday's game against the Hawks.",
+      "sources": {
+       "ESPN": "DAY_TO_DAY",
+       "Yahoo": "QUESTIONABLE"
+      },
+      "conflict": true
      }
     ],
-    "data_games": 33
+    "rotation": [
+     {
+      "name": "Josh Giddey",
+      "pos": "G",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4871145.png",
+      "status": "AVAILABLE",
+      "proj_min": 28.9,
+      "proj_pts": 11.4
+     },
+     {
+      "name": "Norman Powell",
+      "pos": "G",
+      "exp": 12,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2595516.png",
+      "status": "AVAILABLE",
+      "proj_min": 28.7,
+      "proj_pts": 21.0
+     },
+     {
+      "name": "Matas Buzelis",
+      "pos": "F",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4711294.png",
+      "status": "AVAILABLE",
+      "proj_min": 27.6,
+      "proj_pts": 15.7
+     },
+     {
+      "name": "Isaac Okoro",
+      "pos": "F",
+      "exp": 7,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432822.png",
+      "status": "AVAILABLE",
+      "proj_min": 25.1,
+      "proj_pts": 8.0
+     },
+     {
+      "name": "Tre Jones",
+      "pos": "G",
+      "exp": 7,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395626.png",
+      "status": "AVAILABLE",
+      "proj_min": 21.7,
+      "proj_pts": 13.1
+     },
+     {
+      "name": "Patrick Williams",
+      "pos": "F",
+      "exp": 7,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431687.png",
+      "status": "AVAILABLE",
+      "proj_min": 19.7,
+      "proj_pts": 6.4
+     },
+     {
+      "name": "Leonard Miller",
+      "pos": "F",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5044385.png",
+      "status": "AVAILABLE",
+      "proj_min": 17.0,
+      "proj_pts": 8.1
+     },
+     {
+      "name": "Caleb Wilson",
+      "pos": "F",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5095151.png",
+      "status": "AVAILABLE",
+      "proj_min": 17.0,
+      "proj_pts": 7.8
+     },
+     {
+      "name": "Buddy Hield",
+      "pos": "G",
+      "exp": 11,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2990984.png",
+      "status": "AVAILABLE",
+      "proj_min": 15.3,
+      "proj_pts": 9.5
+     },
+     {
+      "name": "Zach Collins",
+      "pos": "F",
+      "exp": 10,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066650.png",
+      "status": "AVAILABLE",
+      "proj_min": 13.9,
+      "proj_pts": 5.6
+     },
+     {
+      "name": "Jordan Hawkins",
+      "pos": "G",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683750.png",
+      "status": "AVAILABLE",
+      "proj_min": 13.3,
+      "proj_pts": 5.6
+     }
+    ],
+    "data_games": 31
    },
    "sim": {
-    "home_win_prob": 0.1951,
-    "away_win_prob": 0.805,
-    "exp_margin": -12.9,
+    "home_win_prob": 0.3198,
+    "away_win_prob": 0.6802,
+    "exp_margin": -7.3,
     "home_buckets": [
      [
-      "96-100",
-      0.1795
-     ],
-     [
-      "91-95",
-      0.1676
-     ],
-     [
       "101-105",
-      0.1553
+      0.1748
      ],
      [
-      "86-90",
-      0.126
+      "106-110",
+      0.1706
+     ],
+     [
+      "96-100",
+      0.143
+     ],
+     [
+      "111-115",
+      0.1384
      ]
     ],
     "away_buckets": [
      [
-      "106-110",
-      0.1871
-     ],
-     [
       "111-115",
-      0.1858
+      0.1756
      ],
      [
-      "101-105",
-      0.1478
+      "106-110",
+      0.1606
      ],
      [
       "116-120",
-      0.1449
+      0.154
+     ],
+     [
+      "101-105",
+      0.1196
      ]
     ],
-    "likely_score": "116-97",
-    "both_bucket_hit_prob": 0.0336,
-    "confidence": 4.5
+    "likely_score": "112-99",
+    "both_bucket_hit_prob": 0.0307,
+    "confidence": 4.0
    },
-   "pred_total": 208.6,
-   "pred_total_bucket": "206-210",
-   "pred_margin": -12.8
+   "pred_total": 218.6,
+   "pred_total_bucket": "216-220",
+   "pred_margin": -7.2
   },
   {
-   "event_id": "401910208",
-   "date_utc": "2026-12-29T01:00Z",
+   "event_id": "401910212",
+   "date_utc": "2026-12-30T00:00Z",
    "status": "STATUS_SCHEDULED",
-   "venue": "TD Garden",
+   "venue": "Spectrum Center",
    "home": {
     "team": {
-     "id": "2",
-     "abbrev": "BOS",
-     "name": "Boston Celtics",
-     "short": "Celtics",
-     "location": "Boston",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-     "color": "#008348"
+     "id": "30",
+     "abbrev": "CHA",
+     "name": "Charlotte Hornets",
+     "short": "Hornets",
+     "location": "Charlotte",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+     "color": "#008ca8"
     },
-    "pred_pts": 113.5,
-    "sigma": 10.3,
-    "ortg": 114.2,
+    "pred_pts": 98.8,
+    "sigma": 12.4,
+    "ortg": 110.4,
     "drtg_opp": 112.2,
-    "pace": 100.2,
-    "availability": 1.0,
-    "season_ppg": 114.2,
-    "lost_points": 0.0,
-    "out_players": [],
+    "pace": 97.0,
+    "availability": 0.86,
+    "season_ppg": 105.8,
+    "lost_points": 16.1,
+    "out_players": [
+     {
+      "name": "Kon Knueppel",
+      "pos": "G",
+      "status": "OUT",
+      "est_lost_points": 6.1,
+      "detail": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Coby White",
+      "pos": "G",
+      "status": "OUT",
+      "est_lost_points": 5.9,
+      "detail": "White (groin) won't play Tuesday against the Magic.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Moussa Diabate",
+      "pos": "F",
+      "status": "OUT",
+      "est_lost_points": 2.6,
+      "detail": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Naz Reid",
+      "pos": "C",
+      "status": "DAY_TO_DAY",
+      "est_lost_points": 1.4,
+      "detail": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando.",
+      "sources": {
+       "ESPN": "DAY_TO_DAY",
+       "Yahoo": "PROBABLE"
+      },
+      "conflict": true
+     }
+    ],
     "rotation": [
      {
-      "name": "Jayson Tatum",
+      "name": "Brandon Miller",
       "pos": "F",
-      "exp": 10,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
-      "status": "AVAILABLE",
-      "proj_min": 34.0,
-      "proj_pts": 25.5
-     },
-     {
-      "name": "Derrick White",
-      "pos": "G",
-      "exp": 10,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3078576.png",
-      "status": "AVAILABLE",
-      "proj_min": 31.2,
-      "proj_pts": 14.2
-     },
-     {
-      "name": "Paul George",
-      "pos": "F",
-      "exp": 17,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4251.png",
-      "status": "AVAILABLE",
-      "proj_min": 30.1,
-      "proj_pts": 17.8
-     },
-     {
-      "name": "Payton Pritchard",
-      "pos": "G",
-      "exp": 7,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066354.png",
-      "status": "AVAILABLE",
-      "proj_min": 29.3,
-      "proj_pts": 14.4
-     },
-     {
-      "name": "Neemias Queta",
-      "pos": "C",
-      "exp": 6,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397424.png",
-      "status": "AVAILABLE",
-      "proj_min": 24.0,
-      "proj_pts": 11.4
-     },
-     {
-      "name": "Sam Hauser",
-      "pos": "F",
-      "exp": 6,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065804.png",
-      "status": "AVAILABLE",
-      "proj_min": 21.8,
-      "proj_pts": 8.5
-     },
-     {
-      "name": "Baylor Scheierman",
-      "pos": "G",
-      "exp": 3,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593841.png",
-      "status": "AVAILABLE",
-      "proj_min": 19.3,
-      "proj_pts": 6.7
-     },
-     {
-      "name": "Mitchell Robinson",
-      "pos": "C",
-      "exp": 9,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4351852.png",
-      "status": "AVAILABLE",
-      "proj_min": 19.0,
-      "proj_pts": 5.5
-     },
-     {
-      "name": "Jordan Walsh",
-      "pos": "G",
       "exp": 4,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683689.png",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433287.png",
       "status": "AVAILABLE",
-      "proj_min": 16.1,
-      "proj_pts": 5.8
+      "proj_min": 31.1,
+      "proj_pts": 19.2
      },
      {
-      "name": "Devin Carter",
+      "name": "Grayson Allen",
       "pos": "G",
-      "exp": 3,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433188.png",
+      "exp": 9,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3135045.png",
       "status": "AVAILABLE",
-      "proj_min": 15.3,
-      "proj_pts": 4.9
+      "proj_min": 28.1,
+      "proj_pts": 15.3
+     },
+     {
+      "name": "Naz Reid",
+      "pos": "C",
+      "exp": 8,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4396971.png",
+      "status": "DAY_TO_DAY",
+      "proj_min": 23.1,
+      "proj_pts": 11.8
+     },
+     {
+      "name": "Royce O'Neale",
+      "pos": "F",
+      "exp": 10,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2583632.png",
+      "status": "AVAILABLE",
+      "proj_min": 21.9,
+      "proj_pts": 6.3
+     },
+     {
+      "name": "Sion James",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4602025.png",
+      "status": "AVAILABLE",
+      "proj_min": 20.9,
+      "proj_pts": 4.7
+     },
+     {
+      "name": "Grant Williams",
+      "pos": "F",
+      "exp": 8,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066218.png",
+      "status": "AVAILABLE",
+      "proj_min": 20.4,
+      "proj_pts": 7.7
+     },
+     {
+      "name": "Ryan Kalkbrenner",
+      "pos": "C",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4576060.png",
+      "status": "AVAILABLE",
+      "proj_min": 19.5,
+      "proj_pts": 6.2
+     },
+     {
+      "name": "Dennis Schroder",
+      "pos": "G",
+      "exp": 14,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3032979.png",
+      "status": "AVAILABLE",
+      "proj_min": 17.7,
+      "proj_pts": 6.4
+     },
+     {
+      "name": "PJ Hall",
+      "pos": "C",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4701225.png",
+      "status": "AVAILABLE",
+      "proj_min": 14.0,
+      "proj_pts": 4.5
+     },
+     {
+      "name": "Christian Anderson",
+      "pos": "G",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5060701.png",
+      "status": "AVAILABLE",
+      "proj_min": 13.6,
+      "proj_pts": 5.4
+     },
+     {
+      "name": "Tidjane Salaun",
+      "pos": "F",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5211176.png",
+      "status": "AVAILABLE",
+      "proj_min": 10.9,
+      "proj_pts": 4.6
      }
     ],
     "data_games": 31
    },
    "away": {
     "team": {
-     "id": "5",
-     "abbrev": "CLE",
-     "name": "Cleveland Cavaliers",
-     "short": "Cavaliers",
-     "location": "Cleveland",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-     "color": "#860038"
+     "id": "19",
+     "abbrev": "ORL",
+     "name": "Orlando Magic",
+     "short": "Magic",
+     "location": "Orlando",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+     "color": "#0150b5"
     },
-    "pred_pts": 113.4,
+    "pred_pts": 97.5,
     "sigma": 10.3,
-    "ortg": 114.0,
+    "ortg": 111.8,
     "drtg_opp": 112.2,
-    "pace": 100.2,
-    "availability": 1.0,
-    "season_ppg": 115.6,
-    "lost_points": 0.0,
+    "pace": 97.0,
+    "availability": 0.83,
+    "season_ppg": 109.2,
+    "lost_points": 19.9,
     "out_players": [
      {
-      "name": "Nae'Qwan Tomlin",
+      "name": "Franz Wagner",
       "pos": "F",
       "status": "OUT",
-      "est_lost_points": 0.0,
-      "detail": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
+      "est_lost_points": 7.2,
+      "detail": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",
       "sources": {
        "ESPN": "OUT",
        "Yahoo": "OUT"
@@ -517,11 +642,47 @@
       "conflict": false
      },
      {
-      "name": "Jaylon Tyson",
+      "name": "Paolo Banchero",
+      "pos": "F",
+      "status": "OUT",
+      "est_lost_points": 7.0,
+      "detail": "Banchero (ankle) has been ruled out for Tuesday's game at Charlotte.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Goga Bitadze",
+      "pos": "C",
+      "status": "OUT",
+      "est_lost_points": 1.9,
+      "detail": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Jase Richardson",
       "pos": "G",
       "status": "OUT",
-      "est_lost_points": 0.0,
-      "detail": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
+      "est_lost_points": 1.3,
+      "detail": "Richardson (concussion) is questionable for Tuesday's game against the Hornets.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Noah Penda",
+      "pos": "F",
+      "status": "OUT",
+      "est_lost_points": 1.1,
+      "detail": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
       "sources": {
        "ESPN": "OUT",
        "Yahoo": "OUT"
@@ -531,97 +692,1628 @@
     ],
     "rotation": [
      {
-      "name": "Donovan Mitchell",
-      "pos": "G",
-      "exp": 10,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png",
-      "status": "AVAILABLE",
-      "proj_min": 33.6,
-      "proj_pts": 26.2
-     },
-     {
-      "name": "James Harden",
-      "pos": "G",
-      "exp": 18,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3992.png",
-      "status": "AVAILABLE",
-      "proj_min": 33.5,
-      "proj_pts": 20.2
-     },
-     {
-      "name": "Evan Mobley",
-      "pos": "C",
-      "exp": 6,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432158.png",
-      "status": "AVAILABLE",
-      "proj_min": 31.9,
-      "proj_pts": 17.2
-     },
-     {
-      "name": "Jarrett Allen",
-      "pos": "C",
-      "exp": 10,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066328.png",
-      "status": "AVAILABLE",
-      "proj_min": 27.6,
-      "proj_pts": 14.5
-     },
-     {
-      "name": "Peyton Watson",
-      "pos": "G",
-      "exp": 5,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4576087.png",
-      "status": "AVAILABLE",
-      "proj_min": 27.5,
-      "proj_pts": 11.7
-     },
-     {
-      "name": "Sam Merrill",
+      "name": "Desmond Bane",
       "pos": "G",
       "exp": 7,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066757.png",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
       "status": "AVAILABLE",
-      "proj_min": 25.4,
-      "proj_pts": 10.3
+      "proj_min": 35.2,
+      "proj_pts": 21.3
      },
      {
-      "name": "Meleek Thomas",
+      "name": "Anthony Black",
       "pos": "G",
-      "exp": 0,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5041951.png",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4712849.png",
       "status": "AVAILABLE",
-      "proj_min": 16.8,
+      "proj_min": 32.0,
+      "proj_pts": 14.3
+     },
+     {
+      "name": "Wendell Carter Jr.",
+      "pos": "C",
+      "exp": 9,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277847.png",
+      "status": "AVAILABLE",
+      "proj_min": 32.0,
+      "proj_pts": 12.6
+     },
+     {
+      "name": "Tristan da Silva",
+      "pos": "F",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702382.png",
+      "status": "AVAILABLE",
+      "proj_min": 29.8,
+      "proj_pts": 13.5
+     },
+     {
+      "name": "Jalen Suggs",
+      "pos": "G",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png",
+      "status": "AVAILABLE",
+      "proj_min": 29.6,
+      "proj_pts": 13.4
+     },
+     {
+      "name": "Kevin Porter Jr.",
+      "pos": "G",
+      "exp": 7,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png",
+      "status": "AVAILABLE",
+      "proj_min": 26.3,
+      "proj_pts": 15.5
+     },
+     {
+      "name": "Jevon Carter",
+      "pos": "G",
+      "exp": 9,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3133635.png",
+      "status": "AVAILABLE",
+      "proj_min": 16.2,
+      "proj_pts": 4.9
+     },
+     {
+      "name": "Nikola Vucevic",
+      "pos": "C",
+      "exp": 16,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6478.png",
+      "status": "AVAILABLE",
+      "proj_min": 13.3,
+      "proj_pts": 4.3
+     },
+     {
+      "name": "Jamal Cain",
+      "pos": "F",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278572.png",
+      "status": "AVAILABLE",
+      "proj_min": 12.4,
+      "proj_pts": 4.5
+     },
+     {
+      "name": "Alex Morales",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593034.png",
+      "status": "AVAILABLE",
+      "proj_min": 7.5,
+      "proj_pts": 1.8
+     },
+     {
+      "name": "Colin Castleton",
+      "pos": "C",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397204.png",
+      "status": "AVAILABLE",
+      "proj_min": 5.8,
+      "proj_pts": 1.7
+     }
+    ],
+    "data_games": 31
+   },
+   "sim": {
+    "home_win_prob": 0.5938,
+    "away_win_prob": 0.4062,
+    "exp_margin": 4.0,
+    "home_buckets": [
+     [
+      "96-100",
+      0.1568
+     ],
+     [
+      "101-105",
+      0.1541
+     ],
+     [
+      "91-95",
+      0.1378
+     ],
+     [
+      "106-110",
+      0.127
+     ]
+    ],
+    "away_buckets": [
+     [
+      "91-95",
+      0.187
+     ],
+     [
+      "96-100",
+      0.1868
+     ],
+     [
+      "101-105",
+      0.1487
+     ],
+     [
+      "86-90",
+      0.1434
+     ]
+    ],
+    "likely_score": "94-99",
+    "both_bucket_hit_prob": 0.0293,
+    "confidence": 3.0
+   },
+   "pred_total": 196.3,
+   "pred_total_bucket": "196-200",
+   "pred_margin": 4.1
+  },
+  {
+   "event_id": "401910213",
+   "date_utc": "2026-12-30T00:00Z",
+   "status": "STATUS_SCHEDULED",
+   "venue": "Gainbridge Fieldhouse",
+   "home": {
+    "team": {
+     "id": "11",
+     "abbrev": "IND",
+     "name": "Indiana Pacers",
+     "short": "Pacers",
+     "location": "Indiana",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+     "color": "#0c2340"
+    },
+    "pred_pts": 110.5,
+    "sigma": 11.7,
+    "ortg": 112.8,
+    "drtg_opp": 112.2,
+    "pace": 100.7,
+    "availability": 0.959,
+    "season_ppg": 113.5,
+    "lost_points": 4.7,
+    "out_players": [
+     {
+      "name": "Pascal Siakam",
+      "pos": "F",
+      "status": "QUESTIONABLE",
+      "est_lost_points": 1.3,
+      "detail": "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers.",
+      "sources": {
+       "ESPN": "DAY_TO_DAY",
+       "Yahoo": "QUESTIONABLE"
+      },
+      "conflict": true
+     },
+     {
+      "name": "Quenton Jackson",
+      "pos": "G",
+      "status": "OUT",
+      "est_lost_points": 1.1,
+      "detail": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Tyrese Haliburton",
+      "pos": "G",
+      "status": "OUT",
+      "est_lost_points": 0.8,
+      "detail": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Ben Sheppard",
+      "pos": "G",
+      "status": "OUT",
+      "est_lost_points": 0.8,
+      "detail": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Jarace Walker",
+      "pos": "F",
+      "status": "QUESTIONABLE",
+      "est_lost_points": 0.8,
+      "detail": "Walker (illness) is listed as questionable for Tuesday's game against the Clippers.",
+      "sources": {
+       "ESPN": "DAY_TO_DAY",
+       "Yahoo": "QUESTIONABLE"
+      },
+      "conflict": true
+     }
+    ],
+    "rotation": [
+     {
+      "name": "Andrew Nembhard",
+      "pos": "G",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395712.png",
+      "status": "AVAILABLE",
+      "proj_min": 31.0,
+      "proj_pts": 13.0
+     },
+     {
+      "name": "Aaron Nesmith",
+      "pos": "G",
+      "exp": 7,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4396909.png",
+      "status": "AVAILABLE",
+      "proj_min": 28.4,
+      "proj_pts": 13.3
+     },
+     {
+      "name": "Kelly Oubre Jr.",
+      "pos": "G",
+      "exp": 12,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3133603.png",
+      "status": "AVAILABLE",
+      "proj_min": 27.1,
+      "proj_pts": 13.3
+     },
+     {
+      "name": "Ivica Zubac",
+      "pos": "C",
+      "exp": 11,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4017837.png",
+      "status": "AVAILABLE",
+      "proj_min": 24.7,
+      "proj_pts": 11.6
+     },
+     {
+      "name": "Obi Toppin",
+      "pos": "F",
+      "exp": 7,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278355.png",
+      "status": "AVAILABLE",
+      "proj_min": 19.0,
+      "proj_pts": 11.9
+     },
+     {
+      "name": "Kobe Brown",
+      "pos": "G",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431752.png",
+      "status": "AVAILABLE",
+      "proj_min": 17.2,
+      "proj_pts": 6.4
+     },
+     {
+      "name": "Jalen Slawson",
+      "pos": "F",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4398207.png",
+      "status": "AVAILABLE",
+      "proj_min": 16.7,
+      "proj_pts": 5.4
+     },
+     {
+      "name": "Johnny Furphy",
+      "pos": "G",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5157066.png",
+      "status": "AVAILABLE",
+      "proj_min": 15.7,
+      "proj_pts": 4.7
+     },
+     {
+      "name": "T.J. McConnell",
+      "pos": "G",
+      "exp": 12,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2530530.png",
+      "status": "AVAILABLE",
+      "proj_min": 15.6,
       "proj_pts": 7.7
      },
      {
-      "name": "Tyrese Proctor",
-      "pos": "G",
-      "exp": 2,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5023693.png",
-      "status": "AVAILABLE",
+      "name": "Pascal Siakam",
+      "pos": "F",
+      "exp": 11,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3149673.png",
+      "status": "QUESTIONABLE",
       "proj_min": 15.6,
-      "proj_pts": 6.5
+      "proj_pts": 11.0
      },
      {
-      "name": "Craig Porter Jr.",
-      "pos": "G",
-      "exp": 4,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4701233.png",
-      "status": "AVAILABLE",
-      "proj_min": 14.7,
-      "proj_pts": 3.2
-     },
-     {
-      "name": "Thomas Bryant",
+      "name": "Jay Huff",
       "pos": "C",
-      "exp": 10,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3934723.png",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065731.png",
       "status": "AVAILABLE",
-      "proj_min": 13.5,
-      "proj_pts": 7.0
+      "proj_min": 15.5,
+      "proj_pts": 7.7
      }
     ],
     "data_games": 32
+   },
+   "away": {
+    "team": {
+     "id": "12",
+     "abbrev": "LAC",
+     "name": "LA Clippers",
+     "short": "Clippers",
+     "location": "LA",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+     "color": "#12173f"
+    },
+    "pred_pts": 106.7,
+    "sigma": 12.2,
+    "ortg": 108.6,
+    "drtg_opp": 112.2,
+    "pace": 100.7,
+    "availability": 0.937,
+    "season_ppg": 108.4,
+    "lost_points": 7.2,
+    "out_players": [
+     {
+      "name": "Jordan Miller",
+      "pos": "G",
+      "status": "OUT",
+      "est_lost_points": 2.0,
+      "detail": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Darius Garland",
+      "pos": "G",
+      "status": "QUESTIONABLE",
+      "est_lost_points": 1.8,
+      "detail": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
+      "sources": {
+       "ESPN": "DAY_TO_DAY",
+       "Yahoo": "QUESTIONABLE"
+      },
+      "conflict": true
+     },
+     {
+      "name": "Bradley Beal",
+      "pos": "G",
+      "status": "OUT",
+      "est_lost_points": 1.5,
+      "detail": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Isaiah Jackson",
+      "pos": "F",
+      "status": "OUT",
+      "est_lost_points": 1.5,
+      "detail": "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     }
+    ],
+    "rotation": [
+     {
+      "name": "Brandon Ingram",
+      "pos": "F",
+      "exp": 11,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3913176.png",
+      "status": "AVAILABLE",
+      "proj_min": 33.0,
+      "proj_pts": 19.0
+     },
+     {
+      "name": "Aaron Gordon",
+      "pos": "F",
+      "exp": 13,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064290.png",
+      "status": "AVAILABLE",
+      "proj_min": 29.0,
+      "proj_pts": 16.3
+     },
+     {
+      "name": "Max Strus",
+      "pos": "G",
+      "exp": 8,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065778.png",
+      "status": "AVAILABLE",
+      "proj_min": 25.9,
+      "proj_pts": 9.6
+     },
+     {
+      "name": "Brook Lopez",
+      "pos": "C",
+      "exp": 19,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3448.png",
+      "status": "AVAILABLE",
+      "proj_min": 24.6,
+      "proj_pts": 12.8
+     },
+     {
+      "name": "Kobe Sanders",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702352.png",
+      "status": "AVAILABLE",
+      "proj_min": 20.7,
+      "proj_pts": 7.3
+     },
+     {
+      "name": "Keaton Wagler",
+      "pos": "G",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5254165.png",
+      "status": "AVAILABLE",
+      "proj_min": 17.9,
+      "proj_pts": 8.3
+     },
+     {
+      "name": "Darius Garland",
+      "pos": "G",
+      "exp": 8,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4396907.png",
+      "status": "QUESTIONABLE",
+      "proj_min": 16.0,
+      "proj_pts": 10.1
+     },
+     {
+      "name": "Gradey Dick",
+      "pos": "G",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106258.png",
+      "status": "AVAILABLE",
+      "proj_min": 15.6,
+      "proj_pts": 6.6
+     },
+     {
+      "name": "Jalen Pickett",
+      "pos": "G",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4398390.png",
+      "status": "AVAILABLE",
+      "proj_min": 14.5,
+      "proj_pts": 4.6
+     },
+     {
+      "name": "Zeke Nnaji",
+      "pos": "F",
+      "exp": 7,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431690.png",
+      "status": "AVAILABLE",
+      "proj_min": 12.2,
+      "proj_pts": 3.6
+     },
+     {
+      "name": "Yanic Konan Niederhauser",
+      "pos": "C",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5108024.png",
+      "status": "AVAILABLE",
+      "proj_min": 10.3,
+      "proj_pts": 3.9
+     }
+    ],
+    "data_games": 31
+   },
+   "sim": {
+    "home_win_prob": 0.6477,
+    "away_win_prob": 0.3523,
+    "exp_margin": 6.4,
+    "home_buckets": [
+     [
+      "111-115",
+      0.1672
+     ],
+     [
+      "106-110",
+      0.1624
+     ],
+     [
+      "116-120",
+      0.1413
+     ],
+     [
+      "101-105",
+      0.132
+     ]
+    ],
+    "away_buckets": [
+     [
+      "101-105",
+      0.1614
+     ],
+     [
+      "106-110",
+      0.1592
+     ],
+     [
+      "96-100",
+      0.1351
+     ],
+     [
+      "111-115",
+      0.1282
+     ]
+    ],
+    "likely_score": "106-112",
+    "both_bucket_hit_prob": 0.027,
+    "confidence": 3.5
+   },
+   "pred_total": 217.2,
+   "pred_total_bucket": "216-220",
+   "pred_margin": 6.6
+  },
+  {
+   "event_id": "401910214",
+   "date_utc": "2026-12-30T01:00Z",
+   "status": "STATUS_SCHEDULED",
+   "venue": "American Airlines Center",
+   "home": {
+    "team": {
+     "id": "6",
+     "abbrev": "DAL",
+     "name": "Dallas Mavericks",
+     "short": "Mavericks",
+     "location": "Dallas",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+     "color": "#0064b1"
+    },
+    "pred_pts": 111.2,
+    "sigma": 10.3,
+    "ortg": 114.2,
+    "drtg_opp": 112.2,
+    "pace": 101.5,
+    "availability": 0.943,
+    "season_ppg": 114.4,
+    "lost_points": 6.7,
+    "out_players": [
+     {
+      "name": "P.J. Washington",
+      "pos": "F",
+      "status": "OUT",
+      "est_lost_points": 2.6,
+      "detail": "Washington (finger) will remain on the inactive list for Tuesday's game against the Heat.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Kyrie Irving",
+      "pos": "G",
+      "status": "OUT",
+      "est_lost_points": 2.1,
+      "detail": "Irving (left knee injury management) is out for Tuesday's game against the Heat.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Dereck Lively II",
+      "pos": "C",
+      "status": "OUT",
+      "est_lost_points": 0.9,
+      "detail": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     }
+    ],
+    "rotation": [
+     {
+      "name": "Cooper Flagg",
+      "pos": "F",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png",
+      "status": "AVAILABLE",
+      "proj_min": 35.6,
+      "proj_pts": 26.5
+     },
+     {
+      "name": "Naji Marshall",
+      "pos": "F",
+      "exp": 7,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278594.png",
+      "status": "AVAILABLE",
+      "proj_min": 25.1,
+      "proj_pts": 11.8
+     },
+     {
+      "name": "Daniel Gafford",
+      "pos": "F",
+      "exp": 8,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278049.png",
+      "status": "AVAILABLE",
+      "proj_min": 24.5,
+      "proj_pts": 11.3
+     },
+     {
+      "name": "Zaccharie Risacher",
+      "pos": "F",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5211175.png",
+      "status": "AVAILABLE",
+      "proj_min": 24.5,
+      "proj_pts": 9.7
+     },
+     {
+      "name": "Santi Aldama",
+      "pos": "F",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593125.png",
+      "status": "AVAILABLE",
+      "proj_min": 21.7,
+      "proj_pts": 10.1
+     },
+     {
+      "name": "Max Christie",
+      "pos": "G",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432582.png",
+      "status": "AVAILABLE",
+      "proj_min": 21.2,
+      "proj_pts": 8.7
+     },
+     {
+      "name": "Caleb Martin",
+      "pos": "F",
+      "exp": 8,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3138160.png",
+      "status": "AVAILABLE",
+      "proj_min": 21.2,
+      "proj_pts": 6.6
+     },
+     {
+      "name": "Walter Clayton Jr.",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4896372.png",
+      "status": "AVAILABLE",
+      "proj_min": 19.0,
+      "proj_pts": 7.9
+     },
+     {
+      "name": "Morez Johnson Jr.",
+      "pos": "F",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4873153.png",
+      "status": "AVAILABLE",
+      "proj_min": 16.2,
+      "proj_pts": 5.7
+     },
+     {
+      "name": "Marcus Sasser",
+      "pos": "G",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432107.png",
+      "status": "AVAILABLE",
+      "proj_min": 11.9,
+      "proj_pts": 4.1
+     },
+     {
+      "name": "Sergio de Larrea",
+      "pos": "F",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5279129.png",
+      "status": "AVAILABLE",
+      "proj_min": 7.7,
+      "proj_pts": 2.7
+     }
+    ],
+    "data_games": 30
+   },
+   "away": {
+    "team": {
+     "id": "14",
+     "abbrev": "MIA",
+     "name": "Miami Heat",
+     "short": "Heat",
+     "location": "Miami",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+     "color": "#98002e"
+    },
+    "pred_pts": 114.5,
+    "sigma": 10.3,
+    "ortg": 113.4,
+    "drtg_opp": 112.2,
+    "pace": 101.5,
+    "availability": 1.0,
+    "season_ppg": 117.6,
+    "lost_points": 0.0,
+    "out_players": [],
+    "rotation": [
+     {
+      "name": "Bam Adebayo",
+      "pos": "C",
+      "exp": 10,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066261.png",
+      "status": "AVAILABLE",
+      "proj_min": 32.7,
+      "proj_pts": 19.7
+     },
+     {
+      "name": "Davion Mitchell",
+      "pos": "G",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278053.png",
+      "status": "AVAILABLE",
+      "proj_min": 32.7,
+      "proj_pts": 13.2
+     },
+     {
+      "name": "Giannis Antetokounmpo",
+      "pos": "F",
+      "exp": 14,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3032977.png",
+      "status": "AVAILABLE",
+      "proj_min": 30.8,
+      "proj_pts": 28.2
+     },
+     {
+      "name": "Pelle Larsson",
+      "pos": "G",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4601025.png",
+      "status": "AVAILABLE",
+      "proj_min": 27.0,
+      "proj_pts": 11.5
+     },
+     {
+      "name": "Andrew Wiggins",
+      "pos": "F",
+      "exp": 13,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3059319.png",
+      "status": "AVAILABLE",
+      "proj_min": 25.4,
+      "proj_pts": 9.9
+     },
+     {
+      "name": "Klay Thompson",
+      "pos": "G",
+      "exp": 16,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6475.png",
+      "status": "AVAILABLE",
+      "proj_min": 23.6,
+      "proj_pts": 13.2
+     },
+     {
+      "name": "Bobby Portis",
+      "pos": "F",
+      "exp": 12,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064482.png",
+      "status": "AVAILABLE",
+      "proj_min": 19.7,
+      "proj_pts": 8.4
+     },
+     {
+      "name": "Tim Hardaway Jr.",
+      "pos": "G",
+      "exp": 14,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2528210.png",
+      "status": "AVAILABLE",
+      "proj_min": 18.9,
+      "proj_pts": 7.9
+     },
+     {
+      "name": "Ryan Conwell",
+      "pos": "G",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5107157.png",
+      "status": "AVAILABLE",
+      "proj_min": 15.9,
+      "proj_pts": 6.2
+     },
+     {
+      "name": "Dru Smith",
+      "pos": "G",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066993.png",
+      "status": "AVAILABLE",
+      "proj_min": 13.4,
+      "proj_pts": 3.2
+     }
+    ],
+    "data_games": 32
+   },
+   "sim": {
+    "home_win_prob": 0.4814,
+    "away_win_prob": 0.5186,
+    "exp_margin": -0.6,
+    "home_buckets": [
+     [
+      "111-115",
+      0.191
+     ],
+     [
+      "106-110",
+      0.1788
+     ],
+     [
+      "116-120",
+      0.1596
+     ],
+     [
+      "101-105",
+      0.131
+     ]
+    ],
+    "away_buckets": [
+     [
+      "111-115",
+      0.1936
+     ],
+     [
+      "106-110",
+      0.1724
+     ],
+     [
+      "116-120",
+      0.165
+     ],
+     [
+      "101-105",
+      0.12
+     ]
+    ],
+    "likely_score": "111-110",
+    "both_bucket_hit_prob": 0.037,
+    "confidence": 2.0
+   },
+   "pred_total": 225.7,
+   "pred_total_bucket": "221-225",
+   "pred_margin": -0.5
+  },
+  {
+   "event_id": "401910215",
+   "date_utc": "2026-12-30T01:00Z",
+   "status": "STATUS_SCHEDULED",
+   "venue": "FedExForum",
+   "home": {
+    "team": {
+     "id": "29",
+     "abbrev": "MEM",
+     "name": "Memphis Grizzlies",
+     "short": "Grizzlies",
+     "location": "Memphis",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+     "color": "#5d76a9"
+    },
+    "pred_pts": 112.1,
+    "sigma": 10.3,
+    "ortg": 114.3,
+    "drtg_opp": 112.2,
+    "pace": 100.4,
+    "availability": 0.974,
+    "season_ppg": 115.2,
+    "lost_points": 2.9,
+    "out_players": [
+     {
+      "name": "Ty Jerome",
+      "pos": "G",
+      "status": "OUT",
+      "est_lost_points": 1.3,
+      "detail": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "GG Jackson",
+      "pos": "F",
+      "status": "OUT",
+      "est_lost_points": 0.6,
+      "detail": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Lawson Lovering",
+      "pos": "C",
+      "status": "QUESTIONABLE",
+      "est_lost_points": 0.3,
+      "detail": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
+      "sources": {
+       "ESPN": "DAY_TO_DAY",
+       "Yahoo": "QUESTIONABLE"
+      },
+      "conflict": true
+     },
+     {
+      "name": "Kris Murray",
+      "pos": "F",
+      "status": "QUESTIONABLE",
+      "est_lost_points": 0.3,
+      "detail": "Murray (back) is questionable for Tuesday's game versus the Spurs.",
+      "sources": {
+       "ESPN": "DAY_TO_DAY",
+       "Yahoo": "QUESTIONABLE"
+      },
+      "conflict": true
+     },
+     {
+      "name": "Quinten Post",
+      "pos": "C",
+      "status": "OUT",
+      "est_lost_points": 0.3,
+      "detail": "Post (ankle) has been ruled out for Tuesday's game against the Spurs.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     }
+    ],
+    "rotation": [
+     {
+      "name": "Cedric Coward",
+      "pos": "F",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4903027.png",
+      "status": "AVAILABLE",
+      "proj_min": 27.2,
+      "proj_pts": 16.0
+     },
+     {
+      "name": "Cam Spencer",
+      "pos": "G",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433083.png",
+      "status": "AVAILABLE",
+      "proj_min": 24.6,
+      "proj_pts": 13.4
+     },
+     {
+      "name": "Jaylen Wells",
+      "pos": "F",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5112087.png",
+      "status": "AVAILABLE",
+      "proj_min": 24.2,
+      "proj_pts": 10.2
+     },
+     {
+      "name": "Jerami Grant",
+      "pos": "F",
+      "exp": 13,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991070.png",
+      "status": "AVAILABLE",
+      "proj_min": 23.4,
+      "proj_pts": 12.6
+     },
+     {
+      "name": "Zach Edey",
+      "pos": "C",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4600663.png",
+      "status": "AVAILABLE",
+      "proj_min": 21.1,
+      "proj_pts": 10.3
+     },
+     {
+      "name": "Cameron Boozer",
+      "pos": "F",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5041935.png",
+      "status": "AVAILABLE",
+      "proj_min": 19.4,
+      "proj_pts": 8.9
+     },
+     {
+      "name": "Isaiah Stewart",
+      "pos": "C",
+      "exp": 7,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432810.png",
+      "status": "AVAILABLE",
+      "proj_min": 19.0,
+      "proj_pts": 10.1
+     },
+     {
+      "name": "Taylor Hendricks",
+      "pos": "F",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4684806.png",
+      "status": "AVAILABLE",
+      "proj_min": 18.4,
+      "proj_pts": 8.9
+     },
+     {
+      "name": "Scotty Pippen Jr.",
+      "pos": "G",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431785.png",
+      "status": "AVAILABLE",
+      "proj_min": 17.7,
+      "proj_pts": 8.8
+     },
+     {
+      "name": "Javon Small",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4781746.png",
+      "status": "AVAILABLE",
+      "proj_min": 17.7,
+      "proj_pts": 8.3
+     },
+     {
+      "name": "Jahmai Mashack",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683934.png",
+      "status": "AVAILABLE",
+      "proj_min": 14.4,
+      "proj_pts": 2.1
+     }
+    ],
+    "data_games": 34
+   },
+   "away": {
+    "team": {
+     "id": "24",
+     "abbrev": "SA",
+     "name": "San Antonio Spurs",
+     "short": "Spurs",
+     "location": "San Antonio",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+     "color": "#000000"
+    },
+    "pred_pts": 104.3,
+    "sigma": 12.4,
+    "ortg": 114.2,
+    "drtg_opp": 112.2,
+    "pace": 100.4,
+    "availability": 0.862,
+    "season_ppg": 115.4,
+    "lost_points": 16.8,
+    "out_players": [
+     {
+      "name": "Victor Wembanyama",
+      "pos": "F",
+      "status": "QUESTIONABLE",
+      "est_lost_points": 5.8,
+      "detail": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies.",
+      "sources": {
+       "ESPN": "DAY_TO_DAY",
+       "Yahoo": "QUESTIONABLE"
+      },
+      "conflict": true
+     },
+     {
+      "name": "De'Aaron Fox",
+      "pos": "G",
+      "status": "OUT",
+      "est_lost_points": 5.7,
+      "detail": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Keldon Johnson",
+      "pos": "F",
+      "status": "OUT",
+      "est_lost_points": 3.7,
+      "detail": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     }
+    ],
+    "rotation": [
+     {
+      "name": "Devin Vassell",
+      "pos": "G",
+      "exp": 7,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395630.png",
+      "status": "AVAILABLE",
+      "proj_min": 31.5,
+      "proj_pts": 12.6
+     },
+     {
+      "name": "Stephon Castle",
+      "pos": "G",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4845367.png",
+      "status": "AVAILABLE",
+      "proj_min": 31.4,
+      "proj_pts": 17.3
+     },
+     {
+      "name": "Julian Champagnie",
+      "pos": "F",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592479.png",
+      "status": "AVAILABLE",
+      "proj_min": 28.7,
+      "proj_pts": 10.9
+     },
+     {
+      "name": "Dylan Harper",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png",
+      "status": "AVAILABLE",
+      "proj_min": 28.5,
+      "proj_pts": 16.8
+     },
+     {
+      "name": "Tobias Harris",
+      "pos": "F",
+      "exp": 16,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6440.png",
+      "status": "AVAILABLE",
+      "proj_min": 26.2,
+      "proj_pts": 11.9
+     },
+     {
+      "name": "Harrison Barnes",
+      "pos": "F",
+      "exp": 15,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6578.png",
+      "status": "AVAILABLE",
+      "proj_min": 17.4,
+      "proj_pts": 5.6
+     },
+     {
+      "name": "Luke Kornet",
+      "pos": "C",
+      "exp": 10,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064560.png",
+      "status": "AVAILABLE",
+      "proj_min": 16.7,
+      "proj_pts": 4.5
+     },
+     {
+      "name": "Victor Wembanyama",
+      "pos": "F",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png",
+      "status": "QUESTIONABLE",
+      "proj_min": 15.7,
+      "proj_pts": 15.5
+     },
+     {
+      "name": "Carter Bryant",
+      "pos": "F",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5061568.png",
+      "status": "AVAILABLE",
+      "proj_min": 15.3,
+      "proj_pts": 5.0
+     },
+     {
+      "name": "Ja'Kobi Gillespie",
+      "pos": "G",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5107968.png",
+      "status": "AVAILABLE",
+      "proj_min": 8.2,
+      "proj_pts": 2.7
+     },
+     {
+      "name": "Tarris Reed Jr.",
+      "pos": "C",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105809.png",
+      "status": "AVAILABLE",
+      "proj_min": 7.9,
+      "proj_pts": 2.4
+     }
+    ],
+    "data_games": 34
+   },
+   "sim": {
+    "home_win_prob": 0.7412,
+    "away_win_prob": 0.2588,
+    "exp_margin": 10.4,
+    "home_buckets": [
+     [
+      "111-115",
+      0.1934
+     ],
+     [
+      "106-110",
+      0.1702
+     ],
+     [
+      "116-120",
+      0.167
+     ],
+     [
+      "101-105",
+      0.1238
+     ]
+    ],
+    "away_buckets": [
+     [
+      "101-105",
+      0.1615
+     ],
+     [
+      "96-100",
+      0.1488
+     ],
+     [
+      "106-110",
+      0.1436
+     ],
+     [
+      "91-95",
+      0.1175
+     ]
+    ],
+    "likely_score": "99-116",
+    "both_bucket_hit_prob": 0.0312,
+    "confidence": 4.5
+   },
+   "pred_total": 216.4,
+   "pred_total_bucket": "216-220",
+   "pred_margin": 10.6
+  },
+  {
+   "event_id": "401910216",
+   "date_utc": "2026-12-30T01:00Z",
+   "status": "STATUS_SCHEDULED",
+   "venue": "Paycom Center",
+   "home": {
+    "team": {
+     "id": "25",
+     "abbrev": "OKC",
+     "name": "Oklahoma City Thunder",
+     "short": "Thunder",
+     "location": "Oklahoma City",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+     "color": "#007ac1"
+    },
+    "pred_pts": 105.0,
+    "sigma": 10.3,
+    "ortg": 113.6,
+    "drtg_opp": 112.2,
+    "pace": 100.0,
+    "availability": 0.881,
+    "season_ppg": 113.4,
+    "lost_points": 14.2,
+    "out_players": [
+     {
+      "name": "Chet Holmgren",
+      "pos": "C",
+      "status": "OUT",
+      "est_lost_points": 3.7,
+      "detail": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Ajay Mitchell",
+      "pos": "G",
+      "status": "OUT",
+      "est_lost_points": 3.6,
+      "detail": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Jalen Williams",
+      "pos": "G",
+      "status": "OUT",
+      "est_lost_points": 3.6,
+      "detail": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Cason Wallace",
+      "pos": "G",
+      "status": "OUT",
+      "est_lost_points": 1.8,
+      "detail": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Jaylin Williams",
+      "pos": "F",
+      "status": "OUT",
+      "est_lost_points": 1.0,
+      "detail": "Williams (illness) is out for Tuesday's game against the Bucks.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     }
+    ],
+    "rotation": [
+     {
+      "name": "Shai Gilgeous-Alexander",
+      "pos": "G",
+      "exp": 9,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png",
+      "status": "AVAILABLE",
+      "proj_min": 36.1,
+      "proj_pts": 33.1
+     },
+     {
+      "name": "Isaiah Hartenstein",
+      "pos": "C",
+      "exp": 9,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4222252.png",
+      "status": "AVAILABLE",
+      "proj_min": 28.0,
+      "proj_pts": 9.4
+     },
+     {
+      "name": "Jared McCain",
+      "pos": "G",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683778.png",
+      "status": "AVAILABLE",
+      "proj_min": 27.5,
+      "proj_pts": 15.7
+     },
+     {
+      "name": "Kenrich Williams",
+      "pos": "G",
+      "exp": 9,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3133626.png",
+      "status": "AVAILABLE",
+      "proj_min": 22.4,
+      "proj_pts": 8.7
+     },
+     {
+      "name": "Alex Caruso",
+      "pos": "G",
+      "exp": 10,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991350.png",
+      "status": "AVAILABLE",
+      "proj_min": 21.7,
+      "proj_pts": 8.3
+     },
+     {
+      "name": "Nique Clifford",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702384.png",
+      "status": "AVAILABLE",
+      "proj_min": 19.9,
+      "proj_pts": 5.9
+     },
+     {
+      "name": "Aday Mara",
+      "pos": "C",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5174983.png",
+      "status": "AVAILABLE",
+      "proj_min": 19.8,
+      "proj_pts": 8.9
+     },
+     {
+      "name": "Bennett Stirtz",
+      "pos": "G",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5241364.png",
+      "status": "AVAILABLE",
+      "proj_min": 17.9,
+      "proj_pts": 7.3
+     },
+     {
+      "name": "Micah Peavy",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432185.png",
+      "status": "AVAILABLE",
+      "proj_min": 17.2,
+      "proj_pts": 3.7
+     },
+     {
+      "name": "Josh Dix",
+      "pos": "G",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105800.png",
+      "status": "AVAILABLE",
+      "proj_min": 11.9,
+      "proj_pts": 2.7
+     },
+     {
+      "name": "Nikola Topic",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5159925.png",
+      "status": "AVAILABLE",
+      "proj_min": 10.3,
+      "proj_pts": 4.0
+     }
+    ],
+    "data_games": 32
+   },
+   "away": {
+    "team": {
+     "id": "15",
+     "abbrev": "MIL",
+     "name": "Milwaukee Bucks",
+     "short": "Bucks",
+     "location": "Milwaukee",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+     "color": "#00471b"
+    },
+    "pred_pts": 104.9,
+    "sigma": 10.3,
+    "ortg": 109.0,
+    "drtg_opp": 112.2,
+    "pace": 100.0,
+    "availability": 0.916,
+    "season_ppg": 108.7,
+    "lost_points": 9.6,
+    "out_players": [
+     {
+      "name": "Jaime Jaquez Jr.",
+      "pos": "F",
+      "status": "OUT",
+      "est_lost_points": 3.9,
+      "detail": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Kyle Kuzma",
+      "pos": "F",
+      "status": "OUT",
+      "est_lost_points": 3.3,
+      "detail": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     },
+     {
+      "name": "Myles Turner",
+      "pos": "C",
+      "status": "OUT",
+      "est_lost_points": 2.4,
+      "detail": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo ",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     }
+    ],
+    "rotation": [
+     {
+      "name": "Tyler Herro",
+      "pos": "G",
+      "exp": 8,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395725.png",
+      "status": "AVAILABLE",
+      "proj_min": 30.3,
+      "proj_pts": 19.9
+     },
+     {
+      "name": "Ryan Rollins",
+      "pos": "G",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4591725.png",
+      "status": "AVAILABLE",
+      "proj_min": 26.8,
+      "proj_pts": 13.0
+     },
+     {
+      "name": "Kel'el Ware",
+      "pos": "C",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105623.png",
+      "status": "AVAILABLE",
+      "proj_min": 22.3,
+      "proj_pts": 11.1
+     },
+     {
+      "name": "Ousmane Dieng",
+      "pos": "F",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4997526.png",
+      "status": "AVAILABLE",
+      "proj_min": 20.3,
+      "proj_pts": 7.1
+     },
+     {
+      "name": "Brayden Burries",
+      "pos": "G",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5082206.png",
+      "status": "AVAILABLE",
+      "proj_min": 19.2,
+      "proj_pts": 8.7
+     },
+     {
+      "name": "Cormac Ryan",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397114.png",
+      "status": "AVAILABLE",
+      "proj_min": 18.6,
+      "proj_pts": 11.4
+     },
+     {
+      "name": "Pete Nance",
+      "pos": "F",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397233.png",
+      "status": "AVAILABLE",
+      "proj_min": 18.0,
+      "proj_pts": 5.5
+     },
+     {
+      "name": "Kam Jones",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4697268.png",
+      "status": "AVAILABLE",
+      "proj_min": 14.9,
+      "proj_pts": 5.7
+     },
+     {
+      "name": "Caris LeVert",
+      "pos": "G",
+      "exp": 11,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991043.png",
+      "status": "AVAILABLE",
+      "proj_min": 14.7,
+      "proj_pts": 4.4
+     },
+     {
+      "name": "Nate Ament",
+      "pos": "F",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5164559.png",
+      "status": "AVAILABLE",
+      "proj_min": 14.5,
+      "proj_pts": 5.2
+     },
+     {
+      "name": "AJ Green",
+      "pos": "G",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397475.png",
+      "status": "AVAILABLE",
+      "proj_min": 14.0,
+      "proj_pts": 5.4
+     }
+    ],
+    "data_games": 33
    },
    "sim": {
     "home_win_prob": 0.572,
@@ -629,78 +2321,78 @@
     "exp_margin": 2.8,
     "home_buckets": [
      [
-      "111-115",
-      0.1898
-     ],
-     [
-      "116-120",
-      0.179
-     ],
-     [
       "106-110",
-      0.1572
+      0.1858
      ],
      [
-      "121-125",
-      0.1352
+      "101-105",
+      0.1846
+     ],
+     [
+      "111-115",
+      0.1495
+     ],
+     [
+      "96-100",
+      0.1448
      ]
     ],
     "away_buckets": [
      [
-      "111-115",
-      0.1908
+      "101-105",
+      0.1938
      ],
      [
       "106-110",
-      0.181
+      0.1704
      ],
      [
-      "116-120",
-      0.1565
+      "96-100",
+      0.1679
      ],
      [
-      "101-105",
-      0.133
+      "111-115",
+      0.1201
      ]
     ],
-    "likely_score": "110-114",
-    "both_bucket_hit_prob": 0.0362,
+    "likely_score": "105-108",
+    "both_bucket_hit_prob": 0.036,
     "confidence": 2.5
    },
-   "pred_total": 226.9,
-   "pred_total_bucket": "226-230",
+   "pred_total": 209.9,
+   "pred_total_bucket": "206-210",
    "pred_margin": 2.9
   },
   {
-   "event_id": "401910209",
-   "date_utc": "2026-12-29T02:00Z",
+   "event_id": "401910217",
+   "date_utc": "2026-12-30T03:00Z",
    "status": "STATUS_SCHEDULED",
-   "venue": "Mortgage Matchup Center",
+   "venue": "Moda Center",
    "home": {
     "team": {
-     "id": "21",
-     "abbrev": "PHX",
-     "name": "Phoenix Suns",
-     "short": "Suns",
-     "location": "Phoenix",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
-     "color": "#29127a"
+     "id": "22",
+     "abbrev": "POR",
+     "name": "Portland Trail Blazers",
+     "short": "Trail Blazers",
+     "location": "Portland",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+     "color": "#e03a3e"
     },
-    "pred_pts": 106.2,
-    "sigma": 10.3,
-    "ortg": 112.9,
+    "pred_pts": 104.8,
+    "sigma": 11.5,
+    "ortg": 110.2,
     "drtg_opp": 112.2,
-    "pace": 99.7,
-    "availability": 0.909,
-    "season_ppg": 111.9,
-    "lost_points": 10.6,
+    "pace": 101.1,
+    "availability": 0.889,
+    "season_ppg": 112.4,
+    "lost_points": 13.1,
     "out_players": [
      {
-      "name": "Dillon Brooks",
-      "pos": "F",
+      "name": "Shaedon Sharpe",
+      "pos": "G",
       "status": "OUT",
-      "est_lost_points": 5.8,
-      "detail": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",
+      "est_lost_points": 6.7,
+      "detail": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
       "sources": {
        "ESPN": "OUT",
        "Yahoo": "OUT"
@@ -708,158 +2400,11 @@
       "conflict": false
      },
      {
-      "name": "Mark Williams",
-      "pos": "C",
-      "status": "OUT",
-      "est_lost_points": 4.0,
-      "detail": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
-      "sources": {
-       "ESPN": "OUT",
-       "Yahoo": "OUT"
-      },
-      "conflict": false
-     }
-    ],
-    "rotation": [
-     {
-      "name": "Devin Booker",
+      "name": "Damian Lillard",
       "pos": "G",
-      "exp": 12,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3136193.png",
-      "status": "AVAILABLE",
-      "proj_min": 33.5,
-      "proj_pts": 25.8
-     },
-     {
-      "name": "Miles Bridges",
-      "pos": "F",
-      "exp": 8,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066383.png",
-      "status": "AVAILABLE",
-      "proj_min": 29.2,
-      "proj_pts": 15.3
-     },
-     {
-      "name": "Collin Gillespie",
-      "pos": "G",
-      "exp": 4,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278585.png",
-      "status": "AVAILABLE",
-      "proj_min": 25.7,
-      "proj_pts": 10.8
-     },
-     {
-      "name": "Dejounte Murray",
-      "pos": "G",
-      "exp": 10,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3907497.png",
-      "status": "AVAILABLE",
-      "proj_min": 25.0,
-      "proj_pts": 13.0
-     },
-     {
-      "name": "Oso Ighodaro",
-      "pos": "F",
-      "exp": 3,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4601023.png",
-      "status": "AVAILABLE",
-      "proj_min": 22.0,
-      "proj_pts": 5.6
-     },
-     {
-      "name": "Jordan Goodwin",
-      "pos": "G",
-      "exp": 6,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278402.png",
-      "status": "AVAILABLE",
-      "proj_min": 21.1,
-      "proj_pts": 7.8
-     },
-     {
-      "name": "Luke Kennard",
-      "pos": "G",
-      "exp": 10,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3913174.png",
-      "status": "AVAILABLE",
-      "proj_min": 18.2,
-      "proj_pts": 7.4
-     },
-     {
-      "name": "Ryan Dunn",
-      "pos": "F",
-      "exp": 3,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4888725.png",
-      "status": "AVAILABLE",
-      "proj_min": 16.8,
-      "proj_pts": 4.5
-     },
-     {
-      "name": "Khaman Maluach",
-      "pos": "C",
-      "exp": 2,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5203685.png",
-      "status": "AVAILABLE",
-      "proj_min": 16.4,
-      "proj_pts": 6.3
-     },
-     {
-      "name": "Pat Spencer",
-      "pos": "G",
-      "exp": 4,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592714.png",
-      "status": "AVAILABLE",
-      "proj_min": 11.9,
-      "proj_pts": 4.2
-     },
-     {
-      "name": "Jamaree Bouyea",
-      "pos": "G",
-      "exp": 5,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4280245.png",
-      "status": "AVAILABLE",
-      "proj_min": 11.0,
-      "proj_pts": 4.4
-     }
-    ],
-    "data_games": 31
-   },
-   "away": {
-    "team": {
-     "id": "9",
-     "abbrev": "GS",
-     "name": "Golden State Warriors",
-     "short": "Warriors",
-     "location": "Golden State",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-     "color": "#fdb927"
-    },
-    "pred_pts": 103.2,
-    "sigma": 10.3,
-    "ortg": 112.3,
-    "drtg_opp": 112.2,
-    "pace": 99.7,
-    "availability": 0.87,
-    "season_ppg": 112.8,
-    "lost_points": 15.4,
-    "out_players": [
-     {
-      "name": "Stephen Curry",
-      "pos": "G",
-      "status": "OUT",
-      "est_lost_points": 5.3,
-      "detail": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.",
-      "sources": {
-       "ESPN": "OUT",
-       "Yahoo": "OUT"
-      },
-      "conflict": false
-     },
-     {
-      "name": "Jimmy Butler III",
-      "pos": "F",
       "status": "OUT",
       "est_lost_points": 3.7,
-      "detail": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
+      "detail": "Lillard (calf) is questionable to play in Tuesday's game against the Nets.",
       "sources": {
        "ESPN": "OUT",
        "Yahoo": "OUT"
@@ -867,271 +2412,146 @@
       "conflict": false
      },
      {
-      "name": "Moses Moody",
-      "pos": "G",
-      "status": "OUT",
-      "est_lost_points": 2.2,
-      "detail": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
-      "sources": {
-       "ESPN": "OUT",
-       "Yahoo": "OUT"
-      },
-      "conflict": false
-     },
-     {
-      "name": "De'Anthony Melton",
-      "pos": "G",
-      "status": "OUT",
-      "est_lost_points": 1.9,
-      "detail": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
-      "sources": {
-       "ESPN": "OUT",
-       "Yahoo": "OUT"
-      },
-      "conflict": false
-     },
-     {
-      "name": "Draymond Green",
-      "pos": "F",
-      "status": "OUT",
-      "est_lost_points": 1.0,
-      "detail": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
-      "sources": {
-       "ESPN": "OUT",
-       "Yahoo": "OUT"
-      },
-      "conflict": false
-     },
-     {
-      "name": "Al Horford",
+      "name": "Donovan Clingan",
       "pos": "C",
-      "status": "OUT",
-      "est_lost_points": 0.9,
-      "detail": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
-      "sources": {
-       "ESPN": "OUT",
-       "Yahoo": "OUT"
-      },
-      "conflict": false
-     }
-    ],
-    "rotation": [
-     {
-      "name": "Brandin Podziemski",
-      "pos": "G",
-      "exp": 4,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png",
-      "status": "AVAILABLE",
-      "proj_min": 40.0,
-      "proj_pts": 20.5
-     },
-     {
-      "name": "Yaxel Lendeborg",
-      "pos": "F",
-      "exp": 0,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5175737.png",
-      "status": "AVAILABLE",
-      "proj_min": 31.5,
-      "proj_pts": 16.1
-     },
-     {
-      "name": "Gui Santos",
-      "pos": "F",
-      "exp": 4,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4997536.png",
-      "status": "AVAILABLE",
-      "proj_min": 26.6,
-      "proj_pts": 11.4
-     },
-     {
-      "name": "Will Richard",
-      "pos": "G",
-      "exp": 2,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4897262.png",
-      "status": "AVAILABLE",
-      "proj_min": 23.1,
-      "proj_pts": 7.3
-     },
-     {
-      "name": "Charles Bassey",
-      "pos": "C",
-      "exp": 6,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397886.png",
-      "status": "AVAILABLE",
-      "proj_min": 23.0,
-      "proj_pts": 12.8
-     },
-     {
-      "name": "Brandon Williams",
-      "pos": "G",
-      "exp": 5,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397040.png",
-      "status": "AVAILABLE",
-      "proj_min": 22.6,
-      "proj_pts": 14.3
-     },
-     {
-      "name": "Gary Payton II",
-      "pos": "G",
-      "exp": 11,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134903.png",
-      "status": "AVAILABLE",
-      "proj_min": 18.8,
-      "proj_pts": 7.2
-     },
-     {
-      "name": "Georges Niang",
-      "pos": "F",
-      "exp": 11,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2990969.png",
-      "status": "AVAILABLE",
-      "proj_min": 18.0,
-      "proj_pts": 6.1
-     },
-     {
-      "name": "LJ Cryer",
-      "pos": "G",
-      "exp": 2,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433149.png",
-      "status": "AVAILABLE",
-      "proj_min": 16.2,
-      "proj_pts": 8.9
-     },
-     {
-      "name": "Malevy Leons",
-      "pos": "F",
-      "exp": 3,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4897449.png",
-      "status": "AVAILABLE",
-      "proj_min": 10.3,
-      "proj_pts": 2.4
-     },
-     {
-      "name": "Graham Ike",
-      "pos": "F",
-      "exp": 0,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4703396.png",
-      "status": "AVAILABLE",
-      "proj_min": 9.7,
-      "proj_pts": 3.7
-     }
-    ],
-    "data_games": 32
-   },
-   "sim": {
-    "home_win_prob": 0.6503,
-    "away_win_prob": 0.3497,
-    "exp_margin": 5.7,
-    "home_buckets": [
-     [
-      "106-110",
-      0.191
-     ],
-     [
-      "101-105",
-      0.1788
-     ],
-     [
-      "111-115",
-      0.1596
-     ],
-     [
-      "96-100",
-      0.131
-     ]
-    ],
-    "away_buckets": [
-     [
-      "101-105",
-      0.1906
-     ],
-     [
-      "96-100",
-      0.182
-     ],
-     [
-      "106-110",
-      0.1542
-     ],
-     [
-      "91-95",
-      0.1351
-     ]
-    ],
-    "likely_score": "100-110",
-    "both_bucket_hit_prob": 0.0364,
-    "confidence": 3.5
-   },
-   "pred_total": 209.4,
-   "pred_total_bucket": "206-210",
-   "pred_margin": 5.8
-  },
-  {
-   "event_id": "401910210",
-   "date_utc": "2026-12-29T03:30Z",
-   "status": "STATUS_SCHEDULED",
-   "venue": "Ball Arena",
-   "home": {
-    "team": {
-     "id": "7",
-     "abbrev": "DEN",
-     "name": "Denver Nuggets",
-     "short": "Nuggets",
-     "location": "Denver",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-     "color": "#0e2240"
-    },
-    "pred_pts": 114.9,
-    "sigma": 11.5,
-    "ortg": 114.4,
-    "drtg_opp": 112.2,
-    "pace": 101.2,
-    "availability": 1.0,
-    "season_ppg": 116.4,
-    "lost_points": 0.0,
-    "out_players": [
-     {
-      "name": "Trevon Brazile",
-      "pos": "F",
-      "status": "OUT",
-      "est_lost_points": 0.0,
-      "detail": "Brazile (thumb) is out for Sunday's game against the Pacers.",
-      "sources": {
-       "ESPN": "OUT",
-       "Yahoo": "OUT"
-      },
-      "conflict": false
-     },
-     {
-      "name": "DeMar DeRozan",
-      "pos": "G",
-      "status": "OUT",
-      "est_lost_points": 0.0,
-      "detail": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
-      "sources": {
-       "ESPN": "OUT",
-       "Yahoo": "OUT"
-      },
-      "conflict": false
-     },
-     {
-      "name": "Rui Hachimura",
-      "pos": "F",
       "status": "QUESTIONABLE",
-      "est_lost_points": 0.0,
-      "detail": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
+      "est_lost_points": 2.0,
+      "detail": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.",
       "sources": {
        "ESPN": "DAY_TO_DAY",
        "Yahoo": "QUESTIONABLE"
       },
       "conflict": true
+     }
+    ],
+    "rotation": [
+     {
+      "name": "Deni Avdija",
+      "pos": "F",
+      "exp": 7,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png",
+      "status": "AVAILABLE",
+      "proj_min": 32.5,
+      "proj_pts": 22.4
      },
      {
-      "name": "Spencer Jones",
+      "name": "Toumani Camara",
       "pos": "F",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431736.png",
+      "status": "AVAILABLE",
+      "proj_min": 31.6,
+      "proj_pts": 13.6
+     },
+     {
+      "name": "Ja Morant",
+      "pos": "G",
+      "exp": 8,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
+      "status": "AVAILABLE",
+      "proj_min": 28.9,
+      "proj_pts": 18.4
+     },
+     {
+      "name": "Jrue Holiday",
+      "pos": "G",
+      "exp": 18,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3995.png",
+      "status": "AVAILABLE",
+      "proj_min": 28.0,
+      "proj_pts": 14.1
+     },
+     {
+      "name": "Scoot Henderson",
+      "pos": "G",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683678.png",
+      "status": "AVAILABLE",
+      "proj_min": 24.6,
+      "proj_pts": 11.6
+     },
+     {
+      "name": "Sidy Cissoko",
+      "pos": "G",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5081727.png",
+      "status": "AVAILABLE",
+      "proj_min": 22.6,
+      "proj_pts": 6.3
+     },
+     {
+      "name": "Gary Trent Jr.",
+      "pos": "G",
+      "exp": 9,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277843.png",
+      "status": "AVAILABLE",
+      "proj_min": 19.5,
+      "proj_pts": 6.3
+     },
+     {
+      "name": "Robert Williams III",
+      "pos": "C",
+      "exp": 9,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066211.png",
+      "status": "AVAILABLE",
+      "proj_min": 16.2,
+      "proj_pts": 6.1
+     },
+     {
+      "name": "Donovan Clingan",
+      "pos": "C",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105565.png",
+      "status": "QUESTIONABLE",
+      "proj_min": 13.2,
+      "proj_pts": 5.7
+     },
+     {
+      "name": "Micah Potter",
+      "pos": "C",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066399.png",
+      "status": "AVAILABLE",
+      "proj_min": 12.4,
+      "proj_pts": 4.9
+     },
+     {
+      "name": "Jayson Kent",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4703889.png",
+      "status": "AVAILABLE",
+      "proj_min": 10.6,
+      "proj_pts": 3.8
+     }
+    ],
+    "data_games": 32
+   },
+   "away": {
+    "team": {
+     "id": "17",
+     "abbrev": "BKN",
+     "name": "Brooklyn Nets",
+     "short": "Nets",
+     "location": "Brooklyn",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+     "color": "#000000"
+    },
+    "pred_pts": 112.5,
+    "sigma": 10.3,
+    "ortg": 110.7,
+    "drtg_opp": 112.2,
+    "pace": 101.1,
+    "availability": 1.0,
+    "season_ppg": 109.8,
+    "lost_points": 0.0,
+    "out_players": [
+     {
+      "name": "Nolan Traore",
+      "pos": "G",
       "status": "OUT",
       "est_lost_points": 0.0,
-      "detail": "Jones (thumb) has been ruled out for Sunday's game against Indiana.",
+      "detail": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
       "sources": {
        "ESPN": "OUT",
        "Yahoo": "OUT"
@@ -1141,168 +2561,332 @@
     ],
     "rotation": [
      {
-      "name": "Jamal Murray",
-      "pos": "G",
-      "exp": 10,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3936299.png",
+      "name": "Trey Murphy III",
+      "pos": "F",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397688.png",
       "status": "AVAILABLE",
-      "proj_min": 34.1,
-      "proj_pts": 26.1
+      "proj_min": 33.0,
+      "proj_pts": 19.2
      },
      {
-      "name": "Christian Braun",
+      "name": "Julius Randle",
+      "pos": "F",
+      "exp": 13,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064514.png",
+      "status": "AVAILABLE",
+      "proj_min": 32.2,
+      "proj_pts": 21.3
+     },
+     {
+      "name": "Day'Ron Sharpe",
+      "pos": "C",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432194.png",
+      "status": "AVAILABLE",
+      "proj_min": 22.8,
+      "proj_pts": 9.0
+     },
+     {
+      "name": "Noah Clowney",
+      "pos": "F",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4712896.png",
+      "status": "AVAILABLE",
+      "proj_min": 22.2,
+      "proj_pts": 8.3
+     },
+     {
+      "name": "Danny Wolf",
+      "pos": "F",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5107173.png",
+      "status": "AVAILABLE",
+      "proj_min": 22.0,
+      "proj_pts": 8.2
+     },
+     {
+      "name": "Mikel Brown Jr.",
+      "pos": "G",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5101761.png",
+      "status": "AVAILABLE",
+      "proj_min": 19.6,
+      "proj_pts": 9.5
+     },
+     {
+      "name": "Keon Ellis",
       "pos": "G",
       "exp": 5,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431767.png",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702177.png",
       "status": "AVAILABLE",
-      "proj_min": 30.2,
-      "proj_pts": 11.9
+      "proj_min": 19.5,
+      "proj_pts": 5.1
      },
      {
-      "name": "Cameron Johnson",
-      "pos": "F",
+      "name": "Jordan Poole",
+      "pos": "G",
       "exp": 8,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3138196.png",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277956.png",
       "status": "AVAILABLE",
-      "proj_min": 27.3,
-      "proj_pts": 11.7
+      "proj_min": 18.4,
+      "proj_pts": 9.4
      },
      {
-      "name": "Nikola Jokic",
-      "pos": "C",
-      "exp": 12,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3112335.png",
-      "status": "AVAILABLE",
-      "proj_min": 26.1,
-      "proj_pts": 15.0
-     },
-     {
-      "name": "Derrick Jones Jr.",
-      "pos": "F",
-      "exp": 11,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3936099.png",
-      "status": "AVAILABLE",
-      "proj_min": 25.2,
-      "proj_pts": 9.7
-     },
-     {
-      "name": "Kris Dunn",
-      "pos": "G",
-      "exp": 11,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991139.png",
-      "status": "AVAILABLE",
-      "proj_min": 24.5,
-      "proj_pts": 6.2
-     },
-     {
-      "name": "Julian Strawther",
-      "pos": "G",
-      "exp": 4,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432181.png",
-      "status": "AVAILABLE",
-      "proj_min": 16.4,
-      "proj_pts": 9.3
-     },
-     {
-      "name": "Marvin Bagley III",
-      "pos": "F",
-      "exp": 9,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277848.png",
-      "status": "AVAILABLE",
-      "proj_min": 14.7,
-      "proj_pts": 7.3
-     },
-     {
-      "name": "Ryan Nembhard",
+      "name": "Ben Saraf",
       "pos": "G",
       "exp": 2,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433629.png",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5242502.png",
       "status": "AVAILABLE",
-      "proj_min": 14.2,
-      "proj_pts": 4.6
+      "proj_min": 17.9,
+      "proj_pts": 6.5
      },
      {
-      "name": "Cam Whitmore",
+      "name": "Egor Demin",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5175643.png",
+      "status": "AVAILABLE",
+      "proj_min": 16.2,
+      "proj_pts": 7.2
+     },
+     {
+      "name": "Drake Powell",
+      "pos": "G",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5037873.png",
+      "status": "AVAILABLE",
+      "proj_min": 16.1,
+      "proj_pts": 4.8
+     }
+    ],
+    "data_games": 32
+   },
+   "sim": {
+    "home_win_prob": 0.3704,
+    "away_win_prob": 0.6296,
+    "exp_margin": -5.0,
+    "home_buckets": [
+     [
+      "106-110",
+      0.168
+     ],
+     [
+      "101-105",
+      0.1668
+     ],
+     [
+      "111-115",
+      0.1386
+     ],
+     [
+      "96-100",
+      0.1365
+     ]
+    ],
+    "away_buckets": [
+     [
+      "106-110",
+      0.187
+     ],
+     [
+      "111-115",
+      0.1868
+     ],
+     [
+      "116-120",
+      0.1487
+     ],
+     [
+      "101-105",
+      0.1434
+     ]
+    ],
+    "likely_score": "109-105",
+    "both_bucket_hit_prob": 0.0314,
+    "confidence": 3.0
+   },
+   "pred_total": 217.3,
+   "pred_total_bucket": "216-220",
+   "pred_margin": -4.9
+  },
+  {
+   "event_id": "401910218",
+   "date_utc": "2026-12-30T03:00Z",
+   "status": "STATUS_SCHEDULED",
+   "venue": "Golden 1 Center",
+   "home": {
+    "team": {
+     "id": "23",
+     "abbrev": "SAC",
+     "name": "Sacramento Kings",
+     "short": "Kings",
+     "location": "Sacramento",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+     "color": "#5a2d81"
+    },
+    "pred_pts": 109.5,
+    "sigma": 10.3,
+    "ortg": 107.6,
+    "drtg_opp": 112.2,
+    "pace": 100.0,
+    "availability": 1.0,
+    "season_ppg": 107.1,
+    "lost_points": 0.0,
+    "out_players": [
+     {
+      "name": "Leaky Black",
       "pos": "F",
-      "exp": 4,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105592.png",
-      "status": "AVAILABLE",
-      "proj_min": 13.7,
-      "proj_pts": 8.1
+      "status": "OUT",
+      "est_lost_points": 0.0,
+      "detail": "Black (ankle) won't play in Tuesday's game against the 76ers.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
      },
      {
-      "name": "Rui Hachimura",
+      "name": "Keegan Murray",
+      "pos": "F",
+      "status": "OUT",
+      "est_lost_points": 0.0,
+      "detail": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
+      "sources": {
+       "ESPN": "OUT",
+       "Yahoo": "OUT"
+      },
+      "conflict": false
+     }
+    ],
+    "rotation": [
+     {
+      "name": "Zach LaVine",
+      "pos": "G",
+      "exp": 13,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064440.png",
+      "status": "AVAILABLE",
+      "proj_min": 31.2,
+      "proj_pts": 19.8
+     },
+     {
+      "name": "De'Andre Hunter",
       "pos": "F",
       "exp": 8,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066648.png",
-      "status": "QUESTIONABLE",
-      "proj_min": 13.6,
-      "proj_pts": 5.9
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065732.png",
+      "status": "AVAILABLE",
+      "proj_min": 30.9,
+      "proj_pts": 11.5
+     },
+     {
+      "name": "Domantas Sabonis",
+      "pos": "F",
+      "exp": 11,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3155942.png",
+      "status": "AVAILABLE",
+      "proj_min": 30.3,
+      "proj_pts": 15.3
+     },
+     {
+      "name": "Darius Acuff Jr.",
+      "pos": "G",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5142620.png",
+      "status": "AVAILABLE",
+      "proj_min": 27.4,
+      "proj_pts": 15.6
+     },
+     {
+      "name": "Precious Achiuwa",
+      "pos": "F",
+      "exp": 7,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431679.png",
+      "status": "AVAILABLE",
+      "proj_min": 24.1,
+      "proj_pts": 9.8
+     },
+     {
+      "name": "Maxime Raynaud",
+      "pos": "C",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4898371.png",
+      "status": "AVAILABLE",
+      "proj_min": 21.6,
+      "proj_pts": 10.4
+     },
+     {
+      "name": "Malik Monk",
+      "pos": "G",
+      "exp": 10,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066262.png",
+      "status": "AVAILABLE",
+      "proj_min": 17.4,
+      "proj_pts": 8.9
+     },
+     {
+      "name": "Daeqwon Plowden",
+      "pos": "G",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4279318.png",
+      "status": "AVAILABLE",
+      "proj_min": 15.7,
+      "proj_pts": 5.0
+     },
+     {
+      "name": "Dylan Cardwell",
+      "pos": "C",
+      "exp": 2,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433174.png",
+      "status": "AVAILABLE",
+      "proj_min": 15.0,
+      "proj_pts": 3.9
+     },
+     {
+      "name": "Emanuel Sharp",
+      "pos": "G",
+      "exp": 0,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106058.png",
+      "status": "AVAILABLE",
+      "proj_min": 13.7,
+      "proj_pts": 4.1
+     },
+     {
+      "name": "Gabe Vincent",
+      "pos": "G",
+      "exp": 7,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3137259.png",
+      "status": "AVAILABLE",
+      "proj_min": 12.7,
+      "proj_pts": 3.7
      }
     ],
     "data_games": 30
    },
    "away": {
     "team": {
-     "id": "16",
-     "abbrev": "MIN",
-     "name": "Minnesota Timberwolves",
-     "short": "Timberwolves",
-     "location": "Minnesota",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-     "color": "#266092"
+     "id": "20",
+     "abbrev": "PHI",
+     "name": "Philadelphia 76ers",
+     "short": "76ers",
+     "location": "Philadelphia",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+     "color": "#1d428a"
     },
-    "pred_pts": 102.3,
-    "sigma": 13.3,
-    "ortg": 113.1,
+    "pred_pts": 108.8,
+    "sigma": 13.1,
+    "ortg": 112.1,
     "drtg_opp": 112.2,
-    "pace": 101.2,
-    "availability": 0.829,
-    "season_ppg": 114.9,
-    "lost_points": 21.1,
+    "pace": 100.0,
+    "availability": 0.949,
+    "season_ppg": 111.0,
+    "lost_points": 5.8,
     "out_players": [
      {
-      "name": "Anthony Edwards",
-      "pos": "G",
-      "status": "OUT",
-      "est_lost_points": 8.9,
-      "detail": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
-      "sources": {
-       "ESPN": "OUT",
-       "Yahoo": "OUT"
-      },
-      "conflict": false
-     },
-     {
-      "name": "Donte DiVincenzo",
-      "pos": "G",
-      "status": "OUT",
-      "est_lost_points": 3.6,
-      "detail": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
-      "sources": {
-       "ESPN": "OUT",
-       "Yahoo": "QUESTIONABLE"
-      },
-      "conflict": true
-     },
-     {
-      "name": "Terrence Shannon Jr.",
-      "pos": "G",
-      "status": "OUT",
-      "est_lost_points": 3.2,
-      "detail": "Shannon (wrist) is listed as out for Sunday's game against the Warriors.",
-      "sources": {
-       "ESPN": "OUT",
-       "Yahoo": "OUT"
-      },
-      "conflict": false
-     },
-     {
-      "name": "Jonathan Kuminga",
-      "pos": "F",
+      "name": "Joel Embiid",
+      "pos": "C",
       "status": "QUESTIONABLE",
-      "est_lost_points": 1.8,
-      "detail": "Kuminga will not return to Sunday's game against the Warriors due to a right shoulder injury.",
+      "est_lost_points": 2.8,
+      "detail": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.",
       "sources": {
        "ESPN": "DAY_TO_DAY",
        "Yahoo": "QUESTIONABLE"
@@ -1310,23 +2894,11 @@
       "conflict": true
      },
      {
-      "name": "Joan Beringer",
+      "name": "LeBron James",
       "pos": "F",
-      "status": "OUT",
-      "est_lost_points": 1.6,
-      "detail": "Beringer (knee) has been ruled out for Sunday's game against the Warriors.",
-      "sources": {
-       "ESPN": "OUT",
-       "Yahoo": "OUT"
-      },
-      "conflict": false
-     },
-     {
-      "name": "Bones Hyland",
-      "pos": "G",
       "status": "QUESTIONABLE",
-      "est_lost_points": 1.5,
-      "detail": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
+      "est_lost_points": 2.5,
+      "detail": "James (back) is listed as questionable for Tuesday's game against the Kings.",
       "sources": {
        "ESPN": "DAY_TO_DAY",
        "Yahoo": "QUESTIONABLE"
@@ -1336,160 +2908,452 @@
     ],
     "rotation": [
      {
-      "name": "Jaden McDaniels",
-      "pos": "F",
-      "exp": 7,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431671.png",
-      "status": "AVAILABLE",
-      "proj_min": 37.4,
-      "proj_pts": 18.8
-     },
-     {
-      "name": "Ayo Dosunmu",
-      "pos": "G",
-      "exp": 6,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397002.png",
-      "status": "AVAILABLE",
-      "proj_min": 35.7,
-      "proj_pts": 18.9
-     },
-     {
-      "name": "Rudy Gobert",
-      "pos": "C",
-      "exp": 14,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3032976.png",
-      "status": "AVAILABLE",
-      "proj_min": 34.6,
-      "proj_pts": 11.1
-     },
-     {
-      "name": "LaMelo Ball",
+      "name": "Tyrese Maxey",
       "pos": "G",
       "exp": 7,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432816.png",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431678.png",
       "status": "AVAILABLE",
-      "proj_min": 32.4,
-      "proj_pts": 21.2
+      "proj_min": 34.4,
+      "proj_pts": 24.9
      },
      {
-      "name": "Trey Lyles",
-      "pos": "F",
-      "exp": 11,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3136196.png",
-      "status": "AVAILABLE",
-      "proj_min": 18.9,
-      "proj_pts": 6.7
-     },
-     {
-      "name": "Jonathan Kuminga",
-      "pos": "F",
-      "exp": 6,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433247.png",
-      "status": "QUESTIONABLE",
-      "proj_min": 16.2,
-      "proj_pts": 7.7
-     },
-     {
-      "name": "Cody Williams",
-      "pos": "F",
-      "exp": 3,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4895758.png",
-      "status": "AVAILABLE",
-      "proj_min": 15.7,
-      "proj_pts": 3.5
-     },
-     {
-      "name": "Zyon Pullin",
+      "name": "VJ Edgecombe",
       "pos": "G",
-      "exp": 3,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592979.png",
-      "status": "AVAILABLE",
-      "proj_min": 11.9,
-      "proj_pts": 6.1
-     },
-     {
-      "name": "Bones Hyland",
-      "pos": "G",
-      "exp": 6,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592492.png",
-      "status": "QUESTIONABLE",
-      "proj_min": 9.7,
-      "proj_pts": 6.5
-     },
-     {
-      "name": "Jaylen Clark",
-      "pos": "G",
-      "exp": 3,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432247.png",
-      "status": "QUESTIONABLE",
-      "proj_min": 7.7,
-      "proj_pts": 2.2
-     },
-     {
-      "name": "Rocco Zikarsky",
-      "pos": "C",
       "exp": 2,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5157587.png",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5124612.png",
       "status": "AVAILABLE",
-      "proj_min": 7.3,
-      "proj_pts": 2.5
+      "proj_min": 33.0,
+      "proj_pts": 13.3
+     },
+     {
+      "name": "Jaylen Brown",
+      "pos": "G",
+      "exp": 11,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3917376.png",
+      "status": "AVAILABLE",
+      "proj_min": 31.7,
+      "proj_pts": 21.8
+     },
+     {
+      "name": "Dean Wade",
+      "pos": "F",
+      "exp": 8,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3912848.png",
+      "status": "AVAILABLE",
+      "proj_min": 23.3,
+      "proj_pts": 5.0
+     },
+     {
+      "name": "Anfernee Simons",
+      "pos": "G",
+      "exp": 9,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4351851.png",
+      "status": "AVAILABLE",
+      "proj_min": 22.4,
+      "proj_pts": 10.5
+     },
+     {
+      "name": "Rayan Rupert",
+      "pos": "G",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5099752.png",
+      "status": "AVAILABLE",
+      "proj_min": 22.1,
+      "proj_pts": 7.9
+     },
+     {
+      "name": "Kentavious Caldwell-Pope",
+      "pos": "G",
+      "exp": 14,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2581018.png",
+      "status": "AVAILABLE",
+      "proj_min": 21.9,
+      "proj_pts": 6.4
+     },
+     {
+      "name": "Dominick Barlow",
+      "pos": "F",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4870562.png",
+      "status": "AVAILABLE",
+      "proj_min": 20.1,
+      "proj_pts": 7.9
+     },
+     {
+      "name": "LeBron James",
+      "pos": "F",
+      "exp": 24,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/1966.png",
+      "status": "QUESTIONABLE",
+      "proj_min": 15.8,
+      "proj_pts": 9.3
+     },
+     {
+      "name": "Joel Embiid",
+      "pos": "C",
+      "exp": 11,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png",
+      "status": "QUESTIONABLE",
+      "proj_min": 15.2,
+      "proj_pts": 10.6
      }
     ],
-    "data_games": 33
+    "data_games": 32
    },
    "sim": {
-    "home_win_prob": 0.8054,
-    "away_win_prob": 0.1946,
-    "exp_margin": 15.2,
+    "home_win_prob": 0.577,
+    "away_win_prob": 0.423,
+    "exp_margin": 3.3,
     "home_buckets": [
      [
-      "116-120",
-      0.1682
+      "106-110",
+      0.1868
      ],
      [
       "111-115",
-      0.1666
+      0.1822
      ],
      [
-      "121-125",
-      0.1398
+      "101-105",
+      0.15
      ],
      [
-      "106-110",
-      0.1359
+      "116-120",
+      0.1458
      ]
     ],
     "away_buckets": [
      [
-      "96-100",
-      0.1488
+      "106-110",
+      0.1524
      ],
      [
       "101-105",
-      0.1465
+      0.1452
+     ],
+     [
+      "111-115",
+      0.1339
+     ],
+     [
+      "96-100",
+      0.118
+     ]
+    ],
+    "likely_score": "114-110",
+    "both_bucket_hit_prob": 0.0285,
+    "confidence": 2.5
+   },
+   "pred_total": 218.3,
+   "pred_total_bucket": "216-220",
+   "pred_margin": 3.5
+  },
+  {
+   "event_id": "401910219",
+   "date_utc": "2026-12-30T03:30Z",
+   "status": "STATUS_SCHEDULED",
+   "venue": "crypto.com Arena",
+   "home": {
+    "team": {
+     "id": "13",
+     "abbrev": "LAL",
+     "name": "Los Angeles Lakers",
+     "short": "Lakers",
+     "location": "Los Angeles",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+     "color": "#552583"
+    },
+    "pred_pts": 111.2,
+    "sigma": 11.5,
+    "ortg": 115.1,
+    "drtg_opp": 112.2,
+    "pace": 99.5,
+    "availability": 0.968,
+    "season_ppg": 116.5,
+    "lost_points": 3.7,
+    "out_players": [
+     {
+      "name": "Luka Doncic",
+      "pos": "G",
+      "status": "QUESTIONABLE",
+      "est_lost_points": 3.0,
+      "detail": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.",
+      "sources": {
+       "ESPN": "DAY_TO_DAY",
+       "Yahoo": "QUESTIONABLE"
+      },
+      "conflict": true
+     }
+    ],
+    "rotation": [
+     {
+      "name": "Austin Reaves",
+      "pos": "G",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066457.png",
+      "status": "AVAILABLE",
+      "proj_min": 34.7,
+      "proj_pts": 25.2
+     },
+     {
+      "name": "Walker Kessler",
+      "pos": "C",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433136.png",
+      "status": "AVAILABLE",
+      "proj_min": 30.8,
+      "proj_pts": 13.3
+     },
+     {
+      "name": "Quentin Grimes",
+      "pos": "G",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397014.png",
+      "status": "AVAILABLE",
+      "proj_min": 28.7,
+      "proj_pts": 13.0
+     },
+     {
+      "name": "Jake LaRavia",
+      "pos": "F",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592691.png",
+      "status": "AVAILABLE",
+      "proj_min": 25.5,
+      "proj_pts": 7.1
+     },
+     {
+      "name": "Ziaire Williams",
+      "pos": "F",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433137.png",
+      "status": "AVAILABLE",
+      "proj_min": 21.7,
+      "proj_pts": 9.2
+     },
+     {
+      "name": "Matisse Thybulle",
+      "pos": "G",
+      "exp": 8,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3907498.png",
+      "status": "AVAILABLE",
+      "proj_min": 21.0,
+      "proj_pts": 6.4
+     },
+     {
+      "name": "Sandro Mamukelashvili",
+      "pos": "F",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278580.png",
+      "status": "AVAILABLE",
+      "proj_min": 20.0,
+      "proj_pts": 8.5
+     },
+     {
+      "name": "Collin Sexton",
+      "pos": "G",
+      "exp": 9,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277811.png",
+      "status": "AVAILABLE",
+      "proj_min": 19.4,
+      "proj_pts": 11.8
+     },
+     {
+      "name": "Luka Doncic",
+      "pos": "G",
+      "exp": 9,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3945274.png",
+      "status": "QUESTIONABLE",
+      "proj_min": 12.8,
+      "proj_pts": 10.3
+     },
+     {
+      "name": "Jarred Vanderbilt",
+      "pos": "F",
+      "exp": 9,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278077.png",
+      "status": "AVAILABLE",
+      "proj_min": 12.8,
+      "proj_pts": 2.2
+     },
+     {
+      "name": "Jaden Hardy",
+      "pos": "G",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4868423.png",
+      "status": "AVAILABLE",
+      "proj_min": 12.6,
+      "proj_pts": 6.4
+     }
+    ],
+    "data_games": 32
+   },
+   "away": {
+    "team": {
+     "id": "10",
+     "abbrev": "HOU",
+     "name": "Houston Rockets",
+     "short": "Rockets",
+     "location": "Houston",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+     "color": "#ce0e2d"
+    },
+    "pred_pts": 114.7,
+    "sigma": 10.3,
+    "ortg": 117.5,
+    "drtg_opp": 112.2,
+    "pace": 99.5,
+    "availability": 1.0,
+    "season_ppg": 117.7,
+    "lost_points": 0.0,
+    "out_players": [],
+    "rotation": [
+     {
+      "name": "Kevin Durant",
+      "pos": "F",
+      "exp": 20,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3202.png",
+      "status": "AVAILABLE",
+      "proj_min": 33.0,
+      "proj_pts": 22.9
+     },
+     {
+      "name": "Amen Thompson",
+      "pos": "G",
+      "exp": 4,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4684740.png",
+      "status": "AVAILABLE",
+      "proj_min": 32.8,
+      "proj_pts": 17.0
+     },
+     {
+      "name": "Jabari Smith Jr.",
+      "pos": "F",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432639.png",
+      "status": "AVAILABLE",
+      "proj_min": 31.5,
+      "proj_pts": 14.9
+     },
+     {
+      "name": "Alperen Sengun",
+      "pos": "C",
+      "exp": 6,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png",
+      "status": "AVAILABLE",
+      "proj_min": 24.4,
+      "proj_pts": 14.6
+     },
+     {
+      "name": "Tari Eason",
+      "pos": "F",
+      "exp": 5,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433192.png",
+      "status": "AVAILABLE",
+      "proj_min": 23.9,
+      "proj_pts": 10.4
+     },
+     {
+      "name": "Marcus Smart",
+      "pos": "G",
+      "exp": 13,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2990992.png",
+      "status": "AVAILABLE",
+      "proj_min": 23.6,
+      "proj_pts": 7.4
+     },
+     {
+      "name": "Fred VanVleet",
+      "pos": "G",
+      "exp": 11,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991230.png",
+      "status": "AVAILABLE",
+      "proj_min": 21.4,
+      "proj_pts": 8.3
+     },
+     {
+      "name": "Reed Sheppard",
+      "pos": "G",
+      "exp": 3,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4711272.png",
+      "status": "AVAILABLE",
+      "proj_min": 20.7,
+      "proj_pts": 9.5
+     },
+     {
+      "name": "Steven Adams",
+      "pos": "C",
+      "exp": 14,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991235.png",
+      "status": "AVAILABLE",
+      "proj_min": 17.1,
+      "proj_pts": 4.5
+     },
+     {
+      "name": "Clint Capela",
+      "pos": "C",
+      "exp": 13,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3102529.png",
+      "status": "AVAILABLE",
+      "proj_min": 11.5,
+      "proj_pts": 3.0
+     }
+    ],
+    "data_games": 31
+   },
+   "sim": {
+    "home_win_prob": 0.4736,
+    "away_win_prob": 0.5264,
+    "exp_margin": -0.8,
+    "home_buckets": [
+     [
+      "111-115",
+      0.1726
      ],
      [
       "106-110",
-      0.1252
+      0.162
      ],
      [
-      "91-95",
-      0.1232
+      "116-120",
+      0.1482
+     ],
+     [
+      "101-105",
+      0.126
      ]
     ],
-    "likely_score": "98-115",
-    "both_bucket_hit_prob": 0.025,
-    "confidence": 4.5
+    "away_buckets": [
+     [
+      "111-115",
+      0.1932
+     ],
+     [
+      "106-110",
+      0.1712
+     ],
+     [
+      "116-120",
+      0.1673
+     ],
+     [
+      "121-125",
+      0.1192
+     ]
+    ],
+    "likely_score": "112-117",
+    "both_bucket_hit_prob": 0.0334,
+    "confidence": 2.0
    },
-   "pred_total": 217.2,
-   "pred_total_bucket": "216-220",
-   "pred_margin": 15.4
+   "pred_total": 225.9,
+   "pred_total_bucket": "221-225",
+   "pred_margin": -0.7
   }
  ],
  "matchup_context": {
-  "401910207": {
+  "401910211": {
    "state": "pregame",
-   "cutoff_date": "2026-12-28",
+   "cutoff_date": "2026-12-29",
    "coverage": {
     "days": 100,
     "failed_days": 0
@@ -1497,322 +3361,219 @@
    "away_score": 0,
    "home_score": 0,
    "away": {
-    "games": 5,
-    "wins": 0,
-    "losses": 5,
-    "avg_for": 101.2,
-    "avg_against": 111.0,
-    "recent": [
-     {
-      "date": "2026-12-26",
-      "opponent": "BKN",
-      "for": 110,
-      "against": 113,
-      "win": false
-     },
-     {
-      "date": "2026-12-23",
-      "opponent": "OKC",
-      "for": 98,
-      "against": 108,
-      "win": false
-     },
-     {
-      "date": "2026-12-21",
-      "opponent": "MEM",
-      "for": 90,
-      "against": 102,
-      "win": false
-     },
-     {
-      "date": "2026-12-20",
-      "opponent": "SA",
-      "for": 96,
-      "against": 109,
-      "win": false
-     },
-     {
-      "date": "2026-12-18",
-      "opponent": "SAC",
-      "for": 112,
-      "against": 123,
-      "win": false
-     }
-    ]
-   },
-   "home": {
     "games": 5,
     "wins": 2,
     "losses": 3,
-    "avg_for": 102.6,
-    "avg_against": 112.4,
+    "avg_for": 117.8,
+    "avg_against": 117.6,
     "recent": [
      {
       "date": "2026-12-26",
-      "opponent": "ORL",
-      "for": 84,
-      "against": 94,
-      "win": false
-     },
-     {
-      "date": "2026-12-23",
-      "opponent": "MEM",
-      "for": 104,
-      "against": 141,
-      "win": false
-     },
-     {
-      "date": "2026-12-22",
-      "opponent": "WSH",
-      "for": 102,
-      "against": 109,
-      "win": false
-     },
-     {
-      "date": "2026-12-20",
-      "opponent": "HOU",
-      "for": 108,
-      "against": 106,
-      "win": true
-     },
-     {
-      "date": "2026-12-18",
-      "opponent": "GS",
-      "for": 115,
-      "against": 112,
-      "win": true
-     }
-    ]
-   },
-   "head_to_head": {
-    "games": 0,
-    "away_wins": 0,
-    "home_wins": 0,
-    "recent": []
-   }
-  },
-  "401910208": {
-   "state": "pregame",
-   "cutoff_date": "2026-12-28",
-   "coverage": {
-    "days": 100,
-    "failed_days": 0
-   },
-   "away_score": 0,
-   "home_score": 0,
-   "away": {
-    "games": 5,
-    "wins": 4,
-    "losses": 1,
-    "avg_for": 116.6,
-    "avg_against": 109.8,
-    "recent": [
-     {
-      "date": "2026-12-27",
-      "opponent": "WSH",
-      "for": 123,
-      "against": 104,
-      "win": true
-     },
-     {
-      "date": "2026-12-23",
-      "opponent": "WSH",
-      "for": 125,
-      "against": 112,
-      "win": true
-     },
-     {
-      "date": "2026-12-21",
-      "opponent": "NY",
-      "for": 107,
-      "against": 100,
-      "win": true
-     },
-     {
-      "date": "2026-12-20",
-      "opponent": "UTAH",
-      "for": 119,
-      "against": 115,
-      "win": true
-     },
-     {
-      "date": "2026-12-18",
       "opponent": "DET",
-      "for": 109,
-      "against": 118,
+      "for": 106,
+      "against": 115,
       "win": false
-     }
-    ]
-   },
-   "home": {
-    "games": 5,
-    "wins": 5,
-    "losses": 0,
-    "avg_for": 123.8,
-    "avg_against": 109.4,
-    "recent": [
+     },
      {
-      "date": "2026-12-25",
+      "date": "2026-12-23",
       "opponent": "MIA",
-      "for": 131,
-      "against": 85,
+      "for": 143,
+      "against": 110,
       "win": true
      },
      {
-      "date": "2026-12-23",
-      "opponent": "POR",
-      "for": 107,
-      "against": 104,
-      "win": true
-     },
-     {
-      "date": "2026-12-20",
-      "opponent": "DET",
-      "for": 118,
-      "against": 115,
-      "win": true
-     },
-     {
-      "date": "2026-12-18",
-      "opponent": "UTAH",
-      "for": 144,
-      "against": 129,
-      "win": true
-     },
-     {
-      "date": "2026-12-16",
-      "opponent": "WSH",
-      "for": 119,
-      "against": 114,
-      "win": true
-     }
-    ]
-   },
-   "head_to_head": {
-    "games": 0,
-    "away_wins": 0,
-    "home_wins": 0,
-    "recent": []
-   }
-  },
-  "401910209": {
-   "state": "pregame",
-   "cutoff_date": "2026-12-28",
-   "coverage": {
-    "days": 100,
-    "failed_days": 0
-   },
-   "away_score": 0,
-   "home_score": 0,
-   "away": {
-    "games": 5,
-    "wins": 2,
-    "losses": 3,
-    "avg_for": 111.2,
-    "avg_against": 112.6,
-    "recent": [
-     {
-      "date": "2026-12-27",
-      "opponent": "MIN",
-      "for": 105,
-      "against": 104,
-      "win": true
-     },
-     {
-      "date": "2026-12-25",
-      "opponent": "DEN",
-      "for": 108,
-      "against": 116,
-      "win": false
-     },
-     {
-      "date": "2026-12-23",
-      "opponent": "LAC",
-      "for": 109,
-      "against": 114,
-      "win": false
-     },
-     {
-      "date": "2026-12-22",
-      "opponent": "DAL",
-      "for": 118,
+      "date": "2026-12-21",
+      "opponent": "MIA",
+      "for": 122,
       "against": 128,
       "win": false
      },
      {
-      "date": "2026-12-20",
-      "opponent": "MIL",
-      "for": 116,
-      "against": 101,
+      "date": "2026-12-19",
+      "opponent": "DAL",
+      "for": 107,
+      "against": 128,
+      "win": false
+     },
+     {
+      "date": "2026-12-18",
+      "opponent": "SA",
+      "for": 111,
+      "against": 107,
       "win": true
      }
     ]
    },
    "home": {
     "games": 5,
-    "wins": 3,
-    "losses": 2,
-    "avg_for": 106.8,
-    "avg_against": 110.0,
+    "wins": 2,
+    "losses": 3,
+    "avg_for": 108.2,
+    "avg_against": 111.2,
     "recent": [
      {
-      "date": "2026-12-26",
-      "opponent": "DAL",
-      "for": 109,
-      "against": 117,
+      "date": "2026-12-27",
+      "opponent": "SA",
+      "for": 96,
+      "against": 132,
       "win": false
      },
      {
-      "date": "2026-12-23",
-      "opponent": "IND",
-      "for": 82,
+      "date": "2026-12-26",
+      "opponent": "CHA",
+      "for": 107,
       "against": 111,
       "win": false
      },
      {
-      "date": "2026-12-21",
-      "opponent": "MIN",
-      "for": 119,
-      "against": 113,
+      "date": "2026-12-23",
+      "opponent": "DET",
+      "for": 129,
+      "against": 102,
       "win": true
      },
      {
       "date": "2026-12-20",
-      "opponent": "MEM",
-      "for": 105,
-      "against": 96,
-      "win": true
+      "opponent": "OKC",
+      "for": 110,
+      "against": 120,
+      "win": false
      },
      {
-      "date": "2026-12-18",
-      "opponent": "MIL",
-      "for": 119,
-      "against": 113,
+      "date": "2026-12-19",
+      "opponent": "ORL",
+      "for": 99,
+      "against": 91,
       "win": true
      }
     ]
    },
    "head_to_head": {
-    "games": 2,
+    "games": 1,
     "away_wins": 1,
-    "home_wins": 1,
+    "home_wins": 0,
     "recent": [
      {
-      "date": "2026-11-02",
-      "away": 116,
-      "home": 113
-     },
-     {
-      "date": "2026-10-24",
-      "away": 122,
-      "home": 131
+      "date": "2026-11-13",
+      "away": 125,
+      "home": 117
      }
     ]
    }
   },
-  "401910210": {
+  "401910212": {
    "state": "pregame",
-   "cutoff_date": "2026-12-28",
+   "cutoff_date": "2026-12-29",
+   "coverage": {
+    "days": 100,
+    "failed_days": 0
+   },
+   "away_score": 0,
+   "home_score": 0,
+   "away": {
+    "games": 5,
+    "wins": 3,
+    "losses": 2,
+    "avg_for": 109.6,
+    "avg_against": 101.4,
+    "recent": [
+     {
+      "date": "2026-12-27",
+      "opponent": "MIL",
+      "for": 113,
+      "against": 92,
+      "win": true
+     },
+     {
+      "date": "2026-12-26",
+      "opponent": "TOR",
+      "for": 94,
+      "against": 84,
+      "win": true
+     },
+     {
+      "date": "2026-12-23",
+      "opponent": "CHA",
+      "for": 114,
+      "against": 129,
+      "win": false
+     },
+     {
+      "date": "2026-12-21",
+      "opponent": "SAC",
+      "for": 136,
+      "against": 103,
+      "win": true
+     },
+     {
+      "date": "2026-12-19",
+      "opponent": "ATL",
+      "for": 91,
+      "against": 99,
+      "win": false
+     }
+    ]
+   },
+   "home": {
+    "games": 5,
+    "wins": 4,
+    "losses": 1,
+    "avg_for": 116.8,
+    "avg_against": 111.8,
+    "recent": [
+     {
+      "date": "2026-12-27",
+      "opponent": "MIA",
+      "for": 129,
+      "against": 123,
+      "win": true
+     },
+     {
+      "date": "2026-12-26",
+      "opponent": "ATL",
+      "for": 111,
+      "against": 107,
+      "win": true
+     },
+     {
+      "date": "2026-12-23",
+      "opponent": "ORL",
+      "for": 129,
+      "against": 114,
+      "win": true
+     },
+     {
+      "date": "2026-12-21",
+      "opponent": "PHI",
+      "for": 107,
+      "against": 96,
+      "win": true
+     },
+     {
+      "date": "2026-12-19",
+      "opponent": "POR",
+      "for": 108,
+      "against": 119,
+      "win": false
+     }
+    ]
+   },
+   "head_to_head": {
+    "games": 1,
+    "away_wins": 0,
+    "home_wins": 1,
+    "recent": [
+     {
+      "date": "2026-12-23",
+      "away": 114,
+      "home": 129
+     }
+    ]
+   }
+  },
+  "401910213": {
+   "state": "pregame",
+   "cutoff_date": "2026-12-29",
    "coverage": {
     "days": 100,
     "failed_days": 0
@@ -1823,42 +3584,372 @@
     "games": 5,
     "wins": 1,
     "losses": 4,
-    "avg_for": 108.8,
-    "avg_against": 113.0,
+    "avg_for": 108.6,
+    "avg_against": 121.6,
     "recent": [
      {
       "date": "2026-12-27",
-      "opponent": "GS",
-      "for": 104,
-      "against": 105,
-      "win": false
-     },
-     {
-      "date": "2026-12-25",
-      "opponent": "OKC",
-      "for": 107,
-      "against": 114,
-      "win": false
-     },
-     {
-      "date": "2026-12-23",
-      "opponent": "MIL",
-      "for": 104,
-      "against": 96,
-      "win": true
-     },
-     {
-      "date": "2026-12-21",
-      "opponent": "PHX",
-      "for": 113,
+      "opponent": "PHI",
+      "for": 117,
       "against": 119,
       "win": false
      },
      {
-      "date": "2026-12-18",
+      "date": "2026-12-26",
+      "opponent": "MEM",
+      "for": 100,
+      "against": 122,
+      "win": false
+     },
+     {
+      "date": "2026-12-23",
+      "opponent": "GS",
+      "for": 114,
+      "against": 109,
+      "win": true
+     },
+     {
+      "date": "2026-12-21",
+      "opponent": "DEN",
+      "for": 88,
+      "against": 126,
+      "win": false
+     },
+     {
+      "date": "2026-12-20",
+      "opponent": "IND",
+      "for": 124,
+      "against": 132,
+      "win": false
+     }
+    ]
+   },
+   "home": {
+    "games": 5,
+    "wins": 3,
+    "losses": 2,
+    "avg_for": 114.2,
+    "avg_against": 110.8,
+    "recent": [
+     {
+      "date": "2026-12-27",
+      "opponent": "DEN",
+      "for": 102,
+      "against": 125,
+      "win": false
+     },
+     {
+      "date": "2026-12-26",
+      "opponent": "UTAH",
+      "for": 118,
+      "against": 114,
+      "win": true
+     },
+     {
+      "date": "2026-12-23",
+      "opponent": "PHX",
+      "for": 111,
+      "against": 82,
+      "win": true
+     },
+     {
+      "date": "2026-12-21",
       "opponent": "LAL",
-      "for": 116,
+      "for": 108,
+      "against": 109,
+      "win": false
+     },
+     {
+      "date": "2026-12-20",
+      "opponent": "LAC",
+      "for": 132,
+      "against": 124,
+      "win": true
+     }
+    ]
+   },
+   "head_to_head": {
+    "games": 1,
+    "away_wins": 0,
+    "home_wins": 1,
+    "recent": [
+     {
+      "date": "2026-12-20",
+      "away": 124,
+      "home": 132
+     }
+    ]
+   }
+  },
+  "401910214": {
+   "state": "pregame",
+   "cutoff_date": "2026-12-29",
+   "coverage": {
+    "days": 100,
+    "failed_days": 0
+   },
+   "away_score": 0,
+   "home_score": 0,
+   "away": {
+    "games": 5,
+    "wins": 2,
+    "losses": 3,
+    "avg_for": 113.0,
+    "avg_against": 126.4,
+    "recent": [
+     {
+      "date": "2026-12-27",
+      "opponent": "CHA",
+      "for": 123,
+      "against": 129,
+      "win": false
+     },
+     {
+      "date": "2026-12-25",
+      "opponent": "BOS",
+      "for": 85,
       "against": 131,
+      "win": false
+     },
+     {
+      "date": "2026-12-23",
+      "opponent": "CHI",
+      "for": 110,
+      "against": 143,
+      "win": false
+     },
+     {
+      "date": "2026-12-21",
+      "opponent": "CHI",
+      "for": 128,
+      "against": 122,
+      "win": true
+     },
+     {
+      "date": "2026-12-20",
+      "opponent": "SAC",
+      "for": 119,
+      "against": 107,
+      "win": true
+     }
+    ]
+   },
+   "home": {
+    "games": 5,
+    "wins": 4,
+    "losses": 1,
+    "avg_for": 119.6,
+    "avg_against": 111.2,
+    "recent": [
+     {
+      "date": "2026-12-26",
+      "opponent": "PHX",
+      "for": 117,
+      "against": 109,
+      "win": true
+     },
+     {
+      "date": "2026-12-23",
+      "opponent": "SAC",
+      "for": 117,
+      "against": 111,
+      "win": true
+     },
+     {
+      "date": "2026-12-22",
+      "opponent": "GS",
+      "for": 128,
+      "against": 118,
+      "win": true
+     },
+     {
+      "date": "2026-12-19",
+      "opponent": "CHI",
+      "for": 128,
+      "against": 107,
+      "win": true
+     },
+     {
+      "date": "2026-12-17",
+      "opponent": "PHI",
+      "for": 108,
+      "against": 111,
+      "win": false
+     }
+    ]
+   },
+   "head_to_head": {
+    "games": 1,
+    "away_wins": 0,
+    "home_wins": 1,
+    "recent": [
+     {
+      "date": "2026-10-26",
+      "away": 109,
+      "home": 113
+     }
+    ]
+   }
+  },
+  "401910215": {
+   "state": "pregame",
+   "cutoff_date": "2026-12-29",
+   "coverage": {
+    "days": 100,
+    "failed_days": 0
+   },
+   "away_score": 0,
+   "home_score": 0,
+   "away": {
+    "games": 5,
+    "wins": 5,
+    "losses": 0,
+    "avg_for": 109.2,
+    "avg_against": 95.2,
+    "recent": [
+     {
+      "date": "2026-12-27",
+      "opponent": "ATL",
+      "for": 132,
+      "against": 96,
+      "win": true
+     },
+     {
+      "date": "2026-12-25",
+      "opponent": "NY",
+      "for": 93,
+      "against": 91,
+      "win": true
+     },
+     {
+      "date": "2026-12-23",
+      "opponent": "BKN",
+      "for": 94,
+      "against": 90,
+      "win": true
+     },
+     {
+      "date": "2026-12-21",
+      "opponent": "MIL",
+      "for": 118,
+      "against": 103,
+      "win": true
+     },
+     {
+      "date": "2026-12-20",
+      "opponent": "NO",
+      "for": 109,
+      "against": 96,
+      "win": true
+     }
+    ]
+   },
+   "home": {
+    "games": 5,
+    "wins": 3,
+    "losses": 2,
+    "avg_for": 111.8,
+    "avg_against": 101.8,
+    "recent": [
+     {
+      "date": "2026-12-27",
+      "opponent": "LAL",
+      "for": 98,
+      "against": 110,
+      "win": false
+     },
+     {
+      "date": "2026-12-26",
+      "opponent": "LAC",
+      "for": 122,
+      "against": 100,
+      "win": true
+     },
+     {
+      "date": "2026-12-23",
+      "opponent": "TOR",
+      "for": 141,
+      "against": 104,
+      "win": true
+     },
+     {
+      "date": "2026-12-21",
+      "opponent": "NO",
+      "for": 102,
+      "against": 90,
+      "win": true
+     },
+     {
+      "date": "2026-12-20",
+      "opponent": "PHX",
+      "for": 96,
+      "against": 105,
+      "win": false
+     }
+    ]
+   },
+   "head_to_head": {
+    "games": 1,
+    "away_wins": 1,
+    "home_wins": 0,
+    "recent": [
+     {
+      "date": "2026-12-08",
+      "away": 109,
+      "home": 91
+     }
+    ]
+   }
+  },
+  "401910216": {
+   "state": "pregame",
+   "cutoff_date": "2026-12-29",
+   "coverage": {
+    "days": 100,
+    "failed_days": 0
+   },
+   "away_score": 0,
+   "home_score": 0,
+   "away": {
+    "games": 5,
+    "wins": 0,
+    "losses": 5,
+    "avg_for": 101.0,
+    "avg_against": 114.0,
+    "recent": [
+     {
+      "date": "2026-12-27",
+      "opponent": "ORL",
+      "for": 92,
+      "against": 113,
+      "win": false
+     },
+     {
+      "date": "2026-12-23",
+      "opponent": "MIN",
+      "for": 96,
+      "against": 104,
+      "win": false
+     },
+     {
+      "date": "2026-12-21",
+      "opponent": "SA",
+      "for": 103,
+      "against": 118,
+      "win": false
+     },
+     {
+      "date": "2026-12-20",
+      "opponent": "GS",
+      "for": 101,
+      "against": 116,
+      "win": false
+     },
+     {
+      "date": "2026-12-18",
+      "opponent": "PHX",
+      "for": 113,
+      "against": 119,
       "win": false
      }
     ]
@@ -1867,43 +3958,263 @@
     "games": 5,
     "wins": 4,
     "losses": 1,
-    "avg_for": 121.0,
-    "avg_against": 104.4,
+    "avg_for": 115.6,
+    "avg_against": 108.8,
     "recent": [
      {
       "date": "2026-12-27",
-      "opponent": "IND",
-      "for": 125,
+      "opponent": "HOU",
+      "for": 119,
       "against": 102,
       "win": true
      },
      {
       "date": "2026-12-25",
-      "opponent": "GS",
-      "for": 116,
-      "against": 108,
+      "opponent": "MIN",
+      "for": 114,
+      "against": 107,
       "win": true
      },
      {
       "date": "2026-12-23",
-      "opponent": "LAL",
-      "for": 132,
+      "opponent": "NO",
+      "for": 108,
+      "against": 98,
+      "win": true
+     },
+     {
+      "date": "2026-12-22",
+      "opponent": "DET",
+      "for": 117,
+      "against": 127,
+      "win": false
+     },
+     {
+      "date": "2026-12-20",
+      "opponent": "ATL",
+      "for": 120,
+      "against": 110,
+      "win": true
+     }
+    ]
+   },
+   "head_to_head": {
+    "games": 1,
+    "away_wins": 1,
+    "home_wins": 0,
+    "recent": [
+     {
+      "date": "2026-11-28",
+      "away": 119,
+      "home": 111
+     }
+    ]
+   }
+  },
+  "401910217": {
+   "state": "pregame",
+   "cutoff_date": "2026-12-29",
+   "coverage": {
+    "days": 100,
+    "failed_days": 0
+   },
+   "away_score": 0,
+   "home_score": 0,
+   "away": {
+    "games": 5,
+    "wins": 3,
+    "losses": 2,
+    "avg_for": 105.2,
+    "avg_against": 103.2,
+    "recent": [
+     {
+      "date": "2026-12-27",
+      "opponent": "NY",
+      "for": 106,
+      "against": 115,
+      "win": false
+     },
+     {
+      "date": "2026-12-26",
+      "opponent": "NO",
+      "for": 113,
       "against": 110,
       "win": true
      },
      {
+      "date": "2026-12-23",
+      "opponent": "SA",
+      "for": 90,
+      "against": 94,
+      "win": false
+     },
+     {
       "date": "2026-12-21",
-      "opponent": "LAC",
-      "for": 126,
-      "against": 88,
+      "opponent": "POR",
+      "for": 112,
+      "against": 95,
       "win": true
      },
      {
-      "date": "2026-12-19",
-      "opponent": "LAL",
-      "for": 106,
-      "against": 114,
+      "date": "2026-12-20",
+      "opponent": "WSH",
+      "for": 105,
+      "against": 102,
+      "win": true
+     }
+    ]
+   },
+   "home": {
+    "games": 5,
+    "wins": 1,
+    "losses": 4,
+    "avg_for": 105.6,
+    "avg_against": 110.8,
+    "recent": [
+     {
+      "date": "2026-12-27",
+      "opponent": "DET",
+      "for": 97,
+      "against": 104,
       "win": false
+     },
+     {
+      "date": "2026-12-26",
+      "opponent": "WSH",
+      "for": 113,
+      "against": 123,
+      "win": false
+     },
+     {
+      "date": "2026-12-23",
+      "opponent": "BOS",
+      "for": 104,
+      "against": 107,
+      "win": false
+     },
+     {
+      "date": "2026-12-21",
+      "opponent": "BKN",
+      "for": 95,
+      "against": 112,
+      "win": false
+     },
+     {
+      "date": "2026-12-19",
+      "opponent": "CHA",
+      "for": 119,
+      "against": 108,
+      "win": true
+     }
+    ]
+   },
+   "head_to_head": {
+    "games": 1,
+    "away_wins": 1,
+    "home_wins": 0,
+    "recent": [
+     {
+      "date": "2026-12-21",
+      "away": 112,
+      "home": 95
+     }
+    ]
+   }
+  },
+  "401910218": {
+   "state": "pregame",
+   "cutoff_date": "2026-12-29",
+   "coverage": {
+    "days": 100,
+    "failed_days": 0
+   },
+   "away_score": 0,
+   "home_score": 0,
+   "away": {
+    "games": 5,
+    "wins": 3,
+    "losses": 2,
+    "avg_for": 109.8,
+    "avg_against": 112.0,
+    "recent": [
+     {
+      "date": "2026-12-27",
+      "opponent": "LAC",
+      "for": 119,
+      "against": 117,
+      "win": true
+     },
+     {
+      "date": "2026-12-25",
+      "opponent": "LAL",
+      "for": 126,
+      "against": 104,
+      "win": true
+     },
+     {
+      "date": "2026-12-23",
+      "opponent": "HOU",
+      "for": 97,
+      "against": 124,
+      "win": false
+     },
+     {
+      "date": "2026-12-21",
+      "opponent": "CHA",
+      "for": 96,
+      "against": 107,
+      "win": false
+     },
+     {
+      "date": "2026-12-17",
+      "opponent": "DAL",
+      "for": 111,
+      "against": 108,
+      "win": true
+     }
+    ]
+   },
+   "home": {
+    "games": 5,
+    "wins": 1,
+    "losses": 4,
+    "avg_for": 112.2,
+    "avg_against": 121.2,
+    "recent": [
+     {
+      "date": "2026-12-27",
+      "opponent": "UTAH",
+      "for": 117,
+      "against": 122,
+      "win": false
+     },
+     {
+      "date": "2026-12-23",
+      "opponent": "DAL",
+      "for": 111,
+      "against": 117,
+      "win": false
+     },
+     {
+      "date": "2026-12-21",
+      "opponent": "ORL",
+      "for": 103,
+      "against": 136,
+      "win": false
+     },
+     {
+      "date": "2026-12-20",
+      "opponent": "MIA",
+      "for": 107,
+      "against": 119,
+      "win": false
+     },
+     {
+      "date": "2026-12-18",
+      "opponent": "NO",
+      "for": 123,
+      "against": 112,
+      "win": true
      }
     ]
    },
@@ -1913,9 +4224,119 @@
     "home_wins": 0,
     "recent": []
    }
+  },
+  "401910219": {
+   "state": "pregame",
+   "cutoff_date": "2026-12-29",
+   "coverage": {
+    "days": 100,
+    "failed_days": 0
+   },
+   "away_score": 0,
+   "home_score": 0,
+   "away": {
+    "games": 5,
+    "wins": 3,
+    "losses": 2,
+    "avg_for": 117.0,
+    "avg_against": 107.8,
+    "recent": [
+     {
+      "date": "2026-12-27",
+      "opponent": "OKC",
+      "for": 102,
+      "against": 119,
+      "win": false
+     },
+     {
+      "date": "2026-12-23",
+      "opponent": "PHI",
+      "for": 124,
+      "against": 97,
+      "win": true
+     },
+     {
+      "date": "2026-12-20",
+      "opponent": "TOR",
+      "for": 106,
+      "against": 108,
+      "win": false
+     },
+     {
+      "date": "2026-12-18",
+      "opponent": "MEM",
+      "for": 131,
+      "against": 104,
+      "win": true
+     },
+     {
+      "date": "2026-12-16",
+      "opponent": "MIL",
+      "for": 122,
+      "against": 111,
+      "win": true
+     }
+    ]
+   },
+   "home": {
+    "games": 5,
+    "wins": 3,
+    "losses": 2,
+    "avg_for": 109.4,
+    "avg_against": 114.0,
+    "recent": [
+     {
+      "date": "2026-12-27",
+      "opponent": "MEM",
+      "for": 110,
+      "against": 98,
+      "win": true
+     },
+     {
+      "date": "2026-12-25",
+      "opponent": "PHI",
+      "for": 104,
+      "against": 126,
+      "win": false
+     },
+     {
+      "date": "2026-12-23",
+      "opponent": "DEN",
+      "for": 110,
+      "against": 132,
+      "win": false
+     },
+     {
+      "date": "2026-12-21",
+      "opponent": "IND",
+      "for": 109,
+      "against": 108,
+      "win": true
+     },
+     {
+      "date": "2026-12-19",
+      "opponent": "DEN",
+      "for": 114,
+      "against": 106,
+      "win": true
+     }
+    ]
+   },
+   "head_to_head": {
+    "games": 1,
+    "away_wins": 1,
+    "home_wins": 0,
+    "recent": [
+     {
+      "date": "2026-11-30",
+      "away": 110,
+      "home": 105
+     }
+    ]
+   }
   }
  },
- "featured_game": "401910207",
+ "featured_game": "401910211",
  "rookies": {
   "combined": [
    {
@@ -3039,6 +5460,39 @@
     "trend_rank": 2
    },
    {
+    "espn_id": "5061568",
+    "name": "Carter Bryant",
+    "class": "二年級",
+    "exp": 1,
+    "pos": "F",
+    "age": 21,
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5061568.png",
+    "team": "SA",
+    "team_name": "San Antonio Spurs",
+    "team_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+    "g": 33,
+    "mpg": 16.4,
+    "pts36": 11.5,
+    "reb36": 5.4,
+    "ast36": 2.1,
+    "stl36": 1.4,
+    "blk36": 0.6,
+    "ts": 55.7,
+    "gs36": 8.84,
+    "sample": "足夠",
+    "ppg": 5.2,
+    "gs_pg": 4.03,
+    "rank": 67,
+    "trend": {
+     "recent_games": 4,
+     "recent_gs36": 19.1,
+     "season_gs36_log": 8.69,
+     "delta": 10.41,
+     "recent_min": 21.2
+    },
+    "trend_rank": 3
+   },
+   {
     "espn_id": "4432586",
     "name": "Nate Bittle",
     "class": "一年級",
@@ -3063,13 +5517,13 @@
     "gs_pg": 3.37,
     "rank": 41,
     "trend": {
-     "recent_games": 3,
-     "recent_gs36": 24.1,
-     "season_gs36_log": 11.68,
-     "delta": 12.42,
-     "recent_min": 12.0
+     "recent_games": 4,
+     "recent_gs36": 21.51,
+     "season_gs36_log": 11.17,
+     "delta": 10.34,
+     "recent_min": 10.2
     },
-    "trend_rank": 3
+    "trend_rank": 4
    },
    {
     "espn_id": "4433629",
@@ -3102,7 +5556,7 @@
      "delta": 9.73,
      "recent_min": 6.0
     },
-    "trend_rank": 4
+    "trend_rank": 5
    },
    {
     "espn_id": "4433174",
@@ -3134,39 +5588,6 @@
      "season_gs36_log": 9.48,
      "delta": 9.2,
      "recent_min": 8.0
-    },
-    "trend_rank": 5
-   },
-   {
-    "espn_id": "5061568",
-    "name": "Carter Bryant",
-    "class": "二年級",
-    "exp": 1,
-    "pos": "F",
-    "age": 21,
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5061568.png",
-    "team": "SA",
-    "team_name": "San Antonio Spurs",
-    "team_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-    "g": 33,
-    "mpg": 16.4,
-    "pts36": 11.5,
-    "reb36": 5.4,
-    "ast36": 2.1,
-    "stl36": 1.4,
-    "blk36": 0.6,
-    "ts": 55.7,
-    "gs36": 8.84,
-    "sample": "足夠",
-    "ppg": 5.2,
-    "gs_pg": 4.03,
-    "rank": 67,
-    "trend": {
-     "recent_games": 5,
-     "recent_gs36": 15.87,
-     "season_gs36_log": 8.69,
-     "delta": 7.18,
-     "recent_min": 23.0
     },
     "trend_rank": 6
    },
@@ -3261,46 +5682,13 @@
     "gs_pg": 2.43,
     "rank": 54,
     "trend": {
-     "recent_games": 4,
-     "recent_gs36": 14.77,
+     "recent_games": 3,
+     "recent_gs36": 14.78,
      "season_gs36_log": 8.2,
-     "delta": 6.57,
-     "recent_min": 12.2
+     "delta": 6.58,
+     "recent_min": 16.0
     },
     "trend_rank": 9
-   },
-   {
-    "espn_id": "5093267",
-    "name": "Collin Murray-Boyles",
-    "class": "二年級",
-    "exp": 1,
-    "pos": "F",
-    "age": 21,
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png",
-    "team": "TOR",
-    "team_name": "Toronto Raptors",
-    "team_logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-    "g": 25,
-    "mpg": 24.6,
-    "pts36": 16.7,
-    "reb36": 8.3,
-    "ast36": 3.1,
-    "stl36": 2.7,
-    "blk36": 2.0,
-    "ts": 58.2,
-    "gs36": 15.72,
-    "sample": "足夠",
-    "ppg": 11.4,
-    "gs_pg": 10.76,
-    "rank": 9,
-    "trend": {
-     "recent_games": 3,
-     "recent_gs36": 21.68,
-     "season_gs36_log": 15.25,
-     "delta": 6.43,
-     "recent_min": 29.0
-    },
-    "trend_rank": 10
    },
    {
     "espn_id": "5108024",
@@ -3332,6 +5720,39 @@
      "season_gs36_log": 9.43,
      "delta": 6.36,
      "recent_min": 15.5
+    },
+    "trend_rank": 10
+   },
+   {
+    "espn_id": "5093267",
+    "name": "Collin Murray-Boyles",
+    "class": "二年級",
+    "exp": 1,
+    "pos": "F",
+    "age": 21,
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png",
+    "team": "TOR",
+    "team_name": "Toronto Raptors",
+    "team_logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+    "g": 25,
+    "mpg": 24.6,
+    "pts36": 16.7,
+    "reb36": 8.3,
+    "ast36": 3.1,
+    "stl36": 2.7,
+    "blk36": 2.0,
+    "ts": 58.2,
+    "gs36": 15.72,
+    "sample": "足夠",
+    "ppg": 11.4,
+    "gs_pg": 10.76,
+    "rank": 9,
+    "trend": {
+     "recent_games": 4,
+     "recent_gs36": 20.52,
+     "season_gs36_log": 15.34,
+     "delta": 5.18,
+     "recent_min": 29.2
     },
     "trend_rank": 11
    },
@@ -3435,35 +5856,35 @@
     "trend_rank": 14
    },
    {
-    "espn_id": "5142718",
-    "name": "AJ Dybantsa",
+    "espn_id": "5174983",
+    "name": "Aday Mara",
     "class": "一年級",
     "exp": 0,
-    "pos": "F",
-    "age": 19,
-    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5142718.png",
-    "team": "WSH",
-    "team_name": "Washington Wizards",
-    "team_logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-    "g": 29,
-    "mpg": 34.4,
-    "pts36": 18.0,
-    "reb36": 7.4,
-    "ast36": 3.4,
-    "stl36": 1.0,
-    "blk36": 0.5,
-    "ts": 51.8,
-    "gs36": 12.61,
+    "pos": "C",
+    "age": 21,
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5174983.png",
+    "team": "OKC",
+    "team_name": "Oklahoma City Thunder",
+    "team_logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+    "g": 27,
+    "mpg": 24.4,
+    "pts36": 17.4,
+    "reb36": 11.4,
+    "ast36": 3.2,
+    "stl36": 0.6,
+    "blk36": 2.6,
+    "ts": 62.5,
+    "gs36": 17.32,
     "sample": "足夠",
-    "ppg": 17.2,
-    "gs_pg": 12.05,
-    "rank": 30,
+    "ppg": 11.8,
+    "gs_pg": 11.74,
+    "rank": 4,
     "trend": {
      "recent_games": 4,
-     "recent_gs36": 15.74,
-     "season_gs36_log": 12.73,
-     "delta": 3.02,
-     "recent_min": 33.5
+     "recent_gs36": 19.63,
+     "season_gs36_log": 16.58,
+     "delta": 3.04,
+     "recent_min": 28.8
     },
     "trend_rank": 15
    }
@@ -3477,33 +5898,105 @@
  },
  "backtest": {
   "summary": {
-   "games": 12,
-   "winner_acc": 25.0,
-   "home_bucket_acc": 25.0,
-   "away_bucket_acc": 16.7,
-   "both_bucket_acc": 8.3,
+   "games": 15,
+   "winner_acc": 33.3,
+   "home_bucket_acc": 26.7,
+   "away_bucket_acc": 13.3,
+   "both_bucket_acc": 6.7,
    "mae_total": 13.8,
-   "brier": 0.3543
+   "brier": 0.347
   },
   "rolling7": {
-   "games": 12,
-   "winner_acc": 25.0,
-   "home_bucket_acc": 25.0,
-   "away_bucket_acc": 16.7,
-   "both_bucket_acc": 8.3,
+   "games": 15,
+   "winner_acc": 33.3,
+   "home_bucket_acc": 26.7,
+   "away_bucket_acc": 13.3,
+   "both_bucket_acc": 6.7,
    "mae_total": 13.8,
-   "brier": 0.3543
+   "brier": 0.347
   },
   "rolling30": {
-   "games": 12,
-   "winner_acc": 25.0,
-   "home_bucket_acc": 25.0,
-   "away_bucket_acc": 16.7,
-   "both_bucket_acc": 8.3,
+   "games": 15,
+   "winner_acc": 33.3,
+   "home_bucket_acc": 26.7,
+   "away_bucket_acc": 13.3,
+   "both_bucket_acc": 6.7,
    "mae_total": 13.8,
-   "brier": 0.3543
+   "brier": 0.347
   },
   "records": [
+   {
+    "event_id": "401910207",
+    "date": "2026-12-28",
+    "home": "TOR",
+    "away": "NO",
+    "pred_home": 96.5,
+    "pred_away": 112.1,
+    "act_home": 108,
+    "act_away": 95,
+    "pred_winner": "NO",
+    "act_winner": "TOR",
+    "winner_hit": false,
+    "home_win_prob": 0.1951,
+    "pred_home_bucket": "96-100",
+    "pred_away_bucket": "106-110",
+    "act_home_bucket": "106-110",
+    "act_away_bucket": "91-95",
+    "home_bucket_hit": false,
+    "away_bucket_hit": false,
+    "both_bucket_hit": false,
+    "abs_err_home": 11.5,
+    "abs_err_away": 17.1,
+    "abs_err_total": 5.6
+   },
+   {
+    "event_id": "401910208",
+    "date": "2026-12-28",
+    "home": "BOS",
+    "away": "CLE",
+    "pred_home": 113.5,
+    "pred_away": 113.4,
+    "act_home": 134,
+    "act_away": 120,
+    "pred_winner": "BOS",
+    "act_winner": "BOS",
+    "winner_hit": true,
+    "home_win_prob": 0.572,
+    "pred_home_bucket": "111-115",
+    "pred_away_bucket": "111-115",
+    "act_home_bucket": "131-135",
+    "act_away_bucket": "116-120",
+    "home_bucket_hit": false,
+    "away_bucket_hit": false,
+    "both_bucket_hit": false,
+    "abs_err_home": 20.5,
+    "abs_err_away": 6.6,
+    "abs_err_total": 27.1
+   },
+   {
+    "event_id": "401910209",
+    "date": "2026-12-28",
+    "home": "PHX",
+    "away": "GS",
+    "pred_home": 106.2,
+    "pred_away": 103.2,
+    "act_home": 110,
+    "act_away": 107,
+    "pred_winner": "PHX",
+    "act_winner": "PHX",
+    "winner_hit": true,
+    "home_win_prob": 0.6503,
+    "pred_home_bucket": "106-110",
+    "pred_away_bucket": "101-105",
+    "act_home_bucket": "106-110",
+    "act_away_bucket": "106-110",
+    "home_bucket_hit": true,
+    "away_bucket_hit": false,
+    "both_bucket_hit": false,
+    "abs_err_home": 3.8,
+    "abs_err_away": 3.8,
+    "abs_err_total": 7.6
+   },
    {
     "event_id": "401910195",
     "date": "2026-12-27",
